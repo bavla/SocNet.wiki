@@ -41,7 +41,16 @@ However,
 
 566                   753.0000   COLEMAN_J(1988)94:95
 186381                987.0000   COLEMAN_J(1988)94:S95
+```
+Search for poddible matching:
+Network - 
 
+There are 2 works of Wasserman published in 1994. 
+For the Wasserman we should add a volume 1 in the end (replacement in the WoS clean file), and regard all other nodes names as the same. 
+```
+WASSERMAN S, 1994, ADV SOCIAL NETWORK A
+Wasserman S., 1994, ADV SOCIAL NETWORK A
+Wasserman S., 1994, ADV SOCIAL NETWORK A, V171
 ```
 
 ### 2-mode networks
