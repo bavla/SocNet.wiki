@@ -40,5 +40,5 @@ Fusion: Operations - Network + Partition - Shrink network
 ### Partitions 
 Delete one line in the file (238102) for 
 - NP.vec
-- DC.clu
-For Year.clu - Vlado has to include some additional rules to WoS2Pajek 
+- DC.clu 
+For Year.clu - Vlado has to include some additional rules to WoS2Pajek (checking whether the year is numerical). 
