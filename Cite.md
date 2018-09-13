@@ -19,3 +19,4 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.00000164
 Average Degree = 4.24549762
 ```
+We removed loops and set all line values to 1
