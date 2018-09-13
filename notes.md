@@ -8,6 +8,7 @@
 We combined file `Clean_jun12` with terminals from 2 files:
   * `CompleteWoSDataBase`
   * `CompleteRISfinal(2)`
+
 Then we made new set of networks using WoS2Pajek - SN17_sep.
 
 We made an analysis of the citation network indegrees. Several works with the largest frequencies have different short names. For example
