@@ -1,14 +1,13 @@
 # Notes
+  * check data
+  * transform to Pajek files
+  * basic info: numbers, maximal elements, distributions
+  * main paths, islands in citation network
 
 ## September 13, 2018
 We combined file Clean_jun12 with terminals from 2 files:
 - CompleteWoSDataBase
 - CompleteRISfinal(2)
-
-  * check data
-  * transform to Pajek files
-  * basic info: numbers, maximal elements, distributions
-  * main paths, islands in citation network
 
 ## NB 
 There are 2 Boyd`s work description - make a partition and shrink 2 nodes into 1
