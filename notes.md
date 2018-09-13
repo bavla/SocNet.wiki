@@ -1,5 +1,10 @@
 # Notes
 
+## September 13, 2018
+We combined file Clean_jun12 with terminals from 2 files:
+- CompleteWoSDataBase
+- CompleteRISfinal(2)
+
   * check data
   * transform to Pajek files
   * basic info: numbers, maximal elements, distributions
