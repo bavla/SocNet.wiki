@@ -5,7 +5,7 @@
   * basic info: numbers, maximal elements, distributions
   * main paths, islands in citation network
 
-##NB
+## NB 
 There are 2 Boyd`s work description - make a partition and shrink 2 nodes into 1
 ```
 BOYD_D(2007)13:
