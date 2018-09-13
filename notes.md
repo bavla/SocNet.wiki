@@ -28,6 +28,11 @@ Open the file, and mark that the following nodes belong to the same cluster (rep
 ``` 
 Boyd file: 
 Operations - Network - Shrink network. 
+However, 
+```
+237556                    475.0000   BOYD_D(2007)13:
+197230                   1702.0000   BOYD_D(2007)13:210
+```
 
 ### 2-mode networks
 WA - info: number of rows and columns 
