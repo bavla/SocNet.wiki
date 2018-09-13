@@ -52,7 +52,7 @@ WASSERMAN S, 1994, ADV SOCIAL NETWORK A
 Wasserman S., 1994, ADV SOCIAL NETWORK A
 Wasserman S., 1994, ADV SOCIAL NETWORK A, V171
 ```
-
+Coleman - join all the nodes which has 94
 ### 2-mode networks
 WA - info: number of rows and columns 
 Partition - Create Identity partition [size of columns]
@@ -66,6 +66,11 @@ Delete one line in the file (238102) for
 - NP.vec
 - DC.clu 
 For Year.clu - Vlado has to include some additional rules to WoS2Pajek (checking whether the year is numerical). 
+
+* clean the WoS file 
+* generate files
+* generate numbers (search) 
+* to replace some numbers in R program 
 
 ## Analysis 
   * [[Citation network|Cite]]
