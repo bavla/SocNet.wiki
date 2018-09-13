@@ -11,3 +11,4 @@ There are 2 Boyd`s work description - make a partition and shrink 2 nodes into 1
 BOYD_D(2007)13:
 BOYD_D(2008)13:210
 ```
+The [work] (https://onlinelibrary.wiley.com/doi/full/10.1111/j.1083-6101.2007.00393.x?scrollTo=references) is published in 2007, but there are a lot of cases when it is written as published in 2008. 
