@@ -21,10 +21,13 @@ The [work](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1083-6101.2007.003
 ### Way to deal with it 
 Partition - Create Identity partition (each node is in separate class) 
 Partition - Save (as boyd)
-Open the file, and mark that the following nodes belong to the same cluster. 
+Open the file, and mark that the following nodes belong to the same cluster (replace 238102 by 237556). 
 ```
 238102
 237556
 ``` 
+Boyd file: 
+Operations - Network - Shrink network. 
+
 We should do it with all networks 
 
