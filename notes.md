@@ -18,7 +18,7 @@ BOYD_D(2008)13:210
 ```
 The [work](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1083-6101.2007.00393.x?scrollTo=references) is published in 2007, but there are a lot of cases in complete.WoS.file when it is written as published in 2008. 
 
-### Way to deal with it 
+### Сite.net 
 Partition - Create Identity partition (each node is in separate class) 
 Partition - Save (as boyd)
 Open the file, and mark that the following nodes belong to the same cluster (replace 238102 by 237556). 
@@ -29,5 +29,6 @@ Open the file, and mark that the following nodes belong to the same cluster (rep
 Boyd file: 
 Operations - Network - Shrink network. 
 
-We should do it with all networks 
+### 2-mode networks
+
 
