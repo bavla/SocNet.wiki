@@ -141,13 +141,11 @@ Coleman - join all the nodes which has 94
 
 ```
 > setwd("C:/Users/batagelj/work/Python/WoS/SocNet/2018/WoS")
-> getwd()
-[1] "C:/Users/batagelj/work/Python/WoS/SocNet/2018/WoS"
 > nw <- 1297260
 > p <- 1:nw
-> out <- file("shrink.clu","w"); cat(paste("*vertices ",nw),p,sep="\n",file=out); close(out)
-> 
-
+> out <- file("shrink.clu","w")
+> cat(paste("*vertices ",nw),p,sep="\n",file=out)
+> close(out)
 ``` 
 
 
