@@ -106,34 +106,22 @@ Possible Matching: BOYD_D(2008)13:4 (1051371)
 ### Cleaning 
 There are some identity problems at the top level.
 Two different books of Wasserman were published in 1994. 
-We should add a volume 171 at the end (replacement in the WoS clean file), and regard all other node names as the same. 
+We should add a volume 171 at the end (replacement in the WoS clean file) for 
 ```
 WASSERMAN S, 1994, ADV SOCIAL NETWORK A
 Wasserman S., 1994, ADV SOCIAL NETWORK A
 Wasserman S., 1994, ADV SOCIAL NETWORK A, V171
 ```
+and consider all other node names as the same.
+
 After changing the WoS clean file into `cleanNew.WoS` we generate again using WoS2Pajek all Pajek files.
 
+The other 'top problems' can be resolved by constructing an equivalence partition and shrinking Pajek networks.
 
-2 Boyd`s work description - make a partition and shrink 2 nodes into 1
-```
-BOYD_D(2007)13:
-BOYD_D(2008)13:210
-```
-The [work](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1083-6101.2007.00393.x?scrollTo=references) is published in 2007, but there are a lot of cases in complete.WoS.file when it is written as published in 2008. 
+The Boyd`s [work](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1083-6101.2007.00393.x?scrollTo=references) is published in 2007, but there are a lot of cases in complete.WoS.file when it is written as published in 2008. 
 
-### Сite.net 
-Partition - Create Identity partition (each node is in separate class) 
-Partition - Save (as boyd)
-Open the file, and mark that the following nodes belong to the same cluster (replace 238102 by 237556). 
 ```
-238102
-237556
-``` 
-Boyd file: 
-Operations - Network - Shrink network. 
-However, 
-```
+238102                263.0000   BOYD_D(2008)13:210
 237556                475.0000   BOYD_D(2007)13:
 197230                1702.0000   BOYD_D(2007)13:210
 
@@ -150,6 +138,24 @@ Search for poddible matching:
 Network - 
 
 Coleman - join all the nodes which has 94
+
+```
+> setwd("C:/Users/batagelj/work/Python/WoS/SocNet/2018/WoS")
+> getwd()
+[1] "C:/Users/batagelj/work/Python/WoS/SocNet/2018/WoS"
+> nw <- 1297260
+> p <- 1:nw
+> out <- file("shrink.clu","w"); cat(paste("*vertices ",nw),p,sep="\n",file=out); close(out)
+> 
+
+``` 
+
+
+### Citation network
+
+Boyd file: 
+Operations - Network - Shrink network. 
+
 ### 2-mode networks
 WA - info: number of rows and columns 
 Partition - Create Identity partition [size of columns]
