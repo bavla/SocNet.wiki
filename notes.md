@@ -5,13 +5,117 @@
   * main paths, islands in citation network
 
 ## September 13, 2018
-We combined file Clean_jun12 with terminals from 2 files:
-- CompleteWoSDataBase
-- CompleteRISfinal(2)
-Then we made new set of networks via WoS2Pajek - SN17_sep
+We combined file `Clean_jun12` with terminals from 2 files:
+  * `CompleteWoSDataBase`
+  * `CompleteRISfinal(2)`
+Then we made new set of networks using WoS2Pajek - SN17_sep.
 
-## NB 
-There are 2 Boyd`s work description - make a partition and shrink 2 nodes into 1
+We made an analysis of the citation network indegrees. Several works with the largest frequencies have different short names. For example
+```
+Input: WASSERMA_S(1994)
+Possible Matching: WASSERMA_S(1994): (228)
+Possible Matching: WASSERMA_S(1994):169 (1828)
+Possible Matching: WASSERMA_S(1994):3 (1829)
+Possible Matching: WASSERMA_S(1994)8: (36101)
+Possible Matching: WASSERMA_S(1994):20 (39116)
+Possible Matching: WASSERMA_S(1994):178 (45519)
+Possible Matching: WASSERMA_S(1994):825 (70914)
+Possible Matching: WASSERMA_S(1994):34 (118355)
+Possible Matching: WASSERMA_S(1994):547 (123305)
+Possible Matching: WASSERMA_S(1994):12 (128169)
+Possible Matching: WASSERMA_S(1994):1 (138369)
+Possible Matching: WASSERMA_S(1994):8 (147020)
+Possible Matching: WASSERMA_S(1994):126 (193932)
+Possible Matching: WASSERMA_S(1994)8:857 (209248)
+Possible Matching: WASSERMA_S(1994):CBO9780511815478 (226137)
+Possible Matching: WASSERMA_S(1994):CH8 (237161)
+Possible Matching: WASSERMA_S(1994):220 (251825)
+Possible Matching: WASSERMA_S(1994)XXXI: (284307)
+Possible Matching: WASSERMA_S(1994)52:210 (303495)
+Possible Matching: WASSERMA_S(1994):852 (305375)
+Possible Matching: WASSERMA_S(1994):[XXXI (332210)
+Possible Matching: WASSERMA_S(1994):CB09780511815478 (350950)
+Possible Matching: WASSERMA_S(1994):231 (376830)
+Possible Matching: WASSERMA_S(1994):2768 (391148)
+Possible Matching: WASSERMA_S(1994):857 (408893)
+Possible Matching: WASSERMA_S(1994):249 (430991)
+Possible Matching: WASSERMA_S(1994):266 (474612)
+Possible Matching: WASSERMA_S(1994)8:R31 (479486)
+Possible Matching: WASSERMA_S(1994):92 (480233)
+Possible Matching: WASSERMA_S(1994):4 (490561)
+Possible Matching: WASSERMA_S(1994)9: (492359)
+Possible Matching: WASSERMA_S(1994):46 (507753)
+Possible Matching: WASSERMA_S(1994)24: (530909)
+Possible Matching: WASSERMA_S(1994)171: (538123)
+Possible Matching: WASSERMA_S(1994):12055 (573761)
+Possible Matching: WASSERMA_S(1994)8:825 (627367)
+Possible Matching: WASSERMA_S(1994):291 (645259)
+Possible Matching: WASSERMA_S(1994)5:91 (679890)
+Possible Matching: WASSERMA_S(1994)81: (730779)
+Possible Matching: WASSERMA_S(1994):28 (756184)
+Possible Matching: WASSERMA_S(1994):173 (763829)
+Possible Matching: WASSERMA_S(1994):505 (772324)
+Possible Matching: WASSERMA_S(1994):101 (791200)
+Possible Matching: WASSERMA_S(1994):XI (809730)
+Possible Matching: WASSERMA_S(1994):177 (835625)
+Possible Matching: WASSERMA_S(1994):23 (844661)
+Possible Matching: WASSERMA_S(1994)4:857 (866790)
+Possible Matching: WASSERMA_S(1994)8:827 (884134)
+Possible Matching: WASSERMA_S(1994):506 (901308)
+Possible Matching: WASSERMA_S(1994):25 (919190)
+Possible Matching: WASSERMA_S(1994)25:825 (924105)
+Possible Matching: WASSERMA_S(1994):100 (936034)
+Possible Matching: WASSERMA_S(1994)24:219 (1117244)
+Possible Matching: WASSERMA_S(1994):31 (1167228)
+Possible Matching: WASSERMA_S(1994)19:645 (1167817)
+Possible Matching: WASSERMA_S(1994):130 (1169380)
+Possible Matching: WASSERMA_S(1994):162 (1173128)
+Possible Matching: WASSERMA_S(1994):1994 (1196724)
+Possible Matching: WASSERMA_S(1994)506: (1293924)
+Possible Matching: WASSERMA_S(1994):107 (1295856)
+Possible Matching: WASSERMA_S(1994):CH12 (1295963)
+
+Input: BOYD_D(2007)13
+Possible Matching: BOYD_D(2007)13:210 (197230)
+Possible Matching: BOYD_D(2007)13:28 (225411)
+Possible Matching: BOYD_D(2007)13: (237556)
+Possible Matching: BOYD_D(2007)13:1 (253022)
+Possible Matching: BOYD_D(2007)13:NI224 (267989)
+Possible Matching: BOYD_D(2007)13:2009 (314521)
+Possible Matching: BOYD_D(2007)13:4 (318982)
+Possible Matching: BOYD_D(2007)13:7 (318983)
+Possible Matching: BOYD_D(2007)131: (330689)
+Possible Matching: BOYD_D(2007)13:2010 (621029)
+Possible Matching: BOYD_D(2007)13:201 (681308)
+Possible Matching: BOYD_D(2007)13:335 (783043)
+Possible Matching: BOYD_D(2007)13:23 (808827)
+Possible Matching: BOYD_D(2007)13:20 (836827)
+Possible Matching: BOYD_D(2007)13:56 (1102875)
+Input: BOYD_D(2008)13
+Possible Matching: BOYD_D(2008)13:11 (236878)
+Possible Matching: BOYD_D(2008)13:210 (238102)
+Possible Matching: BOYD_D(2008)13: (260157)
+Possible Matching: BOYD_D(2008)13:2010 (532561)
+Possible Matching: BOYD_D(2008)13:2 (858357)
+Possible Matching: BOYD_D(2008)13:217 (928705)
+Possible Matching: BOYD_D(2008)13:4 (1051371)
+```
+ 
+## September 14, 2018
+
+### Cleaning 
+There are some identity problems at the top level.
+Two different books of Wasserman were published in 1994. 
+We should add a volume 171 at the end (replacement in the WoS clean file), and regard all other node names as the same. 
+```
+WASSERMAN S, 1994, ADV SOCIAL NETWORK A
+Wasserman S., 1994, ADV SOCIAL NETWORK A
+Wasserman S., 1994, ADV SOCIAL NETWORK A, V171
+```
+After changing the WoS clean file into `cleanNew.WoS` we generate again using WoS2Pajek all Pajek files.
+
+
+2 Boyd`s work description - make a partition and shrink 2 nodes into 1
 ```
 BOYD_D(2007)13:
 BOYD_D(2008)13:210
@@ -45,13 +149,6 @@ However,
 Search for poddible matching:
 Network - 
 
-There are 2 works of Wasserman published in 1994. 
-For the Wasserman we should add a volume 1 in the end (replacement in the WoS clean file), and regard all other nodes names as the same. 
-```
-WASSERMAN S, 1994, ADV SOCIAL NETWORK A
-Wasserman S., 1994, ADV SOCIAL NETWORK A
-Wasserman S., 1994, ADV SOCIAL NETWORK A, V171
-```
 Coleman - join all the nodes which has 94
 ### 2-mode networks
 WA - info: number of rows and columns 
