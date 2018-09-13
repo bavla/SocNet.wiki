@@ -30,5 +30,11 @@ Boyd file:
 Operations - Network - Shrink network. 
 
 ### 2-mode networks
+WA - info: number of rows and columns 
+Partition - Create Identity partition [size of columns]
+- boyd.clu
+- identity.clu 
+Partititons - Fuse partitions 
+Fusion: Operations - Network + Partition - Shrink network 
 
-
+### Partitions 
