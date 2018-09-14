@@ -481,5 +481,4 @@ Goyal, S	 Connections: An Introduction to the Economics of Networks	*****	2007
 Trimikliniotis, N	 Mobile Commons, Migrant Digitalities and the Right to the City	PALGRAVE PIVOT	2015
 Jedlicka, D	 Affinographs: A Dynamic Method for Assessment of Individuals, Couples, Families, and Households	*****	2011
 ```
-Distribution:
-Made a Plot in R 
+Distribution: [Made a Plot in R](https://github.com/bavla/SocNet/blob/master/analysis/Rplot_Outdegree.png)
