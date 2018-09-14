@@ -229,7 +229,7 @@ For Year.clu - Vlado has to include some additional rules to WoS2Pajek (checking
 ```
 > all <- c(boyd,wassA,wassB,gran,cole)
 > Y <- read.csv("./years.clu",header=FALSE,skip=2)$V1 
-> Z <- Y[-all]; nN <- length(C)
+> Z <- Y[-all]; nN <- length(Z)
 > out <- file("yearN.clu","w")
 > cat(paste("*vertices ",nN),Z,sep="\n",file=out)
 > close(out)
