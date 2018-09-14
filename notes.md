@@ -216,7 +216,7 @@ Operations / Network + Partition / Shrink network [1][0]
 save network as WAn
 ```
 
-http://vlado.fmf.uni-lj.si/dl/WoS/SN17_sep.zip  http://vlado.fmf.uni-lj.si/dl/WoS/SN17new.zip
+http://vlado.fmf.uni-lj.si/dl/WoS/SN17-sep.zip  http://vlado.fmf.uni-lj.si/dl/WoS/SN17new.zip
 
 ### Partitions 
 Delete one line in the file (238102) for 
