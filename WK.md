@@ -20,6 +20,7 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00002778
 Average Degree = 1.75649961
 ```
+```
 ==============================================================================
 9. 2-Mode partition of N8 (1329542)
 ==============================================================================
@@ -35,6 +36,8 @@ Frequency distribution of cluster values:
          2     32409    2.4376   1329542  100.0000 life
  ----------------------------------------------------------------
        Sum   1329542  100.0000
+```
+## Indegree
 ```
 ==============================================================================
 9. Input Degree of N8 (1329542)
@@ -151,6 +154,7 @@ Highest values:
 Sum (all values):                   1167670.0000
 ```
 Saved vector as WK_Indegree
+
 ## Outdegree
 Frequency distribution of cluster values:
 
