@@ -224,6 +224,20 @@ Delete one line in the file (238102) for
 - DC.clu 
 For Year.clu - Vlado has to include some additional rules to WoS2Pajek (checking whether the year is numerical). 
 
+### year partition
+
+```
+> all <- c(boyd,wassA,wassB,gran,cole)
+> Y <- read.csv("./years.clu",header=FALSE,skip=2)$V1 
+> Z <- Y[-all]; nN <- length(C)
+> out <- file("yearN.clu","w")
+> cat(paste("*vertices ",nN),Z,sep="\n",file=out)
+> close(out)
+```
+
+
+
+
 ### To be done 
 * clean the WoS file 
 * generate files
