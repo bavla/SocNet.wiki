@@ -259,7 +259,8 @@ Robins, G	 An introduction to exponential random graph (p*) models for social ne
 Wasserman, S	 Logit models and logistic regressions for social networks .1. An introduction to Markov graphs and p	PSYCHOMETRIKA	1996
 #Н/Д	#Н/Д	#Н/Д	#Н/Д
 ```
-Distribution: Made a Plot in R
+Distribution: [Made a Plot in R](analysis/README.md)
+![](analysis/README.md)
 
 ## Outdegree
 ```
