@@ -218,13 +218,7 @@ save network as WAn
 
 http://vlado.fmf.uni-lj.si/dl/WoS/SN17-sep.zip  http://vlado.fmf.uni-lj.si/dl/WoS/SN17new.zip
 
-### Partitions 
-Delete one line in the file (238102) for 
-- NP.vec
-- DC.clu 
-For Year.clu - Vlado has to include some additional rules to WoS2Pajek (checking whether the year is numerical). 
-
-### year partition
+### year of publication partition
 
 ```
 > all <- c(boyd,wassA,wassB,gran,cole)
@@ -234,9 +228,25 @@ For Year.clu - Vlado has to include some additional rules to WoS2Pajek (checking
 > cat(paste("*vertices ",nN),Z,sep="\n",file=out)
 > close(out)
 ```
+### number of pages vector
 
+```
+> Y <- read.csv("./NP.vec",header=FALSE,skip=2)$V1 
+> N <- Y[-all]; nN <- length(N)
+> out <- file("NPn.vec","w")
+> cat(paste("*vertices ",nN),N,sep="\n",file=out)
+> close(out)
+```
 
+### DC partition
 
+```
+> Y <- read.csv("./DC.clu",header=FALSE,skip=2)$V1 
+> D <- Y[-all]; nN <- length(N)
+> out <- file("DCn.clu","w")
+> cat(paste("*vertices ",nN),N,sep="\n",file=out)
+> close(out)
+```
 
 ### To be done 
 * clean the WoS file 
