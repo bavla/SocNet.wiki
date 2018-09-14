@@ -195,12 +195,26 @@ Boyd file:
 Operations - Network - Shrink network. 
 
 ### 2-mode networks
-WA - info: number of rows and columns 
-Partition - Create Identity partition [size of columns]
-- boyd.clu
-- identity.clu 
-Partititons - Fuse partitions 
-Fusion: Operations - Network + Partition - Shrink network 
+
+Read 2-mode networks WA, WJ and WK. Using Info button we get.
+
+WA  Rows=1297257, Cols=395972
+
+WJ  Rows=1297257, Cols=70425
+
+WK  Rows=1297257, Cols=32409
+
+read shrink partition `shrink.clu`
+
+```
+select WA network
+Partition / Create Identity partition [395972]
+select shrink partition as First
+select identity partition as Second 
+Partititons / Fuse partitions 
+Operations / Network + Partition / Shrink network [1][0]
+save network as WAn
+```
 
 ### Partitions 
 Delete one line in the file (238102) for 
