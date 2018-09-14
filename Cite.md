@@ -271,3 +271,107 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                   2753633.0000
 ```
+With description of works:
+```
+author	title	journal	year
+Chapman, C	 Educational effectiveness and improvement research and practice The emergence of the discipline	ROUT INT HANDB	2016
+Hruschka, DJ	 Friendship: Development, Ecology, and Evolution of a Relationship	ORIG HUM BEHAV	2010
+Coward, F	 Settlement, Society and Cognition in Human Evolution: Landscapes in Mind	*****	2015
+Fitzgerald, P	 Migration in Irish History 1607-2007	*****	2008
+Davies, NB	 Animal Social Networks Foreword	*****	2015
+Marsh, CJ	 Key Concepts for Understanding Curriculum, Fourth Edition	TEACH LIBR	2009
+Yus, F	 Cyberpragmatics: Internet-Mediated Communication in Context	PRAG BEYOND NEW SER	2011
+Boccaletti, S	 Complex networks: Structure and dynamics	PHYS REP-REV SECT PHYS LETT	2006
+Reeves, M	 Women in Business: Theory and Cases, 2nd Edition	*****	2017
+Gross, JS	 GLOBAL TRENDS, DIVERSITY, AND LOCAL DEMOCRACY	*****	2007
+Tsatsou, P	 Internet Studies: Past, Present and Future Directions	*****	2014
+Goodale, E	 Mixed-Species Groups of Animals Behavior, Community Structure, and Conservation Preface	*****	2017
+Pepper, GV	 Strengths, altered investment, risk management, and other elaborations on the behavioural constellation of deprivation	BEHAV BRAIN SCI	2017
+Strom, RD	 Learning Throughout Life: An Intergenerational Perspective	LIFESP LEARN	2012
+Schachner, G	 Ancestral Pueblo Archaeology: The Value of Synthesis	J ARCHAEOL RES	2015
+Costa, LD	 Analyzing and modeling real-world phenomena with complex networks: a survey of applications	ADV PHYS	2011
+Brandes, U	 Network analysis - Methodological foundations - Introduction	LECT NOTE COMPUT SCI	2005
+Roberts, JM	 New Media and Public Activism: Neoliberalism, the State and Radical Protest in the Public Sphere	*****	2014
+Gunter, B	 Kids and Branding in a Digital World	*****	2016
+Castellano, C	 Statistical physics of social dynamics	REV MOD PHYS	2009
+Loftsdottir, K	 Gambling Debt	*****	2015
+Dolfsma, W	 Knowledge Economies: Innovation, Organization and Location	ROUTL STUD GLOB COMP	2008
+Dolfsma, W	 Institutions, Communication and Values	*****	2009
+Aliyev, H	 When Informal Institutions Change: Institutional Reforms and Informal Practices in the Former Soviet Union	*****	2017
+Selwyn, N	 Distrusting Educational Technology: Critical Questions for Changing Times	*****	2014
+Anthias, F	 Migrant Capital Networks, Identities and Strategies Foreword	MIGR DIASP CITIZEN	2015
+Boccaletti, S	 The structure and dynamics of multilayer networks	PHYS REP	2014
+Wang, WX	 Data based identification and prediction of nonlinear and complex dynamical systems	PHYS REP	2016
+Bryson, JR	 Design Economies and the Changing World Economy: Innovation, Production, and Competitiveness	ROUTL STUD HUM GEOGR	2011
+Lentin, R	 Introduction: Immigration in Ireland and Migrant-Led Activism	MIGR DIASP CITIZEN	2012
+Lay, JC	 Midwestern Mosaic: Immigration and Political Socialization in Rural America	SOC LOGIC POLIT	2012
+ARABIE, P	 COMBINATORIAL DATA-ANALYSIS	ANNU REV PSYCHOL	1992
+Fleetwood, J	 Drug Mules: Women in the International Cocaine Trade	TRANSNAT CRIME CRIME	2014
+Gatrell, AC	 Mobilities and Health	GEOGR HEALTH	2011
+Datta, K	 Migrants and their Money: Surviving Financial Exclusion in London	*****	2012
+Greenberg, DF	 The Contested Place of Motivation in Criminological Theory	ADV CRIM THEOR	2015
+Pastor-Satorras, R	 Epidemic processes in complex networks	REV MOD PHYS	2015
+Room, G	 Complexity, Institutions and Public Policy: Agile Decision-Making in a Turbulent World	*****	2011
+Hartman, H	 Introduction to this special issue of Sociology of Religion	SOCIOL RELIG	2006
+Szabo, G	 Evolutionary games on graphs	PHYS REP-REV SECT PHYS LETT	2007
+Barabasi, AL	 Network Science	*****	2016
+Agina, AM	 Understanding Children's Private Speech and Self-Regulation Learning in Web 2.0: Updates of Vygotsky through Piaget and Future Recommendations	*****	2013
+Paquin, J	 Legal Reform and Business Contracts in Developing Economies: Trust, Culture, and Law in Dakar	CULT DIVERS LAW	2012
+Harpviken, KB	 Social Networks and Migration in Wartime Afghanistan	*****	2009
+Newman, MEJ	 The structure and function of complex networks	SIAM REV	2003
+VanMol, C	 Intra-European Student Mobility in International Higher Education Circuits: Europe on the Move	PALG STUD GLOB HIGHE	2014
+Jeger, MJ	 Modelling disease spread and control in networks: implications for plant sciences	NEW PHYTOL	2007
+Gustavsson, A	 Cost of disorders of the brain in Europe 2010	EUR NEUROPSYCHOPHARM	2011
+Barbosa, H	 Human mobility: Models and applications	PHYS REP	2018
+Swain, A	 Struggle Against the State: Social Network and Protest Mobilization in India	*****	2010
+Kolaczyk, ED	 Statistical Analysis of Network Data: Methods and Models	SPRINGER SER STAT	2009
+Leffert, M	 Phenomenology, Uncertainty, and Care in the Therapeutic Encounter	*****	2016
+Potts, J	 Creative Industries and Economic Evolution	NEW HORIZ INST EVOL	2011
+Watts, C	 Simulating Innovation: Computer-Based Tools for Rethinking Innovation	*****	2014
+Kerrigan, F	 Film Marketing	*****	2010
+Fortunato, S	 Community detection in graphs	PHYS REP	2010
+Ludu, A	 Boundaries of a Complex World	SPRINGER SER SYNERG	2016
+Menges, JI	 Group Emotions: Cutting the Gordian Knots Concerning Terms, Levels of Analysis, and Processes	ACAD MANAG ANN	2015
+Wuthnow, R	 Small-Town America: Finding Community, Shaping the Future	*****	2013
+Di Maria, E	 Exploring Knowledge - Intensive Business Services Knowledge Management Strategies Introduction	*****	2012
+West, BJ	 Maximizing information exchange between complex networks	PHYS REP	2008
+Snijders, L	 Communication in Animal Social Networks: A Missing Link?	ADV STUD BEHAV	2017
+Zenou, Y	 Urban Labor Economics	*****	2009
+Sciarini, P	 Political Decision-Making in Switzerland: The Consensus Model under Pressure	CHALLEN DEMOCR 21ST	2015
+Douglas, K	 Life Narratives and Youth Culture: Representation, Agency and Participation	STUD CHILDHOOD YOUTH	2016
+Morris, SA	 Mapping research specialties	ANNU REV INFORM SCI TECH	2008
+Segev, E	 Google and the Digital Divide: The Bias of Online Knowledge	CHANDOS INTERNET SER	2010
+Dalmau, MS	 Migrant Communication Enterprises: Regimentation and Resistance	LANG MOBIL INST	2014
+Elecalde, RG	 Elites Vascas y Navarras en el Gobierno de la Monarquia Borbonica: Redes Sociales, Carreras y Hegemonia en el Siglo XVIII (1700-1746)	*****	2012
+Aliyev, H	 Post-Communist Civil Society and the Soviet Legacy: Challenges of Democratisation and Reform in the Caucasus	*****	2015
+Avlund, K	 Disability in old age - Longitudinal population-based studies of the disablement process	DAN MED BULL	2004
+Levey, D	 Language Change and Variation in Gibraltar	IMPACT	2008
+Magalhaes, PC	 VOTING IN OLD AND NEW DEMOCRACIES INTRODUCTION	*****	2016
+Guo, RX	 Civilizations and Cultures	*****	2009
+Fontana, D	 Institutional Loyalties in Constitutional Law	U CHICAGO LAW REV	2018
+Angel, RJ	 Community Lost: The State, Civil Society, and Displaced Survivors of Hurricane Katrina	*****	2012
+Song, L	 Wireless Device-to-Device Communications and Networks	*****	2015
+Blake, E	 Social Networks and Regional Identity in Bronze Age Italy	*****	2014
+Pinquart, M	 Influences of socioeconomic status, social network, and competence on subjective well-being in later life: A meta-analysis	PSYCHOL AGING	2000
+Teng, SH	 Scalable Algorithms for Data and Network Analysis	FOUND TRENDS THEOR C	2016
+Batty, M	 New Science of Cities	*****	2013
+Gaston, N	 BRIDGING TRADE THEORY AND LABOUR ECONOMETRICS: THE EFFECTS OF INTERNATIONAL MIGRATION	J ECON SURV	2013
+Light, B	 Disconnecting with Social Networking Sites	*****	2014
+Wrzus, C	 Social Network Changes and Life Events Across the Life Span: A Meta-Analysis	PSYCHOL BULL	2013
+Wanberg, CR	 Age and Reemployment Success After Job Loss: An Integrative Model and Meta-Analysis	PSYCHOL BULL	2016
+Ringe, N	 Bridging the Information Gap: Legislative Member Organizations as Social Networks in the United States and the European Union	*****	2013
+McGough, LJ	 Gender, Sexuality, and Syphilis in Early Modern Venice: The Disease that Came to Stay	EARLY MOD HIST-SOC C	2010
+Namatame, A	 Agent-Based Modeling and Network Dynamics	*****	2016
+Hobcraft, J	 The ABC of demographic behaviour: How the interplays of alleles, brains, and contexts over the life course should shape research aimed at understanding population processes	POP STUD-J DEMOGR	2006
+VanMeeteren, M	 Irregular Migrants in Belgium and the Netherlands: Aspirations and Incorporation	IMISCOE RES	2014
+Holme, P	 Modern temporal network theory: a colloquium	EUR PHYS J B	2015
+Lu, LY	 Recommender systems	PHYS REP	2012
+Aceto, G	 The role of Information and Communication Technologies in healthcare: taxonomies, perspectives, and challenges	J NETW COMPUT APPL	2018
+Simon, BM	 DATA-GENERATING PATENTS	NORTHWEST U LAW REV	2017
+von Humboldt, S	 Correlates of Adjustment to Aging	INT PERSPECT AGING	2016
+Greenberg, SA	 How citation distortions create unfounded authority: analysis of a citation network	BRIT MED J	2009
+Caiani, M	 European and American Extreme Right Groups and the Internet	*****	2013
+Goyal, S	 Connections: An Introduction to the Economics of Networks	*****	2007
+Trimikliniotis, N	 Mobile Commons, Migrant Digitalities and the Right to the City	PALGRAVE PIVOT	2015
+Jedlicka, D	 Affinographs: A Dynamic Method for Assessment of Individuals, Couples, Families, and Households	*****	2011
+```
