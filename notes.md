@@ -186,6 +186,7 @@ Coleman - join all the nodes which has 94
 > cat(paste("*vertices ",nw),C,sep="\n",file=out)
 > close(out)
 ``` 
+Because of the strange behavior of R's cat function in the file `shrink.clu` values 100000, 200000, ..., 1000000 are written in exponential form 1e+05, 2e+05, ..., 1e+06. We manually corrected these values.
 
 
 ### Citation network
