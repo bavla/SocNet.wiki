@@ -140,7 +140,14 @@ but there are a lot of cases in complete.WoS.file when it is written as publishe
 186381                987.0000   COLEMAN_J(1988)94:S95
 ```
 
+Wasserman, Stanley, and Katherine Faust. Social network analysis: Methods and applications. Vol. 8. Cambridge university press, 1994.
+
+Stanley Wasserman, Joseph Galaskiewicz (eds). Advances in Social Network Analysis: Research in the Social and Behavioral Sciences. Volume 171 of SAGE Focus Editions, 1994.
+
+
 Mark S. Granovetter. The Strength of Weak Ties. The American Journal of Sociology, Vol. 78, No. 6. (May, 1973), pp. 1360-1380.
+
+Coleman, James S. "Social capital in the creation of human capital." American journal of sociology 94 (1988): S95-S120.
 
 Search for possible matching:
 
