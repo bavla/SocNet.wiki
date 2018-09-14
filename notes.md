@@ -247,12 +247,7 @@ http://vlado.fmf.uni-lj.si/dl/WoS/SN17-sep.zip  http://vlado.fmf.uni-lj.si/dl/Wo
 > cat(paste("*vertices ",nN),D,sep="\n",file=out)
 > close(out)
 ```
-
-### To be done 
-* clean the WoS file 
-* generate files
-* generate numbers (search) 
-* to replace some numbers in R program 
+http://vlado.fmf.uni-lj.si/dl/WoS/cluN.zip
 
 ## Analysis 
   * [[Citation network|Cite]]
