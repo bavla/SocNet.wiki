@@ -139,8 +139,12 @@ but there are a lot of cases in complete.WoS.file when it is written as publishe
 566                   753.0000   COLEMAN_J(1988)94:95
 186381                987.0000   COLEMAN_J(1988)94:S95
 ```
-Search for poddible matching:
-Network - 
+
+Mark S. Granovetter. The Strength of Weak Ties. The American Journal of Sociology, Vol. 78, No. 6. (May, 1973), pp. 1360-1380.
+
+Search for possible matching:
+
+Network / Info / Vertex Label -> Vertex Number 
 
 Coleman - join all the nodes which has 94
 
