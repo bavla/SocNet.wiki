@@ -157,7 +157,7 @@ Coleman - join all the nodes which has 94
 
 ```
 > setwd("C:/Users/batagelj/work/Python/WoS/SocNet/2018/WoS")
-> nw <- 1297260
+> nw <- 1297257
 > C <- 1:nw
 > # BOYD_D(2007)13
 > boyd <- c(225412,237557,253023,267990,314522,318983,318984,330690,621030,681309,
