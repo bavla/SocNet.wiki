@@ -482,3 +482,5 @@ Trimikliniotis, N	 Mobile Commons, Migrant Digitalities and the Right to the Cit
 Jedlicka, D	 Affinographs: A Dynamic Method for Assessment of Individuals, Couples, Families, and Households	*****	2011
 ```
 Distribution: [Made a Plot in R](https://github.com/bavla/SocNet/blob/master/analysis/Rplot_Outdegree.png)
+
+Link to [scale-free network model](http://vladowiki.fmf.uni-lj.si/doku.php?id=ru:hse:snet:csnet3#barabasigame)
