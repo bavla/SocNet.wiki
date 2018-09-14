@@ -157,7 +157,7 @@ Saved vector as WK_Indegree
 
 ## Outdegree
 Frequency distribution of cluster values:
-
+```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
          0   1258750   94.6755   1258750   94.6755 M NEEDS LATINO YOU 2
@@ -218,7 +218,6 @@ Frequency distribution of cluster values:
         61         1    0.0001   1329540   99.9998 MARCA_D(2012)222:3
         66         1    0.0001   1329541   99.9999 ESTRIN_D(2010)14:12
         84         1    0.0001   1329542  100.0000 WHITE_J(2014)57:642
- ----------------------------------------------------------------
        Sum   1329542  100.0000
 ```
 Saved partition WK_Oitdegree.clu 
