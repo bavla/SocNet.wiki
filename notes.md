@@ -254,3 +254,5 @@ http://vlado.fmf.uni-lj.si/dl/WoS/cluN.zip
   * [[WA network|WA]]
   * [[WJ network|WJ]]
   * [[WK network|WK]]
+  * [[Bounded citation network|Bound]]
+  * [[Coauthorship netw|Coauthor]]
