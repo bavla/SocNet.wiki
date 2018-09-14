@@ -272,6 +272,8 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                   1442242.0000
 ```
+Make partition 
+Partitions - Excract 1st (Outdegree pertition) from 2nd (2-mode partition) [1] - Look at info 
 ```
 Frequency distribution of cluster values:
 
