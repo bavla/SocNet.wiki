@@ -242,9 +242,9 @@ http://vlado.fmf.uni-lj.si/dl/WoS/SN17-sep.zip  http://vlado.fmf.uni-lj.si/dl/Wo
 
 ```
 > Y <- read.csv("./DC.clu",header=FALSE,skip=2)$V1 
-> D <- Y[-all]; nN <- length(N)
+> D <- Y[-all]; nN <- length(D)
 > out <- file("DCn.clu","w")
-> cat(paste("*vertices ",nN),N,sep="\n",file=out)
+> cat(paste("*vertices ",nN),D,sep="\n",file=out)
 > close(out)
 ```
 
