@@ -119,7 +119,11 @@ After changing the WoS clean file into `cleanNew.WoS` we generate again using Wo
 
 The other 'top problems' can be resolved by constructing an equivalence partition and shrinking Pajek networks.
 
-The Boyd`s [work](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1083-6101.2007.00393.x?scrollTo=references) is published in 2007, but there are a lot of cases in complete.WoS.file when it is written as published in 2008. 
+The Boyd`s [work](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1083-6101.2007.00393.x?scrollTo=references) was published in 2007
+
+Boyd, Danah M., and Nicole B. Ellison. "Social network sites: Definition, history, and scholarship." Journal of computer‐mediated Communication 13.1 (2007): 210-230.
+
+but there are a lot of cases in complete.WoS.file when it is written as published in 2008. 
 
 ```
 238102                263.0000   BOYD_D(2008)13:210
