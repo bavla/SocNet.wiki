@@ -1,34 +1,34 @@
 # Citation network
 ```
 ==============================================================================
-1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\September 2018\FINAL\CiteN.net (1297259)
+1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\September 2018\Sept 14\Sn17new\CiteN.net (1297133)
 ==============================================================================
-Number of vertices (n): 1297259
+Number of vertices (n): 1297133
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Number of lines with value=1        2744456              0
-Number of lines with value#1           9299              0
+Number of lines with value=1        2744482              0
+Number of lines with value#1           9285              0
 ----------------------------------------------------------
-Total number of lines               2753755              0
+Total number of lines               2753767              0
 ----------------------------------------------------------
 Number of loops                         134              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 
 Density [loops allowed] = 0.00000164
-Average Degree = 4.24549762
+Average Degree = 4.24592852
 ```
 We removed loops and set all line values to 1
 ```
 ==============================================================================
-3. All line values of N2 set to 1 (1297259)
+3. All line values of N2 set to 1 (1297133)
 ==============================================================================
-Number of vertices (n): 1297259
+Number of vertices (n): 1297133
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Total number of lines               2753621              0
+Total number of lines               2753633              0
 ----------------------------------------------------------
 Number of loops                           0              0
 Number of multiple lines                  0              0
@@ -36,5 +36,5 @@ Number of multiple lines                  0              0
 
 Density1 [loops allowed]    = 0.00000164
 Density2 [no loops allowed] = 0.00000164
-Average Degree = 4.24529103
+Average Degree = 4.24572191
 ```
