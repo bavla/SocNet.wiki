@@ -220,4 +220,4 @@ Frequency distribution of cluster values:
         84         1    0.0001   1329542  100.0000 WHITE_J(2014)57:642
        Sum   1329542  100.0000
 ```
-Saved partition WK_Oitdegree.clu 
+Saved partition WK_Outdegree.clu 
