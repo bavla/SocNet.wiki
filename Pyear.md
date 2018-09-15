@@ -52,3 +52,5 @@ Achieved convergence tolerance: 8.922e-06
 ```
 
 ![Publication year distribution](https://github.com/bavla/SocNet/blob/master/analysis/year/pubYear.png)
+
+Vladimir Batagelj, Patrick Doreian, Anuška Ferligoj and Nataša Kejžar: Understanding Large Temporal Networks and Spatial Networks: Exploration, Pattern Searching, Visualization and Network Evolution. Wiley Series in Computational and Quantitative Social Science. Wiley, 2014. p 35-37.
