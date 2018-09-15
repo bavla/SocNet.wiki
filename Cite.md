@@ -1,44 +1,8 @@
 # Citation network
 ## Network information 
-```
-==============================================================================
-1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\September 2018\Sept 14\Sn17new\CiteN.net (1297133)
-==============================================================================
-Number of vertices (n): 1297133
-----------------------------------------------------------
-                                       Arcs          Edges
-----------------------------------------------------------
-Number of lines with value=1        2744482              0
-Number of lines with value#1           9285              0
-----------------------------------------------------------
-Total number of lines               2753767              0
-----------------------------------------------------------
-Number of loops                         134              0
-Number of multiple lines                  0              0
-----------------------------------------------------------
 
-Density [loops allowed] = 0.00000164
-Average Degree = 4.24592852
-```
-We removed loops and set all line values to 1
-```
-==============================================================================
-3. All line values of N2 set to 1 (1297133)
-==============================================================================
-Number of vertices (n): 1297133
-----------------------------------------------------------
-                                       Arcs          Edges
-----------------------------------------------------------
-Total number of lines               2753633              0
-----------------------------------------------------------
-Number of loops                           0              0
-Number of multiple lines                  0              0
-----------------------------------------------------------
+The network `CiteN.net` is directed and has 1297133 nodes and 2753767 arcs; 9285 arcs have weight larger than 1. It contains also 134 loops. We removed loops and set all arc weights to 1. The cleaned network has 1297133 nodes and 2753633 arcs.
 
-Density1 [loops allowed]    = 0.00000164
-Density2 [no loops allowed] = 0.00000164
-Average Degree = 4.24572191
-```
 ## Indegree
 ```
 ==============================================================================
