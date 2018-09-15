@@ -49,3 +49,5 @@ Number of iterations to convergence: 6
 Achieved convergence tolerance: 8.922e-06
 > lines(year,predict(model,list(x=2019-year)),col="red",lw=2)
 ```
+
+![Publication year distribution](https://github.com/bavla/SocNet/blob/master/analysis/year/pubYear.png)
