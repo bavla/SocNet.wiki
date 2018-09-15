@@ -20,6 +20,25 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00002778
 Average Degree = 1.75649961
 ```
+Set all line values = 1
+```
+==============================================================================
+Info on 2-Mode Network 45. All line values of N8 set to 1 (1329542)
+==============================================================================
+Number of vertices (n): 1329542
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines               1167670              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=1297133, Cols=32409
+Density [2-Mode] = 0.00002778
+Average Degree = 1.75649961
+```
 ```
 ==============================================================================
 9. 2-Mode partition of N8 (1329542)
@@ -47,7 +66,7 @@ N K	32409
 ## Indegree
 ```
 ==============================================================================
-9. Input Degree of N8 (1329542)
+19. Input Degree of N45 (1329542)
 ==============================================================================
 Dimension: 1329542
 The lowest value:                         0.0000
@@ -160,10 +179,9 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                   1167670.0000
 ```
-Saved vector as WK_Indegree
+Saved vector as WK_IndegreeN
 
 ## Outdegree
-Frequency distribution of cluster values:
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
