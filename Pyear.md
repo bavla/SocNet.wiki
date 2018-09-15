@@ -1,6 +1,7 @@
 # Year of publication
-
+**September 15, 2018**
 ```
+> setwd("C:/Users/batagelj/work/Python/WoS/SocNet/2018/WoS")
 > Y <- read.csv("./yearN.clu",header=FALSE,skip=2)$V1
 > t <- table(Y)
 > t
