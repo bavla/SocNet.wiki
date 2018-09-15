@@ -249,7 +249,8 @@ http://vlado.fmf.uni-lj.si/dl/WoS/SN17-sep.zip  http://vlado.fmf.uni-lj.si/dl/Wo
 ```
 http://vlado.fmf.uni-lj.si/dl/WoS/cluN.zip
 
-## Analysis 
+## Analyses 
+  * [[Year of publication|Pyear]]
   * [[Citation network|Cite]]
   * [[WA network|WA]]
   * [[WJ network|WJ]]
