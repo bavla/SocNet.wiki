@@ -119,109 +119,115 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                   2753633.0000
 ```
-Table with articles information: 
+Table with articles information: (UPD)
 ```
-author	title	journal	year
-Wasserman, S 	 Social Network Analysis: Methods and Applications	*****	1994
-GRANOVET.MS	 STRENGTH OF WEAK TIES	AMER J SOCIOL	1973
-Watts, DJ	 Collective dynamics of 'small-world' networks	NATURE	1998
-Barabasi, AL	 Emergence of scaling in random networks	SCIENCE	1999
-FREEMAN, LC	 CENTRALITY IN SOCIAL NETWORKS CONCEPTUAL CLARIFICATION	SOC NETWORKS	1979
-Boyd, DM	 Social network sites: Definition, history, and scholarship	J COMPUT-MEDIAT COMM	2007
-McPherson, M	 Birds of a feather: Homophily in social networks	ANNU REV SOCIOL	2001
-Burt, RS 	 Structural Holes: The Social Structure of Competition	*****	1992
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Newman, MEJ	 The structure and function of complex networks	SIAM REV	2003
-Girvan, M	 Community structure in social and biological networks	PROC NAT ACAD SCI USA	2002
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Albert, R	 Statistical mechanics of complex networks	REV MOD PHYS	2002
-GRANOVETTER, M	 ECONOMIC-ACTION AND SOCIAL-STRUCTURE - THE PROBLEM OF EMBEDDEDNESS	AMER J SOCIOL	1985
-Scott, J	 Social Network Analysis: A Handbook	*****	2000
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Newman, MEJ	 Finding and evaluating community structure in networks	PHYS REV E	2004
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Fortunato, S	 Community detection in graphs	PHYS REP	2010
-Borgatti, SP	 Ucinet for Windows: Software for Social Network Analysis	*****	2002
-Christakis, NA	 The spread of obesity in a large social network over 32 years	N ENGL J MED	2007
-FREEMAN, LC	 SET OF MEASURES OF CENTRALITY BASED ON BETWEENNESS	SOCIOMETRY	1977
-Hanneman, RA	 Introduction to social network methods	*****	2005
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Kaplan, AM	 Users of the world, unite! The challenges and opportunities of Social Media	BUS HORIZONS	2010
-Blondel, VD	 Fast unfolding of communities in large networks	J STAT MECH-THEORY E	2008
-Nahapiet, J	 Social capital, intellectual capital, and the organizational advantage	ACAD MANAGE REV	1998
-FORNELL, C	 EVALUATING STRUCTURAL EQUATION MODELS WITH UNOBSERVABLE VARIABLES AND MEASUREMENT ERROR	J MARKETING RES	1981
-Newman, MEJ	 Modularity and community structure in networks	PROC NAT ACAD SCI USA	2006
-Newman, MEJ	 The structure of scientific collaboration networks	PROC NAT ACAD SCI USA	2001
-Newman, MEJ 	 Networks: An Introduction	*****	2010
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Portes, A	 Social Capital: Its origins and applications in modern sociology	ANNU REV SOCIOL	1998
-Blei, DM	 Latent Dirichlet allocation	J MACH LEARN RES	2003
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Burt, RS	 Structural holes and good ideas	AMER J SOCIOL	2004
-Hansen, MT	 The search-transfer problem: The role of weak ties in sharing knowledge across organization subunits	ADMIN SCI QUART	1999
-Palla, G	 Uncovering the overlapping community structure of complex networks in nature and society	NATURE	2005
-Clauset, A	 Finding community structure in very large networks	PHYS REV E	2004
-BONACICH, P	 POWER AND CENTRALITY - A FAMILY OF MEASURES	AMER J SOCIOL	1987
-Erdos, P	 On random graphs I.	*****	1959
-Uzzi, B	 Social structure and competition in interfirm networks: The paradox of embeddedness	ADMIN SCI QUART	1997
-Rogers, Everett M	 Diffusion of innovations	*****	2003
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-BERKMAN, LF	 SOCIAL NETWORKS, HOST-RESISTANCE, AND MORTALITY - 9-YEAR FOLLOW-UP-STUDY OF ALAMEDA COUNTY RESIDENTS	AMER J EPIDEMIOL	1979
-Zachary, WW	 An information flow model for conflict and fission in small groups	*****	1977
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Borgatti, SP	 Network Analysis in the Social Sciences	SCIENCE	2009
-Newman, MEJ	 Clustering and preferential attachment in growing networks	PHYS REV E	2001
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Burt, Ronald S	 Brokerage and closure: An introduction to social capital	*****	2005
-Adler, PS	 Social capital: Prospects for a new concept	ACAD MANAGE REV	2002
-Christakis, NA	 The collective dynamics of smoking in a large social network	NEW ENGL J MED	2008
-Rogers, Everett M	 Diffusion of Innovation. 4th	*****	1995
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-BARON, RM	 THE MODERATOR MEDIATOR VARIABLE DISTINCTION IN SOCIAL PSYCHOLOGICAL-RESEARCH - CONCEPTUAL, STRATEGIC, AND STATISTICAL CONSIDERATIONS	J PERSONAL SOC PSYCHOL	1986
-GRANOVETTER, M	 THRESHOLD MODELS OF COLLECTIVE BEHAVIOR	AM J SOCIOL	1978
-Fischer, Claude S	 To dwell among friends: Personal networks in town and city	*****	1982
-Brin, S	 The anatomy of a large-scale hypertextual Web search engine	COMPUT NETWORKS ISDN	1998
-MARSDEN, PV	 NETWORK DATA AND MEASUREMENT	ANNU REV SOCIOL	1990
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Kleinberg, JM	 Authoritative sources in a hyperlinked environment	J ACM	1999
-Boccaletti, S	 Complex networks: Structure and dynamics	PHYS REP-REV SECT PHYS LETT	2006
-COHEN, S	 STRESS, SOCIAL SUPPORT, AND THE BUFFERING HYPOTHESIS	PSYCHOL BULL	1985
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Granovetter, MS	 The Structure of Weak Ties	*****	1983
-Borgatti, SP	 The network paradigm in organizational research: A review and typology	J MANAGE	2003
-Uzzi, B	 The sources and consequences of embeddedness for the economic performance of organizations: The network effect	AM SOCIOL REV	1996
-Domingos, Pedro	 Mining the network value of customers	*****	2001
-Podsakoff, PM	 Common method biases in behavioral research: A critical review of the literature and recommended remedies	J APPL PSYCHOL	2003
-Pastor-Satorras, R	 Epidemic spreading in scale-free networks	PHYS REV LETT	2001
-Glaser, Barney G	 The discovery of grounded theory: strategies for qualitative theory	*****	1967
-Easley, D	 Networks, Crowds, and Markets: Reasoning About a Highly Connected World	*****	2010
-Newman, MEJ	 Assortative mixing in networks	PHYS REV LETT	2002
-Liben-Nowell, D	 The link-prediction problem for social networks	J AM SOC INF SCI TECHNOL	2007
-Mislove, A	 Measurement and Analysis of Online Social Networks	*****	2007
-Reagans, R	 Network structure and knowledge transfer: The effects of cohesion and range	ADMIN SCI QUART	2003
-Snijders, TAB	 Introduction to stochastic actor-based models for network dynamics	SOC NETWORKS	2010
-DAVIS, FD	 PERCEIVED USEFULNESS, PERCEIVED EASE OF USE, AND USER ACCEPTANCE OF INFORMATION TECHNOLOGY	MIS QUART	1989
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Albert, R	 Error and attack tolerance of complex networks	NATURE	2000
-MARSDEN, PV	 CORE DISCUSSION NETWORKS OF AMERICANS	AMER SOCIOL REV	1987
-Newman, MEJ	 Fast algorithm for detecting community structure in networks	PHYS REV E	2004
-Watts, DJ	 Small Worlds: The Dynamics of Networks Between Order and Randomness	*****	1999
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Barabasi, AL	 Evolution of the social network of scientific collaborations	PHYSICA A	2002
-Goffman, Erving	 The presentation of self in everyday life	*****	1959
-Podolny, JM	 Resources and relationships: Social networks and mobility in the workplace	AMER SOCIOL REV	1997
-Centola, D	 The Spread of Behavior in an Online Social Network Experiment	SCIENCE	2010
-Sparrowe, RT	 Social networks and the performance of individuals and groups	ACAD MANAGE J	2001
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Borgatti, SP	 Centrality and network flow	SOC NETWORKS	2005
-COHEN, WM	 ABSORPTIVE-CAPACITY - A NEW PERSPECTIVE ON LEARNING AND INNOVATION	ADMIN SCI QUART	1990
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Robins, G	 An introduction to exponential random graph (p*) models for social networks	SOC NETWORKS	2007
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
-Wasserman, S	 Logit models and logistic regressions for social networks .1. An introduction to Markov graphs and p	PSYCHOMETRIKA	1996
-#Н/Д	#Н/Д	#Н/Д	#Н/Д
+	Indegree 							
+Id	Rank	Vertex	Value					
+-------	----------	----------	-----------------------------		author	title	journal	year
+WASSERMA_S(1994):	1	228	5348.0000		Wasserman, S 	 Social Network Analysis: Methods and Applications	*****	1994
+GRANOVET_M(1973)78:1360	2	120	4471.0000		GRANOVET.MS	 STRENGTH OF WEAK TIES	AMER J SOCIOL	1973
+WATTS_D(1998)393:440	3	1004	2906.0000		Watts, DJ	 Collective dynamics of 'small-world' networks	NATURE	1998
+BARABASI_A(1999)286:509	4	411	2614.0000		Barabasi, AL	 Emergence of scaling in random networks	SCIENCE	1999
+FREEMAN_L(1979)1:215	5	185	2561.0000		FREEMAN, LC	 CENTRALITY IN SOCIAL NETWORKS CONCEPTUAL CLARIFICATION	SOC NETWORKS	1979
+BOYD_D(2007)13:210	6	197201	2447.0000		Boyd, DM	 Social network sites: Definition, history, and scholarship	J COMPUT-MEDIAT COMM	2007
+MCPHERSO_M(2001)27:415	7	911	2429.0000		McPherson, M	 Birds of a feather: Homophily in social networks	ANNU REV SOCIOL	2001
+BURT_R(1992):	8	178	2330.0000		Burt, RS 	 Structural Holes: The Social Structure of Competition	*****	1992
+COLEMAN_J(1988)94:95	9	566	1886.0000		Coleman, JS	Social capital in the creation of human capital. 	"American Journal of Sociology, 94,
+95-120. "	1988
+NEWMAN_M(2003)45:167	10	253	1572.0000		Newman, MEJ	 The structure and function of complex networks	SIAM REV	2003
+GIRVAN_M(2002)99:7821	11	2490	1520.0000		Girvan, M	 Community structure in social and biological networks	PROC NAT ACAD SCI USA	2002
+PUTNAM_R(2000):	12	611	1510.0000		Putnam RD.	Bowling alone: America’s declining social capital	*****	2000
+ALBERT_R(2002)74:47	13	959	1285.0000		Albert, R	 Statistical mechanics of complex networks	REV MOD PHYS	2002
+GRANOVET_M(1985)91:481	14	1763	1240.0000		GRANOVETTER, M	 ECONOMIC-ACTION AND SOCIAL-STRUCTURE - THE PROBLEM OF EMBEDDEDNESS	AMER J SOCIOL	1985
+SCOTT_J(2000):	15	2375	1192.0000		Scott, J	 Social Network Analysis: A Handbook	*****	2000
+EVERETT_M(2002):	16	198814	1171.0000		Everett, MG	Ucinet for Windows: Software for social network analysis	*****	2002
+NEWMAN_M(2004)69:026113	17	2497	1166.0000		Newman, MEJ	 Finding and evaluating community structure in networks	PHYS REV E	2004
+COLEMAN_J(1990):	18	2296	1093.0000		Coleman,J.	Foundations of Social Theory	*****	1990
+STEINFIE_C(2007)12:1143	19	221611	1058.0000		Steinfield C	The benefits of Facebook “friends:” Social capital and college students’ use of online social network sites.	 Journal of Computer‐Mediated Communication. 	2007
+FORTUNAT_S(2010)486:75	20	196718	1034.0000		Fortunato, S	 Community detection in graphs	PHYS REP	2010
+BORGATTI_S(2002):	21	172	999.0000		Borgatti, SP	 Ucinet for Windows: Software for Social Network Analysis	*****	2002
+CHRISTAK_N(2007)357:370	22	3871	945.0000		Christakis, NA	 The spread of obesity in a large social network over 32 years	N ENGL J MED	2007
+FREEMAN_L(1977)40:35	23	184	867.0000		FREEMAN, LC	 SET OF MEASURES OF CENTRALITY BASED ON BETWEENNESS	SOCIOMETRY	1977
+HANNEMAN_R(2005):	24	8907	854.0000		Hanneman, RA	 Introduction to social network methods	*****	2005
+LIN_N(2001):	25	1780	800.0000		Lin, N	 Social capital. A theory of social structure and action.	*****	2001
+KAPLAN_A(2010)53:59	26	201340	757.0000		Kaplan, AM	 Users of the world, unite! The challenges and opportunities of Social Media	BUS HORIZONS	2010
+BLONDEL_V(2008):P10008	27	196703	756.0000		Blondel, VD	 Fast unfolding of communities in large networks	J STAT MECH-THEORY E	2008
+NAHAPIET_J(1998)23:242	28	2441	742.0000		Nahapiet, J	 Social capital, intellectual capital, and the organizational advantage	ACAD MANAGE REV	1998
+FORNELL_C(1981)18:39	29	13489	740.0000		FORNELL, C	 EVALUATING STRUCTURAL EQUATION MODELS WITH UNOBSERVABLE VARIABLES AND MEASUREMENT ERROR	J MARKETING RES	1981
+NEWMAN_M(2006)103:8577	30	24931	740.0000		Newman, MEJ	 Modularity and community structure in networks	PROC NAT ACAD SCI USA	2006
+NEWMAN_M(2001)98:404	31	994	734.0000		Newman, MEJ	 The structure of scientific collaboration networks	PROC NAT ACAD SCI USA	2001
+NEWMAN_M(2010):	32	200088	719.0000		Newman, MEJ 	 Networks: An Introduction	*****	2010
+[ANONYMO(2012):	33	197017	706.0000		 			
+PORTES_A(1998)24:1	34	1169	701.0000		Portes, A	 Social Capital: Its origins and applications in modern sociology	ANNU REV SOCIOL	1998
+BLEI_D(2003)3:993	35	2127	687.0000		Blei, DM	 Latent Dirichlet allocation	J MACH LEARN RES	2003
+[ANONYMO(2011):	36	198010	674.0000					
+BURT_R(2004)110:349	37	690	670.0000		Burt, RS	 Structural holes and good ideas	AMER J SOCIOL	2004
+HANSEN_M(1999)44:82	38	1764	654.0000		Hansen, MT	 The search-transfer problem: The role of weak ties in sharing knowledge across organization subunits	ADMIN SCI QUART	1999
+PALLA_G(2005)435:814	39	2500	639.0000		Palla, G	 Uncovering the overlapping community structure of complex networks in nature and society	NATURE	2005
+CLAUSET_A(2004)70:066111	40	21842	634.0000		Clauset, A	 Finding community structure in very large networks	PHYS REV E	2004
+BONACICH_P(1987)92:1170	41	3739	629.0000		BONACICH, P	 POWER AND CENTRALITY - A FAMILY OF MEASURES	AMER J SOCIOL	1987
+ERDOS_P(1959)6:290	42	7774	628.0000		Erdos, P	 On random graphs I.	*****	1959
+UZZI_B(1997)42:35	43	2839	628.0000		Uzzi, B	 Social structure and competition in interfirm networks: The paradox of embeddedness	ADMIN SCI QUART	1997
+ROGERS_E(2003):	44	79	628.0000		Rogers, Everett M	 Diffusion of innovations	*****	2003
+[ANONYMO(2013):	45	197918	623.0000					
+PUTNAM_R(1993):	46	610	613.0000		Putnam RD.	Making democracy work: Civic institutions in modern Italy.	*****	1993
+BERKMAN_L(1979)109:186	47	2996	593.0000		BERKMAN, LF	 SOCIAL NETWORKS, HOST-RESISTANCE, AND MORTALITY - 9-YEAR FOLLOW-UP-STUDY OF ALAMEDA COUNTY RESIDENTS	AMER J EPIDEMIOL	1979
+ZACHARY_W(1977)33:452	48	8488	583.0000		Zachary, WW	 An information flow model for conflict and fission in small groups	*****	1977
+[ANONYMO(2010):	49	210042	574.0000					
+BORGATTI_S(2009)323:892	50	200781	572.0000		Borgatti, SP	 Network Analysis in the Social Sciences	SCIENCE	2009
+NEWMAN_M(2001)64:025102	51	1933	569.0000		Newman, MEJ	 Clustering and preferential attachment in growing networks	PHYS REV E	2001
+[ANONYMO(2014):	52	196542	569.0000					
+BURT_R(2005):	53	1753	565.0000		Burt, Ronald S	 Brokerage and closure: An introduction to social capital	*****	2005
+ADLER_P(2002)27:17	54	2384	561.0000		Adler, PS	 Social capital: Prospects for a new concept	ACAD MANAGE REV	2002
+CHRISTAK_N(2008)358:2249	55	201006	559.0000		Christakis, NA	 The collective dynamics of smoking in a large social network	NEW ENGL J MED	2008
+ROGERS_E(1995):	56	4409	555.0000		Rogers, Everett M	 Diffusion of Innovation. 4th	*****	1995
+MILGRAM_S(1967)1:61	57	5576	554.0000		Milgram, S	The small world problem	Psychology Today	1967
+BARON_R(1986)51:1173	58	3074	553.0000		BARON, RM	 THE MODERATOR MEDIATOR VARIABLE DISTINCTION IN SOCIAL PSYCHOLOGICAL-RESEARCH - CONCEPTUAL, STRATEGIC, AND STATISTICAL CONSIDERATIONS	J PERSONAL SOC PSYCHOL	1986
+GRANOVET_M(1978)83:1420	59	11489	550.0000		GRANOVETTER, M	 THRESHOLD MODELS OF COLLECTIVE BEHAVIOR	AM J SOCIOL	1978
+FISCHER_C(1982):	60	899	539.0000		Fischer, Claude S	 To dwell among friends: Personal networks in town and city	*****	1982
+BRIN_S(1998)30:107	61	25965	537.0000		Brin, S	 The anatomy of a large-scale hypertextual Web search engine	COMPUT NETWORKS ISDN	1998
+MARSDEN_P(1990)16:435	62	3940	524.0000		MARSDEN, PV	 NETWORK DATA AND MEASUREMENT	ANNU REV SOCIOL	1990
+KEMP_D(2003):137	63	220485	523.0000		Kempe, D	Maximizing the spread of influence through a social network	Proceedings of the ninth ACM SIGKDD international conference on Knowledge discovery and data mining	137
+KLEINBER_J(1999)46:604	64	11733	523.0000		Kleinberg, JM	 Authoritative sources in a hyperlinked environment	J ACM	1999
+BOCCALET_S(2006)424:175	65	964	517.0000		Boccaletti, S	 Complex networks: Structure and dynamics	PHYS REP-REV SECT PHYS LETT	2006
+COHEN_S(1985)98:310	66	14	517.0000		COHEN, S	 STRESS, SOCIAL SUPPORT, AND THE BUFFERING HYPOTHESIS	PSYCHOL BULL	1985
+BOURDIEU_P(1986):241	67	2288	516.0000		Bourdieu P.	The forms of capital	*****	1986
+GRANOVET_M(1983)1:203	68	43974	510.0000		Granovetter, MS	 The Structure of Weak Ties	*****	1983
+BORGATTI_S(2003)29:991	69	173	499.0000		Borgatti, SP	 The network paradigm in organizational research: A review and typology	J MANAGE	2003
+UZZI_B(1996)61:674	70	2099	494.0000		Uzzi, B	 The sources and consequences of embeddedness for the economic performance of organizations: The network effect	AM SOCIOL REV	1996
+DOMINGOS_P(2001):57	71	32028	493.0000		Domingos, Pedro	 Mining the network value of customers	*****	2001
+PODSAKOF_P(2003)88:879	72	35146	493.0000		Podsakoff, PM	 Common method biases in behavioral research: A critical review of the literature and recommended remedies	J APPL PSYCHOL	2003
+PASTOR-S_R(2001)86:3200	73	122052	483.0000		Pastor-Satorras, R	 Epidemic spreading in scale-free networks	PHYS REV LETT	2001
+GLASER_B(1967):	74	1573	481.0000		Glaser, Barney G	 The discovery of grounded theory: strategies for qualitative theory	*****	1967
+EASLEY_D(2010):	75	196250	479.0000		Easley, D	 Networks, Crowds, and Markets: Reasoning About a Highly Connected World	*****	2010
+NEWMAN_M(2002)89:208701	76	3895	478.0000		Newman, MEJ	 Assortative mixing in networks	PHYS REV LETT	2002
+LIBEN-NO_D(2007)58:1019	77	17240	476.0000		Liben-Nowell, D	 The link-prediction problem for social networks	J AM SOC INF SCI TECHNOL	2007
+MISLOVE_A(2007):29	78	205052	475.0000		Mislove, A	 Measurement and Analysis of Online Social Networks	*****	2007
+REAGANS_R(2003)48:240	79	1794	472.0000		Reagans, R	 Network structure and knowledge transfer: The effects of cohesion and range	ADMIN SCI QUART	2003
+SNIJDERS_T(2010)32:44	80	200817	472.0000		Snijders, TAB	 Introduction to stochastic actor-based models for network dynamics	SOC NETWORKS	2010
+DAVIS_F(1989)13:319	81	8958	472.0000		DAVIS, FD	 PERCEIVED USEFULNESS, PERCEIVED EASE OF USE, AND USER ACCEPTANCE OF INFORMATION TECHNOLOGY	MIS QUART	1989
+AJZEN_I(1991)50:179	82	3427	468.0000		Ajzen, I	The theory of planned behavior	"Organizational Behavior and
+Human Decision Processes"	1991
+ALBERT_R(2000)406:378	83	1900	464.0000		Albert, R	 Error and attack tolerance of complex networks	NATURE	2000
+MARSDEN_P(1987)52:122	84	8223	464.0000		MARSDEN, PV	 CORE DISCUSSION NETWORKS OF AMERICANS	AMER SOCIOL REV	1987
+NEWMAN_M(2004)69:066133	85	8524	455.0000		Newman, MEJ	 Fast algorithm for detecting community structure in networks	PHYS REV E	2004
+WATTS_D(1999):	86	3842	449.0000		Watts, DJ	 Small Worlds: The Dynamics of Networks Between Order and Randomness	*****	1999
+SCOTT_J(1991):	87	3978	448.0000		Scott, J	Social network analysis: A handbook 	*****	1991
+BARABASI_A(2002)311:590	88	1903	446.0000		Barabasi, AL	 Evolution of the social network of scientific collaborations	PHYSICA A	2002
+GOFFMAN_E(1959):	89	5274	445.0000		Goffman, Erving	 The presentation of self in everyday life	*****	1959
+PODOLNY_J(1997)62:673	90	1724	442.0000		Podolny, JM	 Resources and relationships: Social networks and mobility in the workplace	AMER SOCIOL REV	1997
+CENTOLA_D(2010)329:1194	91	205988	440.0000		Centola, D	 The Spread of Behavior in an Online Social Network Experiment	SCIENCE	2010
+SPARROWE_R(2001)44:316	92	82	440.0000		Sparrowe, RT	 Social networks and the performance of individuals and groups	ACAD MANAGE J	2001
+LESKOVEC_J(2007)1:1232727	93	205089	434.0000		Leskovec, J	The dynamics of viral marketing	ACM Transactions on the Web (TWEB).	2007
+BORGATTI_S(2005)27:55	94	12441	429.0000		Borgatti, SP	 Centrality and network flow	SOC NETWORKS	2005
+COHEN_W(1990)35:128	95	7988	428.0000		COHEN, WM	 ABSORPTIVE-CAPACITY - A NEW PERSPECTIVE ON LEARNING AND INNOVATION	ADMIN SCI QUART	1990
+JACKSON_M(2008):1	96	203830	427.0000		Jackson, M. 	Social and Economic Networks	*****	#Н/Д
+ROBINS_G(2007)29:173	97	18379	427.0000		Robins, G	 An introduction to exponential random graph (p*) models for social networks	SOC NETWORKS	2007
+[ANONYMO(2015):	98	196541	426.0000					
+WASSERMA_S(1996)61:401	99	1475	426.0000		Wasserman, S	 Logit models and logistic regressions for social networks .1. An introduction to Markov graphs and p	PSYCHOMETRIKA	1996
+LAVE_J(1991):	100	6275	425.0000		Lave, J 	Situated learning: Legitimate peripheral participation. 	*****	1991
+-------	----------	----------	-----------------------------					
+	Sum (all v	alues):	2753633.0000					
 ```
 Distribution: ![Made a Plot in R](https://github.com/bavla/SocNet/blob/master/analysis/Rplot_Indegree.png)
 
