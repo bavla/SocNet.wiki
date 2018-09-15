@@ -223,8 +223,68 @@ Robins, G	 An introduction to exponential random graph (p*) models for social ne
 Wasserman, S	 Logit models and logistic regressions for social networks .1. An introduction to Markov graphs and p	PSYCHOMETRIKA	1996
 #Н/Д	#Н/Д	#Н/Д	#Н/Д
 ```
-Distribution: [Made a Plot in R](https://github.com/bavla/SocNet/blob/master/analysis/Rplot_Indegree.png)
+Distribution: ![Made a Plot in R](https://github.com/bavla/SocNet/blob/master/analysis/Rplot_Indegree.png)
 
+### Fitting
+
+```
+> d <- read.csv("./CiteIndeg.vec",header=FALSE,skip=1)$V1
+> t <- table(d)
+> x <- as.numeric(names(t))
+> plot(x,t,log="xy",pch=16,cex=0.75,main="SN17 cite input degrees / logs")
+> len <- length(t)
+> z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+> plot(x,z,log="xy",pch=16,cex=0.75,xlab='deg',ylab='num', 
++  main="SN17 citation indegrees cumulative / logs")
+```
+![Cumulative citation indegree distribution](https://github.com/bavla/SocNet/blob/master/analysis/cite/CiteIndegCum.png)
+```
+> source("http://tuvalu.santafe.edu/~aaronc/powerlaws/plfit.r")
+> D <- d[d>0]
+> r <- plfit(D)
+> names(r)
+[1] "xmin"  "alpha" "D"    
+> r$alpha
+[1] 2.3
+> r$xmin
+[1] 3
+> r$D
+[1] 0.004159622
+> plot(x,t,log="xy",pch=16,main="SN17 citation indegrees / logs")
+> b <- 5.9
+> abline(b,-r$alpha,col="red",lw=2)
+```
+![plfit of SN17 citation indegree distribution](https://github.com/bavla/SocNet/blob/master/analysis/cite/CiteIndegplfit.png)
+```
+> library(poweRlaw)
+> P = displ$new(d[d>0])
+> estP = estimate_xmin(P)
+> estP$xmin
+[1] 3
+> P$setXmin(estP)
+> (est <- estimate_pars(P))
+$pars
+[1] 2.300701
+
+$value
+[1] 409888.5
+
+$counts
+function gradient 
+       5        5 
+
+$convergence
+[1] 0
+
+$message
+[1] "CONVERGENCE: REL_REDUCTION_OF_F <= FACTR*EPSMCH"
+
+attr(,"class")
+[1] "estimate_pars"
+> plot(P)
+> lines(P,col="red",lw=2)
+```
+![poweRlaw fit of SN17 citation indegree distribution](https://github.com/bavla/SocNet/blob/master/analysis/cite/CitepoweRlaw.png)
 ## Outdegree
 ```
 ==============================================================================
