@@ -154,5 +154,5 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                   1301276.0000
 ```
-Operations - Vector + Partition - Extract SubVector [2] (=70425 nodes)
+Operations - Vector + Partition - Extract SubVector [2] (=70425 nodes)   
 Saved vector as WJ_IndegreeN
