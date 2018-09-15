@@ -299,11 +299,11 @@ Highest values:
 Sum (all values):                   1167670.0000
 ```
 Saved as WK_OutdegreeN.vec
-### Partition 
-Outdegree partition 
-1-mode partition
-Partitions - ExtractSubParttitions (Second from First)
-Info
+### Partition   
+Outdegree partition    
+1-mode partition   
+Partitions - ExtractSubParttitions (Second from First)   
+Info   
 ```
   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
