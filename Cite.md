@@ -255,6 +255,11 @@ Distribution: ![Made a Plot in R](https://github.com/bavla/SocNet/blob/master/an
 > abline(b,-r$alpha,col="red",lw=2)
 ```
 ![plfit of SN17 citation indegree distribution](https://github.com/bavla/SocNet/blob/master/analysis/cite/CiteIndegplfit.png)
+
+Another option is to use the R package `poweRlaw`
+https://cran.r-project.org/web/packages/poweRlaw
+https://cran.r-project.org/web/packages/poweRlaw/vignettes/b_powerlaw_examples.pdf
+
 ```
 > library(poweRlaw)
 > P = displ$new(d[d>0])
