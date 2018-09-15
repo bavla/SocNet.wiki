@@ -40,6 +40,13 @@ Frequency distribution of cluster values:
 ```
 Set all line values = 1
 
+Table
+```
+	N nodes N arcs 
+WA 	1693105	1442242
+N W	1297133	
+N A	395972	
+```
 ## Indegree
 ```
 ==============================================================================
