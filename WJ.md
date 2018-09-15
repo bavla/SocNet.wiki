@@ -29,6 +29,8 @@ Network - 2-mode network - partition into 2 modes
  ----------------------------------------------------------------
        Sum   1367558  100.0000
 ```
+Set all line values = 1
+
 Table
 ```
 	N nodes N arcs 
@@ -39,7 +41,7 @@ N J	70425
 ## Indegree
 ```
 ==============================================================================
-6. Input Degree of N7 (1367558)
+17. Input Degree of N44 (1367558)
 ==============================================================================
 Dimension: 1367558
 The lowest value:                         0.0000
@@ -152,5 +154,5 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                   1301276.0000
 ```
-Operations - Vector + Partition - Extract SubVector [2]
-Saved vector as WJ_Indegree
+Operations - Vector + Partition - Extract SubVector [2] (=70425 nodes)
+Saved vector as WJ_IndegreeN
