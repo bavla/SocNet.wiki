@@ -260,6 +260,8 @@ http://tuvalu.santafe.edu/~aaronc/powerlaws
 > b <- 5.9
 > abline(b,-r$alpha,col="red",lw=2)
 ```
+Find somewhere how to compute the parameter b.
+
 ![plfit of SN17 citation indegree distribution](https://github.com/bavla/SocNet/blob/master/analysis/cite/CiteIndegplfit.png)
 
 Another option is to use the R package `poweRlaw`
