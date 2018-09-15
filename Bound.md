@@ -139,7 +139,7 @@ Island4 = 138
 Island5 = 65    
 Islands1-3 = 36   
 
-#Tables of network size: 
+#Table of network size: 
 ```
 	        N nodes  N arcs 	
 CiteN_orig	1297133	2753767	
