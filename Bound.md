@@ -5,6 +5,7 @@
 [Derived networks analysis](http://vladowiki.fmf.uni-lj.si/doku.php?id=notes:bm2:dera)   
 [biblio macros](https://github.com/bavla/biblio/tree/master/Pajek/macro)
 
+## Cleaning from anonimous 
 Key words
 ```
 ‘‘[ANON’’,
@@ -41,6 +42,7 @@ Binaraze pertition
  ----------------------------------------------------------------
        Sum   1297133  100.0000
 ```
+## Boundary problem  
 Vector - Indegree
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
@@ -87,9 +89,58 @@ Partitions - Min
  ----------------------------------------------------------------
        Sum   1297133  100.0000
 ```
-Boundary network - CiteB
+## Boundary network - CiteB
+Info on network 
+```
+==============================================================================
+9. CiteB (222086)
+==============================================================================
+Number of vertices (n): 222086
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines               1521434              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
-* Structure of strong components
-* Titles + Abstracts for pathes and islands 
-* Upload files 
-* Tables of networks (size) 
+Density1 [loops allowed]    = 0.00003085
+Density2 [no loops allowed] = 0.00003085
+Average Degree = 13.70130490
+```
+## SPC 
+Strong components = 103 nodes 
+Preprint transformation 
+```
+==============================================================================
+11. Preprint Transformation of N9 (222189)
+==============================================================================
+Number of vertices (n): 222189
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines               1521658              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00003082
+Density2 [no loops allowed] = 0.00003082
+Average Degree = 13.69696970
+```
+Search path count 
+CPM = 59 nodes  
+Main path = 59 nodes 
+Key Routes [1-100] = 127 
+Islands = 239 nodes
+Island4 = 138
+Island5 = 65 
+Islands1-3 = 36 
+
+## To be done 
+* Structure of strong components - EXTRACTED TITLES 
+* Titles + Abstracts for pathes and islands - EXTRACTED TITLES
+* Upload files - DONE
+* Tables of networks (size) - DONE 
