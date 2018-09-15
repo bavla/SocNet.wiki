@@ -33,7 +33,7 @@ Create Partition - Mathcing regular expression - ^[ANON
  ----------------------------------------------------------------
        Sum   1297133  100.0000
 ```
-Binaraze pertition 
+Binaraze partition 
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
@@ -89,7 +89,7 @@ Partitions - Min
  ----------------------------------------------------------------
        Sum   1297133  100.0000
 ```
-## Boundary network - CiteB
+## Boundary network - CiteB   
 Info on network 
 ```
 ==============================================================================
@@ -110,8 +110,8 @@ Density2 [no loops allowed] = 0.00003085
 Average Degree = 13.70130490
 ```
 ## SPC 
-Strong components = 103 nodes 
-Preprint transformation 
+Strong components = 103 nodes   
+Preprint transformation   
 ```
 ==============================================================================
 11. Preprint Transformation of N9 (222189)
@@ -130,14 +130,24 @@ Density1 [loops allowed]    = 0.00003082
 Density2 [no loops allowed] = 0.00003082
 Average Degree = 13.69696970
 ```
-Search path count 
-CPM = 59 nodes  
-Main path = 59 nodes 
-Key Routes [1-100] = 127 
-Islands = 239 nodes
-Island4 = 138
-Island5 = 65 
-Islands1-3 = 36 
+Search path count   
+CPM = 59 nodes     
+Main path = 59 nodes    
+Key Routes [1-100] = 127    
+Islands = 239 nodes   
+Island4 = 138   
+Island5 = 65    
+Islands1-3 = 36   
+
+#Tables of network size: 
+```
+	        N nodes  N arcs 	
+CiteN_orig	1297133	2753767	
+CiteN_clean	1297133	2753633	
+CiteB*	        222086	1521434	   *  Bounded + Anon cleaned 
+CiteB_trans**	222189	1521658	   ** After preprint transformation 
+```
+ 
 
 ## To be done 
 * Structure of strong components - EXTRACTED TITLES 
