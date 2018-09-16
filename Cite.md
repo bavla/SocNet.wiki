@@ -263,7 +263,8 @@ http://tuvalu.santafe.edu/~aaronc/powerlaws
 > r$D
 [1] 0.004159622
 > plot(x,t,log="xy",pch=16,main="SN17 citation indegrees / logs")
-> b <- 5.9
+> (b <- log10(as.numeric(f[4]))+r$alpha*log10(estP$xmin))
+[1] 5.861861
 > abline(b,-r$alpha,col="red",lw=2)
 ```
 Find somewhere how to compute the parameter b.
