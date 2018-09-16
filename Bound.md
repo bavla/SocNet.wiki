@@ -185,7 +185,7 @@ Search path count
 CPM = 59 nodes     
 Main path = 59 nodes    
 Key Routes [1-100] = 127  
-[titles](https://github.com/bavla/SocNet/blob/master/analysis/cite/Key%20Route%20and%20SPM%20path_titles.xlsx) for Key Route and CPM (=Main path, checked)   
+[titles](https://github.com/bavla/SocNet/blob/master/analysis/cite/Key%20Route%20and%20SPM%20path_titles.xlsx) for Key Routes and CPM (=Main path, checked)   
 
 Islands = 239 nodes   
 Island4 = 138   
@@ -202,7 +202,7 @@ CiteB_trans**	222189	1521658	   ** After preprint transformation
 ```
 
 ## To be done 
-* Structure of strong components - EXTRACTED TITLES 
-* Titles + Abstracts for pathes and islands - EXTRACTED TITLES
+* Structure of strong components - DONE, QUESTION 
+* Titles + Abstracts for pathes and islands - DONE FOR KEY ROUTES, CPM, MAIN PATH (ISLANDS TO BE DONE)
 * Upload files - DONE
 * Tables of networks (size) - DONE 
