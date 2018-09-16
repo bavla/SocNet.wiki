@@ -184,7 +184,9 @@ Average Degree = 13.69696970
 Search path count   
 CPM = 59 nodes     
 Main path = 59 nodes    
-Key Routes [1-100] = 127    
+Key Routes [1-100] = 127  
+[titles](https://github.com/bavla/SocNet/blob/master/analysis/cite/Key%20Route%20and%20SPM%20path_titles.xlsx) for Key Route and CPM (=Main path, checked)   
+
 Islands = 239 nodes   
 Island4 = 138   
 Island5 = 65    
@@ -198,7 +200,6 @@ CiteN_clean	1297133	2753633
 CiteB*	        222086	1521434	   *  Bounded + Anon cleaned 
 CiteB_trans**	222189	1521658	   ** After preprint transformation 
 ```
- 
 
 ## To be done 
 * Structure of strong components - EXTRACTED TITLES 
