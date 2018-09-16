@@ -111,9 +111,9 @@ Average Degree = 13.70130490
 ```
 ## SPC 
 ### Strong components   
-We found 103 nodes 
-[titles](https://github.com/bavla/SocNet/blob/master/analysis/cite/Cite_Strong_titles%20and%20groups.xlsx)   
-[picture](https://github.com/bavla/SocNet/blob/master/analysis/cite/Cite_strong%20comp.PNG)
+We found 103 nodes    
+[titles](https://github.com/bavla/SocNet/blob/master/analysis/cite/Cite_Strong_titles%20and%20groups.xlsx)      
+[picture](https://github.com/bavla/SocNet/blob/master/analysis/cite/Cite_strong%20comp.PNG)      
 !!! There is something sgrange, however. The number of clusters should be the following, but on the picture they are different.
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
