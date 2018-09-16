@@ -267,7 +267,19 @@ http://tuvalu.santafe.edu/~aaronc/powerlaws
 [1] 5.861861
 > abline(b,-r$alpha,col="red",lw=2)
 ```
-Find somewhere how to compute the parameter b.
+**Note:** The parameter b of the line y = a.x + b is not returned by the `plfit` procedure. 
+
+The power law (frequency) distribution has the form Y(X) = (α - 1)/Xmin (X/Xmin)^(-α). Denoting y = log Y and x = log X we get
+
+y = log Y = -α.x + log((α-1).Xmin^(α-1))
+
+Therefore a = -α . Assuming that the point (Xmin, Y(Xmin)) belongs to the line we get
+
+log Y(Xmin) = -α.log Xmin + b
+
+and finally
+
+b = log Y(Xmin) + α.log Xmin
 
 ![plfit of SN17 citation indegree distribution](https://github.com/bavla/SocNet/blob/master/analysis/cite/CiteIndegplfit.png)
 
