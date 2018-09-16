@@ -281,6 +281,8 @@ and finally
 
 b = log Y(Xmin) + α.log Xmin
 
+In plfit logarithms base 10 are used.
+
 ![plfit of SN17 citation indegree distribution](https://github.com/bavla/SocNet/blob/master/analysis/cite/CiteIndegplfit.png)
 
 Another option is to use the R package `poweRlaw`
