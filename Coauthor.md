@@ -231,8 +231,8 @@ Idea for analysis: Look at the structure, PS-cores and Islands
 
 Chjose WAr Simpl 
 Info - Rows (70792) 
-play macro2p.mcr (Newman`s normalization)   
--> Normalized 2-mode network N`   
+play macro2p.mcr (Newman`s normalization)    
+= Normalized 2-mode network N`   
 
 Standard Normalized netw N - Transpose - > Transposed norm netw N - as 1st network (from the Cn) 
 Newmans norm (Normalized 2-mode network N`) - as 2nd network 
