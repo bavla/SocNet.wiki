@@ -78,9 +78,6 @@ Partition - Indegree
 Operation - Network + Partition   
 Got and saved network Co_Pairs.net (47 nodes)   
 
-### N of works 
-Counted 
-
 ## 2nd Cn 
 Macro for network is norm2p. wWhen we use it, we should choose the number of rows, which is in our case (70792)   
 - Select: Transposed Network as 1st netw   (from 1st netw - Transposed WAr Simpl) 
@@ -164,10 +161,7 @@ Network/Create Vector/Centrality/Degree/Input
 Network/2-Mode Network/Partition into 2 Modes
 select the 2-Mode partition
 Operations/Vector+Partition/Extract SubVector [2]
-```
-46. Extracting from V45 vertices determined by C64 [2] (93012)
-```
-```
+(in our case - 46. Extracting from V45 vertices determined by C64 [2] (93012) ) 
 File/Vector/Change Label [author's total N of works]
 - select the Total contribution vector as First
 - select the author's total N of works vector as Second
@@ -183,8 +177,9 @@ select the self-sufficiency vector as Second
 Vectors/Subtract (First-Second) (1 - self-suff. = collaborativeness]
 File/Vector/Change Label [collaborativeness]
 ```
+Ordering
 ```
-#Order by self-contribution:
+Order by self-contribution:
 select the Total contribution vector
 Vector/Make Permutation - те, у кого больше, оказались с самыми высокими значениями permutation, поэтому: 
 Permutation/Mirror Permutation - сделали их на первых местах 
@@ -192,15 +187,15 @@ Operations/Network+Permutation/Reorder Network - по этому permutation и�
 File/Network/Change Label: Reordered Collaboration 2 [Cn]]
 Operations/Vector+Permutation/Reorder Vector - изменили порядок вектора self-contribution 
 File/Vector/Change Label [Ordered self-contribution]
-
+...
 select the author's total vector 
 Operations/Vector+Permutation/Reorder Vector - то же самое с вектором  author's total N of works 
 File/Vector/Change Label [Ordered total]
-
+...
 select the collaborativeness vector 
 Operations/Vector+Permutation/Reorder Vector
 File/Vector/Change Label [Ordered collaborativness]
-
+...
 the result is a table of 
 - ordered total contribution 
 - ordered total N of works 
