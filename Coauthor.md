@@ -1,8 +1,27 @@
 # Coauthorship network 
-We have WAr 
-! Simplification: set all line values = 1
-## 1st Co
-Got Co 
+for the future analysis we have WAr network (means reduced) 
+```
+==============================================================================
+Info on 2-Mode Network 3. WAr (163804)
+==============================================================================
+Number of vertices (n): 163804
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1         194228              0
+Number of lines with value#1          21673              0
+----------------------------------------------------------
+Total number of lines                215901              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+2-Mode Network: Rows=70792, Cols=93012
+Density [2-Mode] = 0.00003279
+Average Degree = 2.63608947
+```
+Before the analysis, Simplification is needed: set all line values = 1
+= WAr Simpl
 ```
 ==============================================================================
 Info on 2-Mode Network 11. WAr Simpl (163804)
@@ -21,11 +40,14 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00003279
 Average Degree = 2.63608947
 ```
-```
 
-```
-delete loops  
-make network symmetric   
+## 1st Co
+### Producing 
+Transposed WAr Simpl - as 1st network   
+WAr Simpl - as 2nd network  
+Multiply  
+Delete loops 
+Make network symmetric: bidirectional Arcs to Edges [MIN]  
 ```
 ==============================================================================
 7. Bidirected Arcs to Edges (MIN) of N6 (93012)
@@ -47,11 +69,15 @@ Density1 [loops allowed]    = 0.00006745
 Density2 [no loops allowed] = 0.00006745
 Average Degree = 6.27385714
 ```
-### 10 most collaborating pairs
-Looked at the line values, have chosen threshold 25 
-Removed lines with value lower then 25 
-Partition - Indegree 
-Operation - Network + Partition 
+Got the network for future analysis = Co_new (
+
+### Most collaborating pairs  
+Looked at the line values, have chosen threshold 20   
+Removed lines with value lower then 20   
+Partition - Indegree   
+Operation - Network + Partition   
+Got and saved network Co_Pairs.net (47 nodes)   
+
 ## 2n Cn 
 norm2p - (70792)    
 ### Collaborativeness index 
