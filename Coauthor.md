@@ -50,14 +50,14 @@ Delete loops
 Make network symmetric: bidirectional Arcs to Edges [MIN]  
 ```
 ==============================================================================
-7. Bidirected Arcs to Edges (MIN) of N6 (93012)
+16. Co_new (93012)
 ==============================================================================
 Number of vertices (n): 93012
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Number of lines with value=1              0         226243
-Number of lines with value#1              0          65529
+Number of lines with value=1              0         251440
+Number of lines with value#1              0          40332
 ----------------------------------------------------------
 Total number of lines                     0         291772
 ----------------------------------------------------------
@@ -69,7 +69,7 @@ Density1 [loops allowed]    = 0.00006745
 Density2 [no loops allowed] = 0.00006745
 Average Degree = 6.27385714
 ```
-Got the network for future analysis = Co_new (
+Got the network for future analysis = Co_new
 
 ### Most collaborating pairs  
 Looked at the line values, have chosen threshold 20   
@@ -78,12 +78,137 @@ Partition - Indegree
 Operation - Network + Partition   
 Got and saved network Co_Pairs.net (47 nodes)   
 
-## 2n Cn 
-norm2p - (70792)    
+### N of works 
+Counted 
+
+## 2nd Cn 
+Macro for network is norm2p. wWhen we use it, we should choose the number of rows, which is in our case (70792)   
+- Select: Transposed Network as 1st netw   (from 1st netw - Transposed WAr Simpl) 
+- Select: Normalized Network N as 2nd netw (by norm2p) 
+Networks - Multiply Networks
+
 ### Collaborativeness index 
-move the diagonal of Cn to a vector = total contribution   
-self-sufficiency [v] = total [v] / indegree [v]
+
+move the diagonal of Cn to a vector (get loops) = total contribution (in sense of fractional approach)  
+```
+==============================================================================
+22. Total contribution (93012)
+==============================================================================
+Dimension: 93012
+The lowest value:                         0.0079
+The highest value:                      126.6439
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      2039                    126.6439   WANG_Y
+         2       867                     98.1635   WANG_X
+         3      4204                     97.7171   CHEN_Y
+         4      1037                     94.4992   ZHANG_Y
+         5      4692                     91.2658   LIU_Y
+         6       215                     85.6072   LI_Y
+         7      3557                     85.2785   ZHANG_J
+         8      3077                     83.1227   LI_J
+         9       882                     81.6722   WANG_H
+        10       803                     79.2968   LEE_J
+        11      5840                     77.4610   LI_X
+        12       982                     74.9424   LEE_S
+        13       771                     72.8416   WANG_J
+        14      2719                     70.5825   KIM_J
+        15      1055                     65.1341   CHEN_H
+        16      3900                     64.2472   LIU_J
+        17      3817                     61.4511   WANG_L
+        18     14209                     59.5294   ZHANG_X
+        19      2749                     57.7679   KIM_H
+        20        86                     55.7338   BURT_R
+        21      3814                     54.0982   ZHANG_Z
+        22      3580                     53.9214   CHEN_C
+        23      3584                     51.9278   LIU_X
+        24      1965                     51.4290   WU_J
+        25      6272                     51.1730   WANG_S
+        26      1175                     50.9889   WANG_C
+        27        87                     50.7532   CHEN_L
+        28      9183                     50.6584   LI_H
+        29       122                     50.0167   NEWMAN_M
+        30      3391                     49.4898   CHEN_X
+        31      7864                     49.1012   JUNG_J
+        32       434                     47.9155   KIM_S
+        33      5282                     47.8651   ZHANG_L
+        34      2939                     47.0504   KIM_Y
+        35      5844                     46.3858   YANG_J
+        36      1911                     46.1875   DOREIAN_P
+        37       774                     46.0288   CHEN_J
+        38      1017                     44.6334   WANG_W
+        39      1677                     44.3685   CHEN_W
+        40      3556                     43.9575   WANG_Z
+        41      5600                     43.6040   LI_Z
+        42        95                     41.9385   PARK_H
+        43      6906                     41.2250   LI_C
+        44      2008                     41.2143   LIU_H
+        45      4075                     41.1250   ZHANG_H
+        46      3574                     40.5198   ZHANG_C
+        47      3816                     40.2577   LIU_L
+        48      1592                     40.0230   DUNBAR_R
+        49      4266                     39.5945   WU_Y
+        50      9845                     39.5476   YANG_Y
+--------------------------------------------------------
+Sum (all values):                     70748.0000
+
+```
+self-sufficiency [v] = total [v] (total contribution) / indegree [v] (author`s N of works) 
+I had a code, rewrote it:
+```
+select the WAr Simpl
+Network/Create Vector/Centrality/Degree/Input
+Network/2-Mode Network/Partition into 2 Modes
+select the 2-Mode partition
+Operations/Vector+Partition/Extract SubVector [2]
+```
+46. Extracting from V45 vertices determined by C64 [2] (93012)
+```
+```
+File/Vector/Change Label [author's total N of works]
+- select the Total contribution vector as First
+- select the author's total N of works vector as Second
+Vectors/Divide (First/Second)
+File/Vector/Change Label [self-sufficiency]
+```
 collaborativeness = 1 - self-sufficiency
+```
+select the Collaboration Cn network
+Vector/Create Constant Vector [OK]
+   Constant [1.0000] vector (93012) - по 1.0000 
+select the self-sufficiency vector as Second
+Vectors/Subtract (First-Second) (1 - self-suff. = collaborativeness]
+File/Vector/Change Label [collaborativeness]
+```
+```
+#Order by self-contribution:
+select the Total contribution vector
+Vector/Make Permutation - те, у кого больше, оказались с самыми высокими значениями permutation, поэтому: 
+Permutation/Mirror Permutation - сделали их на первых местах 
+Operations/Network+Permutation/Reorder Network - по этому permutation изменили порядок сети 
+File/Network/Change Label: Reordered Collaboration 2 [Cn]]
+Operations/Vector+Permutation/Reorder Vector - изменили порядок вектора self-contribution 
+File/Vector/Change Label [Ordered self-contribution]
+
+select the author's total vector 
+Operations/Vector+Permutation/Reorder Vector - то же самое с вектором  author's total N of works 
+File/Vector/Change Label [Ordered total]
+
+select the collaborativeness vector 
+Operations/Vector+Permutation/Reorder Vector
+File/Vector/Change Label [Ordered collaborativness]
+
+the result is a table of 
+- ordered total contribution 
+- ordered total N of works 
+- ordered collaborativeness
+Save them as vectors 
+Save the reordered networ 
+insert into Excel 
+```
 
 Total: 
 exclude Chinese 
