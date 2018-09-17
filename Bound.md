@@ -188,8 +188,8 @@ Key Routes [1-100] = 127
 [titles](https://github.com/bavla/SocNet/blob/master/analysis/cite/Key%20Route%20and%20SPM%20path_titles.xlsx) for Key Routes and CPM (=Main path, checked)   
 
 Islands = 239 nodes   
-Island4 = 138   
-Island5 = 65    
+Island4 = 138  (looks like key CPM and Key Routes) 
+Island5 = 65  (animal networks, deseases)   
 Islands1-3 = 36   
 
 #Table of network size: 
