@@ -324,10 +324,283 @@ Highest values:
        100       957                      0.0003   MILES_M(1994):
 --------------------------------------------------------
 Sum (all values):                         2.1354
-
+```
 Muliply with 1000000
 Islands (Vertex) 
 Table with 50 highest prob flow 
+
+? Look how paths goes from some certain works (Snijders) 
+```
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2002)3: (691)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2006): (692)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2006): (692)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2002)3: (691)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2002)3: (691)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2006): (692)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1996)21:149 (2562)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1999)23:241 (3044)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1997):493 (3045)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1994)22:342 (3957)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2001)31:361 (4429)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2003)27:123 (4430)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2005):215 (4432)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2007):41 (4433)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1999)22:161 (4551)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2006)36:99 (5078)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2001):361 (6316)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2002):117 (6317)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2005): (6318)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1999)20:27 (7030)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_C(1996): (7643)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1981)3:163 (8558)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(0):IN_PRESS_SOCIOLOGICA (8627)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2002)3:2 (8642)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2002): (8658)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1991)56:397 (9659)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1997)14:75 (9660)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2007)170:322 (9690)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1997):185 (10097)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1999)22:61 (10480)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1999): (12158)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1999)6:471 (12862)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2001): (19101)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2002):3 (19350)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2002)3:1 (20770)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1996)30:405 (24873)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1992)36:59 (25144)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1995)5:85 (27592)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1981): (30409)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2004): (30411)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1997): (31163)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1999)10:27 (32207)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2003):146 (33445)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2003): (33446)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2002)2: (34523)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2000): (39912)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1987)9:249 (40361)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1990)12:539 (45817)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1990)12:359 (45983)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1990)7:5 (49341)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2006):41 (50076)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2010)32:44 (52488)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2005)1:215 (57584)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_L(2014)98:95 (59002)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2015)44:222 (62378)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2011)37:131 (62379)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_L(2015)10:0116881 (64913)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2008): (65635)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2016)12:15 (66436)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2013)35:265 (66437)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2004):199 (67631)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2007): (68264)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2009):5998 (69298)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1999)22:1 (71503)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2010)32:1 (71760)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2011): (77919)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2010)34:239 (77920)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2012): (78001)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2009): (84620)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2006):281 (93726)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2010)4:567 (93727)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(0):SOCIAL_NETW_IN_PRESS (95734)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_A(1992)36:59 (96031)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2010): (96938)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_L(2017)48:650 (102435)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2005)3:1570 (104642)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2004)168:31 (108065)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2006):99 (119502)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1995)3:211 (128424)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2014): (134327)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_C(2012)7:1 (135082)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_L(2017)49:297 (145980)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_L(2017)32:567 (150179)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2012)34:289 (154596)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2017)4:343 (154597)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2013):130 (170175)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2011)37:129 (175912)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(2013):252 (177855)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1993)18:237 (194570)
+
+Input: SNIJDERS
+Possible Matching: SNIJDERS_T(1997)456:493 (198340)
+```
 
 ## Node islands
 200 - include to the table   
