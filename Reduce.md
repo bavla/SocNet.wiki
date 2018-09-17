@@ -1,7 +1,7 @@
 # Reduced networks 
 ## WA
 Info: Rows=1297133, Cols=395972   
-Make constant partition with the 2nd number (395972)    
+Make constant partition with the 2nd number (395972) (value = 1)  
 Open DC.clu - 1st partition   
 Constant partition - 2nd partition   
 Fuse partitions   
