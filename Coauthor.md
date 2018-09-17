@@ -302,6 +302,6 @@ SNIJDERS_T (357) -  13922
 For future: reasonable criteria to extract
 - most collaborative
 - largest islands (simple islands) not composed of simple islands, which are connected to each other  
-- interesting nodes 
-- size, shape, weight of lines -> represent some of them 
-add distribution pf Islands 
+- interesting nodes    
+- size, shape, weight of lines -> represent some of them    
+add distribution of Islands    
