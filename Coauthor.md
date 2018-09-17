@@ -79,10 +79,30 @@ Operation - Network + Partition
 Got and saved network Co_Pairs.net (47 nodes)   
 
 ## 2nd Cn 
-Macro for network is norm2p. wWhen we use it, we should choose the number of rows, which is in our case (70792)   
+Macro for network is norm2.mcr wWhen we use it, we should choose the number of rows, which is in our case (70792)   
 - Select: Transposed Network as 1st netw   (from 1st netw - Transposed WAr Simpl) 
-- Select: Normalized Network N as 2nd netw (by norm2p) 
+- Select: Normalized Network N as 2nd netw (by norm2.mcr) 
 Networks - Multiply Networks
+-> Cn
+```
+==============================================================================
+10. Cn (93012)
+==============================================================================
+Number of vertices (n): 93012
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           9210              0
+Number of lines with value#1         667346              0
+----------------------------------------------------------
+Total number of lines                676556              0
+----------------------------------------------------------
+Number of loops                       93012              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+Density [loops allowed] = 0.00007820
+Average Degree = 14.54771427
+```
 
 ### Collaborativeness index 
 move the diagonal of Cn to a vector (get loops) = total contribution (in sense of fractional approach)  
@@ -153,8 +173,6 @@ Sum (all values):                     70748.0000
 
 ```
 self-sufficiency [v] = total [v] (total contribution) / indegree [v] (author`s N of works) 
-!we tried a macrop, but it seems that it had some problems:
-
 I had a code, rewrote it:
 ```
 select the WAr Simpl
@@ -162,7 +180,6 @@ Network/Create Vector/Centrality/Degree/Input
 Network/2-Mode Network/Partition into 2 Modes
 select the 2-Mode partition
 Operations/Vector+Partition/Extract SubVector [2]
-(in our case - 46. Extracting from V45 vertices determined by C64 [2] (93012) ) 
 File/Vector/Change Label [author's total N of works]
 - select the Total contribution vector as First
 - select the author's total N of works vector as Second
@@ -180,7 +197,7 @@ File/Vector/Change Label [collaborativeness]
 ```
 Ordering
 ```
-Order by self-contribution:
+Order by Total contribution:
 select the Total contribution vector
 Vector/Make Permutation - те, у кого больше, оказались с самыми высокими значениями permutation, поэтому: 
 Permutation/Mirror Permutation - сделали их на первых местах 
@@ -191,7 +208,7 @@ File/Vector/Change Label [Ordered self-contribution]
 ...
 select the author's total vector 
 Operations/Vector+Permutation/Reorder Vector - то же самое с вектором  author's total N of works 
-File/Vector/Change Label [Ordered total]
+File/Vector/Change Label [Ordered total N]
 ...
 select the collaborativeness vector 
 Operations/Vector+Permutation/Reorder Vector
@@ -202,29 +219,49 @@ the result is a table of
 - ordered total N of works 
 - ordered collaborativeness
 Save them as vectors 
-Save the reordered networ 
-insert into Excel 
+Save the reordered network    
+Insert into Excel 
 ```
-Ideas:
-- to make a table with all nodes 
-- exclude Chinese, make table for the rest (total (co-author in so many papers) + collaborativeness) - 200 nodes, order  by fractional contribution to the field  
+Made a table with all nodes
+Excluded Chinese authors, made table for the rest ones (total (co-author in so many papers) + collaborativeness) - order  by fractional contribution to the field  
+[table Collaborativeness]()
 
 ## 4rd Ct`
 Idea for analysis: Look at the structure, PS-cores and Islands 
 
 Chjose WAr Simpl 
 Info - Rows (70792) 
-play macro2p 
+play macro2p.mcr (Newman`s normalization)   
+-> Normalized 2-mode network N`   
 
-standard norm netw - transposed - as 1st network 
-newmans norm - as 2nd network 
-multiply 
-remove loops
-arcs - edges - SUM values
+Standard Normalized netw N - Transpose - > Transposed norm netw N - as 1st network (from the Cn) 
+Newmans norm (Normalized 2-mode network N`) - as 2nd network 
+Multiply 
+```
+==============================================================================
+14. Multiplying N13 * N12 [1-Mode] (93012)
+==============================================================================
+Number of vertices (n): 93012
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           7788              0
+Number of lines with value#1         668768              0
+----------------------------------------------------------
+Total number of lines                676556              0
+----------------------------------------------------------
+Number of loops                       93012              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+Density [loops allowed] = 0.00007820
+Average Degree = 14.54771427
+```
+Remove loops
+Arcs -> Edges - Bidirectional only - SUM values
 -> got the Ct` network  
 ```
 ==============================================================================
-29. Ct` (93012)
+Ct` (93012)
 ==============================================================================
 Number of vertices (n): 93012
 ----------------------------------------------------------
@@ -242,15 +279,66 @@ Density1 [loops allowed]    = 0.00006745
 Density2 [no loops allowed] = 0.00006745
 Average Degree = 6.27385714
 ``` 
+
 ### Generalized cores 
-Vector - Generalized cores - sum - all 
-Vector - Create partition - Selected thresholds (13) 
+Network - Create Vector - Generalized cores - Sum - All 
+```
+21. All Sum Pcore of N16 (93012)
+```
+Vector - Make partition - by intervals - Selected thresholds (13) 
+?? How we have chosen this threshold? 
 
 ### Islands
-Line Islands (Simple) 
+Line Islands (Simple) [5, 50] 
+Canonical partition 
+```
+==============================================================================
+9. Canonized [Decreasing frequencies] C8 (93012)
+==============================================================================
+Dimension: 93012
+The lowest value:     0
+The highest value: 2195
 
-Find some interesting nodes:
-Info - Vertex label -> Vertex Number 
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     78785   84.7041     78785   84.7041 PERSON_B
+         1        35    0.0376     78820   84.7418 HORTON_D
+         2        23    0.0247     78843   84.7665 NEAIGUS_A
+         3        21    0.0226     78864   84.7891 SIMON_C
+         4        19    0.0204     78883   84.8095 D'AMATO_M
+         5        18    0.0194     78901   84.8288 ALAMSYAH_A
+         6        18    0.0194     78919   84.8482 GROSSO_G
+         7        17    0.0183     78936   84.8665 MASSEY_D
+         8        17    0.0183     78953   84.8847 BERTOLI_M
+         9        17    0.0183     78970   84.9030 CAVUS_N
+        10        16    0.0172     78986   84.9202 HAGGLUND_K
+        11        16    0.0172     79002   84.9374 GUTMAN_I
+        12        16    0.0172     79018   84.9546 MONTES_F
+        13        15    0.0161     79033   84.9708 KLEIN_M
+        14        15    0.0161     79048   84.9869 SAFAR_M
+        15        15    0.0161     79063   85.0030 LITWIN_H
+        16        15    0.0161     79078   85.0191 HOLZNER_B
+        17        15    0.0161     79093   85.0353 MORELLI_M
+        18        15    0.0161     79108   85.0514 TORRE_I
+        19        15    0.0161     79123   85.0675 BENCIC_A
+        20        15    0.0161     79138   85.0836 ABDO_A
+...
+```
+Select Islands 1-74 (incl. freq. 12) = 1037 nodes 
+Can inspect them later (saved as Ct`_Islands(1-74). 
+
+Another thing to do - at first delete the week (or not strong enough) ties from Ct`, and then make clusters.
+? Look at the line values, select treshold
+? Delete all line values lower then...
+? Partotion - Degree - All 
+? Network - Extract Subnetwork 
+? Delete links between components 
+? Simple Islands 
+
+Also we can find some interesting nodes:
+? How we got this list? We should count the islands before? 
 ```
          1.          1 - BORGATTI_S
          2.          1 - BARABASI_A
@@ -276,6 +364,7 @@ Info - Vertex label -> Vertex Number
         22.          1 - STOECKEL_K
 ```
 Then we need to find the number of clusters these authors belong to: 
+Info - Vertex label -> Vertex Number 
 ```
 ==============================================================================
 Vertex Number and its Label
@@ -297,11 +386,14 @@ Vertex Number and its Label
 13956. ORTEGA_J -  14234
 SNIJDERS_T (357) -  13922
 ```
+Extract these clusters: 
 13957,13433,14038,14126,6461,14235,13394,14234,12248,5894,13922
 
-For future: reasonable criteria to extract
+-----
+For future analysis: need to find reasonable criteria to extract
 - most collaborative
 - largest islands (simple islands) not composed of simple islands, which are connected to each other  
 - interesting nodes    
 - size, shape, weight of lines -> represent some of them    
-add distribution of Islands    
+
+Add distribution of Islands    
