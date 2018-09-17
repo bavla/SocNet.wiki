@@ -1,10 +1,10 @@
 # Reduced networks 
 ## WA
-Info: Rows=1297133, Cols=395972
-Make constant partition with the 2nd number (395972) 
-Open DC.clu - 1st partition 
-Constant partition - 2nd partition 
-Fuse partitions
+Info: Rows=1297133, Cols=395972   
+Make constant partition with the 2nd number (395972)    
+Open DC.clu - 1st partition   
+Constant partition - 2nd partition   
+Fuse partitions   
 ```
 ==============================================================================
 3. Fusion of C1 and C2 (1693105)
@@ -23,7 +23,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum   1693105  100.0000
 ```
-Extract subnetwork according to partition 
+Extract subnetwork according to partition    
 ```
 ==============================================================================
 Info on 2-Mode Network 2. Extracting N1 according to C3 [1-*] (466764)
@@ -40,11 +40,11 @@ Total number of lines                215901              0
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
-2-Mode Network: Rows=70792, Cols=395972
+2-Mode Network: Rows=70792, Cols=395972  
 Density [2-Mode] = 0.00000770
 Average Degree = 0.92509705
 ```
-2-mode partition 
+2-mode partition  
 ```
 ==============================================================================
 5. 2-Mode partition of N2 (466764)
@@ -71,8 +71,8 @@ Binarise partition (1)
  ----------------------------------------------------------------
        Sum    466764  100.0000
 ```
-Input degree partition 
-Max of 2 partitions
+Input degree partition   
+Max of 2 partitions   
 ```
 ==============================================================================
 Info on 2-Mode Network 3. Extracting N2 according to C8 [1-*] (163804)
