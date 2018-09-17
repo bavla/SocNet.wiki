@@ -85,7 +85,6 @@ Macro for network is norm2p. wWhen we use it, we should choose the number of row
 Networks - Multiply Networks
 
 ### Collaborativeness index 
-
 move the diagonal of Cn to a vector (get loops) = total contribution (in sense of fractional approach)  
 ```
 ==============================================================================
@@ -154,6 +153,8 @@ Sum (all values):                     70748.0000
 
 ```
 self-sufficiency [v] = total [v] (total contribution) / indegree [v] (author`s N of works) 
+!we tried a macrop, but it seems that it had some problems:
+
 I had a code, rewrote it:
 ```
 select the WAr Simpl
@@ -204,22 +205,23 @@ Save them as vectors
 Save the reordered networ 
 insert into Excel 
 ```
-
-Total: 
-exclude Chinese 
-make table for the rest (total (co-author in so many papers) + collaborativeness) - 200 nodes   
-order  by fractional contribution to the field  
+Ideas:
+- to make a table with all nodes 
+- exclude Chinese, make table for the rest (total (co-author in so many papers) + collaborativeness) - 200 nodes, order  by fractional contribution to the field  
 
 ## 4rd Ct`
-Look at the structure, PS-cores and Islands 
-WAr Simpl 
+Idea for analysis: Look at the structure, PS-cores and Islands 
+
+Chjose WAr Simpl 
 Info - Rows (70792) 
-macro2p 
-standard norm netw - transpose
-newmans norm - 2nd 
+play macro2p 
+
+standard norm netw - transposed - as 1st network 
+newmans norm - as 2nd network 
 multiply 
 remove loops
-arcs - edges - sum values 
+arcs - edges - SUM values
+-> got the Ct` network  
 ```
 ==============================================================================
 29. Ct` (93012)
@@ -236,16 +238,21 @@ Total number of lines                     0         291772
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
-
 Density1 [loops allowed]    = 0.00006745
 Density2 [no loops allowed] = 0.00006745
 Average Degree = 6.27385714
-```
+``` 
+### Generalized cores 
 Vector - Generalized cores - sum - all 
 Vector - Create partition - Selected thresholds (13) 
 
+### Islands
+Line Islands (Simple) 
+
+Find some interesting nodes:
+Info - Vertex label -> Vertex Number 
 ```
-        1.          1 - BORGATTI_S
+         1.          1 - BORGATTI_S
          2.          1 - BARABASI_A
          3.          1 - FOWLER_J
          4.          1 - GRABOWSK_A
@@ -268,6 +275,7 @@ Vector - Create partition - Selected thresholds (13)
         21.          1 - POSFAI_M
         22.          1 - STOECKEL_K
 ```
+Then we need to find the number of clusters these authors belong to: 
 ```
 ==============================================================================
 Vertex Number and its Label
@@ -291,10 +299,9 @@ SNIJDERS_T (357) -  13922
 ```
 13957,13433,14038,14126,6461,14235,13394,14234,12248,5894,13922
 
-Reasonable criteria to extract
-most collaborative
-largest islands (simple islands) not composed of simple islands, which are connected to each other  
-interesting nodes 
-
-size, shape, weight of lines -> represent some of them 
-Distribution 
+For future: reasonable criteria to extract
+- most collaborative
+- largest islands (simple islands) not composed of simple islands, which are connected to each other  
+- interesting nodes 
+- size, shape, weight of lines -> represent some of them 
+add distribution pf Islands 
