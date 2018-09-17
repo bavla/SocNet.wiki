@@ -45,6 +45,7 @@ Density [2-Mode] = 0.00000770
 Average Degree = 0.92509705
 ```
 2-mode partition  
+Network - 2-mode networks - Partition into 2 modes 
 ```
 ==============================================================================
 5. 2-Mode partition of N2 (466764)
