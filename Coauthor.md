@@ -226,7 +226,7 @@ Made a table with all nodes
 Excluded Chinese authors, made table for the rest ones (total (co-author in so many papers) + collaborativeness) - order  by fractional contribution to the field  
 [table Collaborativeness](https://github.com/bavla/SocNet/blob/master/analysis/collaboration/Collaborativeness%20table.xlsx)
 
-## 4rd Ct`
+## 4th Ct`
 Idea for analysis: Look at the structure, PS-cores and Islands 
 
 Chjose WAr Simpl 
