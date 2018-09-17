@@ -1,0 +1,96 @@
+# Reduced networks 
+## WA
+Info: Rows=1297133, Cols=395972
+Make constant partition with the 2nd number (395972) 
+Open DC.clu - 1st partition 
+Constant partition - 2nd partition 
+Fuse partitions
+```
+==============================================================================
+3. Fusion of C1 and C2 (1693105)
+==============================================================================
+Dimension: 1693105
+The lowest value:  0
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0   1226341   72.4315   1226341   72.4315 M NEEDS LATINO YOU 2
+         1     70792    4.1812   1297133   76.6127 BAUMEIST_R(1995)117:497
+         2    395972   23.3873   1693105  100.0000 PERSON_B
+ ----------------------------------------------------------------
+       Sum   1693105  100.0000
+```
+Extract subnetwork according to partition 
+```
+==============================================================================
+Info on 2-Mode Network 2. Extracting N1 according to C3 [1-*] (466764)
+==============================================================================
+Number of vertices (n): 466764
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1         194228              0
+Number of lines with value#1          21673              0
+----------------------------------------------------------
+Total number of lines                215901              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+2-Mode Network: Rows=70792, Cols=395972
+Density [2-Mode] = 0.00000770
+Average Degree = 0.92509705
+```
+2-mode partition 
+```
+==============================================================================
+5. 2-Mode partition of N2 (466764)
+==============================================================================
+Dimension: 466764
+The lowest value:  1
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1     70792   15.1666     70792   15.1666 BAUMEIST_R(1995)117:497
+         2    395972   84.8334    466764  100.0000 PERSON_B
+ ----------------------------------------------------------------
+       Sum    466764  100.0000
+```
+Binarise partition (1) 
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    395972   84.8334    395972   84.8334 PERSON_B
+         1     70792   15.1666    466764  100.0000 BAUMEIST_R(1995)117:497
+ ----------------------------------------------------------------
+       Sum    466764  100.0000
+```
+Input degree partition 
+Max of 2 partitions
+```
+==============================================================================
+Info on 2-Mode Network 3. Extracting N2 according to C8 [1-*] (163804)
+==============================================================================
+Number of vertices (n): 163804
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1         194228              0
+Number of lines with value#1          21673              0
+----------------------------------------------------------
+Total number of lines                215901              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=70792, Cols=93012
+Density [2-Mode] = 0.00003279
+Average Degree = 2.63608947
+```
