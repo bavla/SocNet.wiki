@@ -66,3 +66,89 @@ order  by fractional contribution to the field
 
 ## 4rd Ct`
 Look at the structure, PS-cores and Islands 
+WAr Simpl 
+Info - Rows (70792) 
+macro2p 
+standard norm netw - transpose
+newmans norm - 2nd 
+multiply 
+remove loops
+arcs - edges - sum values 
+```
+==============================================================================
+29. Ct` (93012)
+==============================================================================
+Number of vertices (n): 93012
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0          12540
+Number of lines with value#1              0         279232
+----------------------------------------------------------
+Total number of lines                     0         291772
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00006745
+Density2 [no loops allowed] = 0.00006745
+Average Degree = 6.27385714
+```
+Vector - Generalized cores - sum - all 
+Vector - Create partition - Selected thresholds (13) 
+
+```
+        1.          1 - BORGATTI_S
+         2.          1 - BARABASI_A
+         3.          1 - FOWLER_J
+         4.          1 - GRABOWSK_A
+         5.          1 - CHRISTAK_N
+         6.          1 - WANG_Y
+         7.          1 - LITWIN_H
+         8.          1 - PATTISON_P
+         9.          1 - ROBINS_G
+        10.          1 - EVERETT_M
+        11.          1 - KOSINSKI_R
+        12.          1 - AGUILLO_I
+        13.          1 - CARMINAT_B
+        14.          1 - MA_J
+        15.          1 - MEYBODI_M
+        16.          1 - REZVANIA_A
+        17.          1 - FERRARI_E
+        18.          1 - ORTEGA_J
+        19.          1 - LISBOA_E
+        20.          1 - COUTINHO_C
+        21.          1 - POSFAI_M
+        22.          1 - STOECKEL_K
+```
+```
+==============================================================================
+Vertex Number and its Label
+==============================================================================
+19. BORGATTI_S - 13957
+124. BARABASI_A -  13433
+812. FOWLER_J -  14038
+826. GRABOWSK_A -  13394
+1153. WANG_Y -  14126
+1323. LITWIN_H - 6461
+1615. PATTISON_P -  14235 
+3514. KOSINSKI_R -  13394
+6965. AGUILLO_I -  14234
+12063. CARMINAT_B -  12248
+12261. MA_J - 14126 
+12286. MEYBODI_M - 5894
+12292. REZVANIA_A - 5894
+13733. FERRARI_E -  12248
+13956. ORTEGA_J -  14234
+SNIJDERS_T (357) -  13922
+```
+13957,13433,14038,14126,6461,14235,13394,14234,12248,5894,13922
+
+Reasonable criteria to extract
+most collaborative
+largest islands (simple islands) not composed of simple islands, which are connected to each other  
+interesting nodes 
+
+size, shape, weight of lines -> represent some of them 
+Distribution 
