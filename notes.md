@@ -256,4 +256,5 @@ http://vlado.fmf.uni-lj.si/dl/WoS/cluN.zip
   * [[WJ network|WJ]]
   * [[WK network|WK]]
   * [[Bounded citation network|Bound]]
+  * [[Reduced 2-mode networks|Reduce]]
   * [[Coauthorship netw|Coauthor]]
