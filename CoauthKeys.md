@@ -2,13 +2,13 @@
 
 We are working with reduced networks     
 nAWr x nWKr = AK       
-WAr: Rows=70792, Cols=93012     
-WKr: Rows=70792, Cols=32409 
-Normalized with norm2.mcr
-Transposed WAr - as 1st
-WK - as 2nd
-Multiply
-AK 
+WAr: Rows=70792, Cols=93012       
+WKr: Rows=70792, Cols=32409    
+Normalized with norm2.mcr   
+Transposed WAr - as 1st   
+WK - as 2nd   
+Multiply   
+AK    
 ```
 ==============================================================================
 Info on 2-Mode Network 12. AK (125421)
