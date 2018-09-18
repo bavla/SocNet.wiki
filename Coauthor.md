@@ -256,8 +256,8 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.00007820
 Average Degree = 14.54771427
 ```
-Remove loops
-Arcs -> Edges - Bidirectional only - SUM values
+Remove loops       
+Arcs -> Edges - Bidirectional only - SUM values   
 -> got the Ct` network  
 ```
 ==============================================================================
@@ -285,12 +285,21 @@ Network - Create Vector - Generalized cores - Sum - All
 ```
 21. All Sum Pcore of N16 (93012)
 ```
-Vector - Make partition - by intervals - Selected thresholds (13) 
-?? How we have chosen this threshold? 
+Vector - Make partition - by intervals - Selected thresholds (8) 
+Looked at line values 
+This procedure was not so good according to Chinese group 
 
-### Islands
-Line Islands (Simple) [5, 50] 
+### Islands   
+Line Islands (Simple) [2, 50]    
+We got huge number of Islands, looked at them 
+We can extract some islands:
+
+1. look at the largest islands 
+Visualy inspect and select the interesting ones
+
+to change 
 Canonical partition 
+Add distribution of Islands    
 ```
 ==============================================================================
 9. Canonized [Decreasing frequencies] C8 (93012)
@@ -329,71 +338,72 @@ Frequency distribution of cluster values:
 Select Islands 1-74 (incl. freq. 12) = 1037 nodes 
 Can inspect them later (saved as Ct`_Islands(1-74). 
 
-Another thing to do - at first delete the week (or not strong enough) ties from Ct`, and then make clusters.
-? Look at the line values, select treshold
-? Delete all line values lower then...
-? Partotion - Degree - All 
-? Network - Extract Subnetwork 
-? Delete links between components 
-? Simple Islands 
+2. Islands with the most important links (largest weights) 
+Identified edges with the largest value of the weights 
+Identify corresponding islands 
+Look at the End points of these islands    
+Partition - Identify the corresponding island number    
+Number of Islands ID - Extract them 
 
-Also we can find some interesting nodes:
-? How we got this list? We should count the islands before? 
+Find some names by looking at the Line values - we`ve chosen [7.5]
+Network - Transform - Remove lines with values - Lower then [7.5] 
+Make partition - centrality - all 
+Save as network, so that we can look at the names 
+
+Make Islands of Ct` - Line weights (Simple) [2, 50] 
+Extract the Islands and saved (Operations - Network + Partition)    
+
+Look at the Network and Partition: search for the surnames from network in the network (Info - Vertex label to Vertex Number), and then open the partition and search manualy for the associated clusters numbers.   
 ```
-         1.          1 - BORGATTI_S
-         2.          1 - BARABASI_A
-         3.          1 - FOWLER_J
-         4.          1 - GRABOWSK_A
-         5.          1 - CHRISTAK_N
-         6.          1 - WANG_Y
-         7.          1 - LITWIN_H
-         8.          1 - PATTISON_P
-         9.          1 - ROBINS_G
-        10.          1 - EVERETT_M
-        11.          1 - KOSINSKI_R
-        12.          1 - AGUILLO_I
-        13.          1 - CARMINAT_B
-        14.          1 - MA_J
-        15.          1 - MEYBODI_M
-        16.          1 - REZVANIA_A
-        17.          1 - FERRARI_E
-        18.          1 - ORTEGA_J
-        19.          1 - LISBOA_E
-        20.          1 - COUTINHO_C
-        21.          1 - POSFAI_M
-        22.          1 - STOECKEL_K
+19. BORGATTI_S   
+13957   
 ```
-Then we need to find the number of clusters these authors belong to: 
-Info - Vertex label -> Vertex Number 
+New list
 ```
-==============================================================================
-Vertex Number and its Label
-==============================================================================
-19. BORGATTI_S - 13957
-124. BARABASI_A -  13433
-812. FOWLER_J -  14038
-826. GRABOWSK_A -  13394
-1153. WANG_Y -  14126
-1323. LITWIN_H - 6461
-1615. PATTISON_P -  14235 
-3514. KOSINSKI_R -  13394
-6965. AGUILLO_I -  14234
-12063. CARMINAT_B -  12248
-12261. MA_J - 14126 
-12286. MEYBODI_M - 5894
-12292. REZVANIA_A - 5894
-13733. FERRARI_E -  12248
-13956. ORTEGA_J -  14234
+ 1 "BORGATTI_S"   
+ 2 "BARABASI_A"   
+ 3 "LATKIN_C"     
+ 4 "FOWLER_J"     
+ 5 "GRABOWSK_A"   
+ 6 "CHRISTAK_N"   
+ 7 "WANG_Y"       
+ 8 "LITWIN_H"     
+ 9 "DAVEY-RO_M"   
+10 "PATTISON_P"   
+11 "ROBINS_G"     
+12 "CHEN_K"       
+13 "EVERETT_M"    
+14 "KOSINSKI_R"   
+15 "STEINHAU_H"   
+16 "KIMURA_M"     
+17 "SAITO_K"      
+18 "ARENTZE_T"    
+19 "METZKE_C"     
+20 "SHEN_H"       
+21 "AGUILLO_I"    
+22 "CARMINAT_B"   
+23 "MA_J"         
+24 "MEYBODI_M"    
+25 "REZVANIA_A"   
+26 "FERRARI_E"    
+27 "ORTEGA_J"     
+28 "TIMMERMA_H"   
+29 "LISBOA_E"     
+30 "COUTINHO_C"   
+31 "POSFAI_M"     
+32 "STOECKEL_K"   
++ 
 SNIJDERS_T (357) -  13922
 ```
-Extract these clusters: 
+Extract these clusters as a line: 
+```
 13957,13433,14038,14126,6461,14235,13394,14234,12248,5894,13922
-
+```
 -----
-For future analysis: need to find reasonable criteria to extract
-- most collaborative
-- largest islands (simple islands) not composed of simple islands, which are connected to each other  
+The idea of the analysis: need to find reasonable criteria to extract
+- most collaborative 
+- largest islands (simple islands)   
 - interesting nodes    
 - size, shape, weight of lines -> represent some of them    
 
-Add distribution of Islands    
+3. Another thing to do - at first delete the week (or not strong enough) ties from Ct`, and then make clusters - was wrong. 
