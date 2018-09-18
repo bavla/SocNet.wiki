@@ -229,10 +229,10 @@ Excluded Chinese authors, made table for the rest ones (total (co-author in so m
 ## 4th Ct`
 Idea for analysis: Look at the structure, PS-cores and Islands 
 
-Chjose WAr Simpl 
-Info - Rows (70792) 
-play macro2p.mcr (Newman`s normalization)    
-= Normalized 2-mode network N`   
+Choose WAr Simpl     
+Info - Rows (70792)      
+play macro2p.mcr (Newman`s normalization)      
+We got Normalized 2-mode network N`   
 
 Standard Normalized netw N - Transpose - > Transposed norm netw N - as 1st network (from the Cn) 
 Newmans norm (Normalized 2-mode network N`) - as 2nd network 
@@ -256,9 +256,9 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.00007820
 Average Degree = 14.54771427
 ```
-Remove loops       
+Remove loops          
 Arcs -> Edges - Bidirectional only - SUM values   
--> got the Ct` network  
+-> got the Ct` network       
 ```
 ==============================================================================
 Ct` (93012)
