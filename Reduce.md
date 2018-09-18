@@ -96,3 +96,125 @@ Density [2-Mode] = 0.00003279
 Average Degree = 2.63608947
 ```
 Save as WAr   
+
+## WK 
+Open WKn 
+Rows=1297133, Cols=32409 
+Open DCn.clu - 1st partition
+Constant partition - 2nd partition
+Fuse partitions
+```
+==============================================================================
+3. Fusion of C2 and C1 (1329542)
+==============================================================================
+Dimension: 1329542
+The lowest value:  0
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0   1226341   92.2379   1226341   92.2379 M NEEDS LATINO YOU 2
+         1     70792    5.3245   1297133   97.5624 BAUMEIST_R(1995)117:497
+         2     32409    2.4376   1329542  100.0000 life
+ ----------------------------------------------------------------
+       Sum   1329542  100.0000
+```
+Extract subnetwork according to partition
+```
+2. Extracting N1 according to C3 [1-*] (103201)
+```
+==============================================================================
+Info on 2-Mode Network 2. Extracting N1 according to C3 [1-*] (103201)
+==============================================================================
+Number of vertices (n): 103201
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1        1167655              0
+Number of lines with value#1             11              0
+----------------------------------------------------------
+Total number of lines               1167666              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+2-Mode Network: Rows=70792, Cols=32409
+Density [2-Mode] = 0.00050894
+Average Degree = 22.62896677
+```
+2-mode partition
+Network - 2-mode networks - Partition into 2 modes
+```
+==============================================================================
+5. 2-Mode partition of N2 (103201)
+==============================================================================
+Dimension: 103201
+The lowest value:  1
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1     70792   68.5962     70792   68.5962 BAUMEIST_R(1995)117:497
+         2     32409   31.4038    103201  100.0000 life
+ ----------------------------------------------------------------
+       Sum    103201  100.0000
+```
+Binarise partition (1)
+```
+==============================================================================
+6. Binarized C5 [1] (103201)
+==============================================================================
+Dimension: 103201
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     32409   31.4038     32409   31.4038 life
+         1     70792   68.5962    103201  100.0000 BAUMEIST_R(1995)117:497
+ ----------------------------------------------------------------
+       Sum    103201  100.0000
+```
+Input degree partition
+Binarized partition 
+Partition - Max of 2 partitions (First, Second) 
+```
+==============================================================================
+Info on 2-Mode Network 3. Extracting N2 according to C8 [1-*] (103201)
+==============================================================================
+Number of vertices (n): 103201
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1        1167655              0
+Number of lines with value#1             11              0
+----------------------------------------------------------
+Total number of lines               1167666              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+2-Mode Network: Rows=70792, Cols=32409
+Density [2-Mode] = 0.00050894
+Average Degree = 22.62896677
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
