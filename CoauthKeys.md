@@ -96,26 +96,20 @@ Frequency distribution of cluster values:
        Sum     32432  100.0000
 ```
 
-Compute weighted indegree vector (but we have also values on A, we need to set them =0)  
-Extract the K part    
-Partition to 2-modes    
+Compute weighted indegree vector. But we have also values on A, we need to set them =0:  
+We need to Extract the K part    
 
 Input degree vector   
 Partition   
 Vecor+Partition - Extract (take out) 2   
 
 To get labels we need to complete this with vector   
-Constant vector of 0 of set A (23)   
+Constant vector of 0 of set A (size of cluster)   
 Constant vector   
 Extracted vector    
 Fuse vectors   
 
 Vector - Info - we can see the labels (most important keywords for certain island) 
-
-
-
-
-
 
 ------
 For future research: we can make 2-mode Ps-cores in AK (groups of authors strongly connected to certain groups of keywords)
