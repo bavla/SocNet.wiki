@@ -124,7 +124,6 @@ Frequency distribution of cluster values:
 Extract subnetwork according to partition
 ```
 2. Extracting N1 according to C3 [1-*] (103201)
-```
 ==============================================================================
 Info on 2-Mode Network 2. Extracting N1 according to C3 [1-*] (103201)
 ==============================================================================
