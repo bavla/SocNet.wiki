@@ -271,11 +271,25 @@ Frequency distribution of cluster values:
 ```
 Binarise partition (1)
 ```
+==============================================================================
+14. Binarized C13 [1] (141217)
+==============================================================================
+Dimension: 141217
+The lowest value:  0
+The highest value: 1
 
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     70425   49.8701     70425   49.8701 *****
+         1     70792   50.1299    141217  100.0000 BAUMEIST_R(1995)117:497
+ ----------------------------------------------------------------
+       Sum    141217  100.0000
 ```
-Input degree partition      
-Binarized partition      
-Partition - Max of 2 partitions (First, Second)    
+Input degree partition        
+Binarized partition          
+Partition - Max of 2 partitions (First, Second)        
 ```
 ==============================================================================
 Info on 2-Mode Network 7. Extracting N5 according to C19 [1-*] (80011)
