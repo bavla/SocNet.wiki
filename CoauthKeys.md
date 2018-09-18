@@ -111,6 +111,9 @@ Fuse vectors
 
 Vector - Info - we can see the labels (most important keywords for certain island) 
 
+- To look at the Google Scholar - works of some authors from islands and check if they are connected to key words. 
+- Take the names and extract the island, and look at the key words 
+
 ------
 For future research: we can make 2-mode Ps-cores in AK (groups of authors strongly connected to certain groups of keywords)
    
