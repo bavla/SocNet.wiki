@@ -407,3 +407,5 @@ The idea of the analysis: need to find reasonable criteria to extract
 - size, shape, weight of lines -> represent some of them    
 
 3. Another thing to do - at first delete the week (or not strong enough) ties from Ct`, and then make clusters - was wrong. 
+----- 
+For large islands - we can look at AK network (keywords which are used by the certain authors) 
