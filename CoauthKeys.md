@@ -42,7 +42,7 @@ Visually inspected
 Select some - we selected N2   [ID of Island] 
 
 ### Key words for a given island 
-Partition - Binarize Partition (mean "Selectonly authors belonging to given Island) 
+Partition - Binarize Partition (mean "Select only authors belonging to given Island) 
 ```
 ==============================================================================
 33. Binarized C31 [2] (93012)
