@@ -424,4 +424,5 @@ Vector
 Counted: Operations - Network + Vector - Islands - Vertex weights [10, 200] 
 200 - include to the table   
 
+## Final table 
 [Table with all values](https://github.com/bavla/SocNet/blob/master/analysis/cite/Table%20with%20all%20groups%20values%20(final).xlsx)   
