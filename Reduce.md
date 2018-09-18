@@ -98,11 +98,11 @@ Average Degree = 2.63608947
 Save as WAr   
 
 ## WK 
-Open WKn 
-Rows=1297133, Cols=32409 
-Open DCn.clu - 1st partition
-Constant partition - 2nd partition
-Fuse partitions
+Open WKn     
+Rows=1297133, Cols=32409      
+Open DCn.clu - 1st partition    
+Constant partition - 2nd partition     
+Fuse partitions    
 ```
 ==============================================================================
 3. Fusion of C2 and C1 (1329542)
