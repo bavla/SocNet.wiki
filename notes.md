@@ -12,4 +12,5 @@
   * [[Bounded citation network|Bound]]
   * [[Reduced networks|Reduce]]
   * [[Coauthorship networks|Coauthor]]
+  * [[Jaccard|Jaccard]]
   * [[To do|ToDo]]
