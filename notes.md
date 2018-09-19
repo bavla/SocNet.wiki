@@ -2,7 +2,6 @@
 
   * [[Create and clean networks|Create]]
 
-http://vlado.fmf.uni-lj.si/dl/WoS/cluN.zip
 
 ## Analyses 
   * [[Year of publication|Pyear]]
