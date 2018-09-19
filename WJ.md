@@ -194,26 +194,35 @@ Average Degree = 35.58715696
 ```
 Look at Loops
 Delete loops
-Line values 
-8000 threshold 
-Remove lines 
-
+Remove selected nodes
 ```
 ***
 ```
-Remove selected nodes
-Make it all again 
-500 
+Line values 
+500 threshold 
+Remove lines 
+We were not satisfied with the result, used another approach 
 
 ### Fractional approach 
-CiteR
-norm1.mcr (write N of nodes 70792)
-the same procedure 
-Line cut - 55   
-! Islands - Generate networks with islands 
-Extract Islands [1-11]   
-Saved   
-Hierarchical organization 
+JJf = t(WJ) * n(Ci) * WJ
+
+CiteR   
+norm1.mcr (write N of nodes 70792)    
+Cite r norm    
+
+the same procedure:   
+```
+WJr - Transpose 2-mode    
+CiteR norm - 1 mode to 2-mode    
+Select Transposed     
+Select CiteR normalized 2-mode 
+Multiply   
+
+Select WJr - as 2nd 
+Multiply 
+```
+
+Line cut - treshold 55   
 
 Loops - JJf_Loops 
 ```
@@ -257,6 +266,11 @@ Sum (all values):                      6536.6780
 Arithmetic mean:                          0.7091
 Standard deviation:                      13.3277
 ```
+! Islands - Generate networks with islands 
+Extract Islands [1-11]   
+Saved   
+Hierarchical organization (picture, saved) 
+
 Make those islands of the size 2  
 Extract the Islands [12-115]
 Network - Info - +104 (number of lines)
