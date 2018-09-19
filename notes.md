@@ -10,6 +10,6 @@
   * [[WJ network|WJ]]
   * [[WK network|WK]]
   * [[Bounded citation network|Bound]]
-  * [[Reduced 2-mode networks|Reduce]]
+  * [[Reduced networks|Reduce]]
   * [[Coauthorship networks|Coauthor]]
   * [[To do|ToDo]]
