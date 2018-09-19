@@ -249,6 +249,7 @@ TBD:
 - Citations among authors 
 - Citations among journals 
 - Temporal part 
+- Get the key words for each cluster and then make clustering 
 
 
 
