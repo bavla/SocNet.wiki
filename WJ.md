@@ -257,4 +257,9 @@ Sum (all values):                      6536.6780
 Arithmetic mean:                          0.7091
 Standard deviation:                      13.3277
 ```
+Make those islands of the size 2  
+Extract the Islands [12-115]
+Network - Info - +104 (number of lines)
+JJf_Islands_Pairs
+  
 
