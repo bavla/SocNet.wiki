@@ -5,8 +5,8 @@ nAWr x nWKr = AK
 WAr: Rows=70792, Cols=93012       
 WKr: Rows=70792, Cols=32409    
 Normalized with norm2.mcr   
-Transposed WAr - as 1st   
-WK - as 2nd   
+Transposed nWAr - as 1st   
+nWK - as 2nd   
 Multiply   
 AK    
 ```
