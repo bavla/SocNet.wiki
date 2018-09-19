@@ -156,3 +156,60 @@ Sum (all values):                   1301276.0000
 ```
 Operations - Vector + Partition - Extract SubVector [2] (=70425 nodes)   
 Saved vector as WJ_IndegreeN
+
+## Citations among Journals
+CiteR
+WJr
+Look to Chapter 2 
+
+### Counting
+JJ = t(WJr) * CiteR * WJr
+
+WJr - Transpose 2-mode    
+CiteR  - 1 mode to 2-mode    
+Select Transposed    
+Select CiteR 2-mode   
+Multiply   
+
+Select WJr - as 2nd 
+Multiply 
+```
+==============================================================================
+7. JJ (9219)
+==============================================================================
+Number of vertices (n): 9219
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1          33709              0
+Number of lines with value#1         130330              0
+----------------------------------------------------------
+Total number of lines                164039              0
+----------------------------------------------------------
+Number of loops                        1566              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+Density [loops allowed] = 0.00193010
+Average Degree = 35.58715696
+```
+Look at Loops
+Delete loops
+Line values 
+8000 threshold 
+Remove lines 
+
+***
+Remove selected nodes
+Make it all again 
+500 
+
+### Fractional approach 
+CiteR
+norm1.mcr (write N of nodes 70792)
+the same procedure 
+Line cut - 55   
+! Islands - Generate networks with islands 
+Extract Islands [1-11]   
+Saved   
+
+
