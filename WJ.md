@@ -198,7 +198,9 @@ Line values
 8000 threshold 
 Remove lines 
 
+```
 ***
+```
 Remove selected nodes
 Make it all again 
 500 
@@ -211,5 +213,48 @@ Line cut - 55
 ! Islands - Generate networks with islands 
 Extract Islands [1-11]   
 Saved   
+Hierarchical organization 
 
+Loops - JJf_Loops 
+```
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        49                   1083.6803   SOC NETWORKS
+         2      1704                    533.8407   COMPUT HUM BEHAV
+         3       570                    212.0974   LECT NOTES COMPUT SC
+         4       210                    163.3177   PHYSICA A
+         5      3621                    135.7052   J COMPUT-MEDIAT COMM
+         6         2                    111.5264   SOC SCI MED
+         7        23                    110.4912   AM J SOCIOL
+         8       260                     84.3304   SCIENTOMETRICS
+         9      3612                     68.2892   CYBERPSYCH BEH SOC N
+        10      1423                     55.3254   NEW MEDIA SOC
+        11      1834                     54.9353   J MED INTERNET RES
+        12       355                     54.4776   EXPERT SYST APPL
+        13      1081                     51.0065   ANIM BEHAV
+        14       209                     47.6390   P NATL ACAD SCI USA
+        15      3675                     46.8223   INFORM SCIENCES
+        16        79                     44.9654   AIDS BEHAV
+        17      2526                     42.1355   KNOWL-BASED SYST
+        18       630                     38.0213   BEHAV ECOL SOCIOBIOL
+        19       114                     37.6619   NATURE
+        20       929                     35.1398   LECT NOTES ARTIF INT
+        21      3975                     35.1120   PROF INFORM
+        22       339                     33.3401   DECIS SUPPORT SYST
+        23      3482                     33.1587   PLOS ONE
+        24        57                     32.9326   PHYS REV E
+        25        25                     32.3352   ORGAN SCI
+        26       117                     30.8635   SEX TRANSM DIS
+        27        26                     28.5943   ACAD MANAGE J
+        28      3583                     28.4521   INFORM COMMUN SOC
+        29      1498                     27.5317   PERS INDIV DIFFER
+        30       360                     27.2567   J MATH SOCIOL
+--------------------------------------------------------
+Sum (all values):                      6536.6780
+
+Arithmetic mean:                          0.7091
+Standard deviation:                      13.3277
+```
 
