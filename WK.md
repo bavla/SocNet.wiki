@@ -394,8 +394,6 @@ Got the network of 56 nodes
 
 Islands [2, 50] 
 
-
-
 ### KK norm 
 WKr.net 
 ```
@@ -426,6 +424,81 @@ Multiply
 KKnorm network    
 ```
 ```
+## KK Newman normalized 
+```
+==============================================================================
+Number of vertices (n): 103201
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1        1167655              0
+Number of lines with value#1             11              0
+----------------------------------------------------------
+Total number of lines               1167666              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=70792, Cols=32409
+Density [2-Mode] = 0.00050894
+Average Degree = 22.62896677
+```
+WKr - Norm norm1.mcr - Transpose 
+WKr - Newman norm 
+Multiply 
+
+```
+==============================================================================
+5. Multiplying N3 * N4 [1-Mode] (32409)
+==============================================================================
+Number of vertices (n): 32409
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1        5631469              0
+----------------------------------------------------------
+Total number of lines               5631469              0
+----------------------------------------------------------
+Number of loops                       32409              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+Density [loops allowed] = 0.00536155
+Average Degree = 347.52500849
+```
+Loops
+Arcs to Edges - Bidirected - SUM 
+Symmetrization
+```
+==============================================================================
+7. Bidirected Arcs to Edges (SUM) of N6 (32409)
+==============================================================================
+Number of vertices (n): 32409
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0             23
+Number of lines with value#1              0        2799507
+----------------------------------------------------------
+Total number of lines                     0        2799530
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+Density1 [loops allowed]    = 0.00533070
+Density2 [no loops allowed] = 0.00533086
+Average Degree = 172.76250424
+``` 
+Islands [10, 75] 
+17. social
+22. network
+
+126. analysis
+
+KK_Main Island   
+other represenet phrases - list most frquent    
+KK_Pairs   
 
 
 
