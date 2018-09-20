@@ -15,3 +15,4 @@
   * [[Citations among authors|CiteA]]  
   * [[Jaccard|Jaccard]]
   * [[To do|ToDo]]
+  * [[Mix|mix]]
