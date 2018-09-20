@@ -369,3 +369,64 @@ Info
        Sum   1297133  100.0000
 ```
 Saved partition WK_Outdegree.clu 
+
+## KK network
+
+### KK reg
+WKr   
+Transpose, choose as 1st netw    
+WKr - choose as 2nd    
+Multiply   
+KK
+```
+```
+Arcs to Edges, Bidirected only, MIN 
+Get loops (look - this is the N of times when the key word appears in all the works)   
+Remove loops   
+KKc (cleaned)    
+
+Loops (+50):   
+```
+```
+Look at line values   
+Remove lines with values lower then (2000)
+Got the network of 56 nodes 
+
+Islands [2, 50] 
+
+
+
+### KK norm 
+WKr.net 
+```
+==============================================================================
+Number of vertices (n): 103201
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1        1167655              0
+Number of lines with value#1             11              0
+----------------------------------------------------------
+Total number of lines               1167666              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+2-Mode Network: Rows=70792, Cols=32409
+Density [2-Mode] = 0.00050894
+Average Degree = 22.62896677
+```   
+Play macro norm2.mcr  (70792)      
+Normalized network 
+Transpose 2-mode   
+Choose:    
+* Transposed Normalized - as 1st 
+* Normalized - as 2nd 
+Multiply   
+KKnorm network    
+```
+```
+
+
+
+
