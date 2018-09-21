@@ -68,6 +68,6 @@ for a in E:
   for b in E[a][1]:
     net.write('{0} {1} {2}\n'.format(E[a][0],E[b][0],E[a][1][b]))
 net.close()
-˛˛˛
+```
 
 
