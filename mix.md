@@ -1,7 +1,6 @@
 # Mix
 
 ```
-
 D = {"A": ["a", "b", "a", "c", "a"], "B": ["c", "b", "c", "c"], "C": ["d", "a", "d", "a", "d", "a"]}
 for i,a in enumerate(D):
     S = D[a]; S.sort()
@@ -11,7 +10,6 @@ for i,a in enumerate(D):
         else: T[c] = n; c = z; n = 1
     T[c] = n
     print(str(i+1),a,T) 
-
 
 ----------------------------------------------
 >>> D = {"A": ["a", "b", "a", "c", "a"], "B": ["c", "b", "c", "c"], "C": ["d", "a", "d", "a", "d", "a"]}
@@ -49,10 +47,10 @@ for i,a in enumerate(D):
 2 B {'b': 1, 'c': 3}
 3 C {'a': 3, 'd': 3}
 >>> 
-˛˛˛
+```
 
 
-˛˛˛
+```
 D = {"a":["a","b","a","c","a"], "b":["c","b","c","c"], "c":["d","a","d","a","d","a"], "d":["c"]}
 E = {}
 for i,a in enumerate(D):
