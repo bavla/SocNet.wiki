@@ -51,6 +51,9 @@ for i,a in enumerate(D):
 
 
 ```
+import os
+os.chdir("C:\\Users\\batagelj\\work\\Python\\WoS\\SocNet\\2018")
+os.getcwd()
 D = {"a":["a","b","a","c","a"], "b":["c","b","c","c"], "c":["d","a","d","a","d","a"], "d":["c"]}
 E = {}
 for i,a in enumerate(D):
