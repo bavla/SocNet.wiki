@@ -72,7 +72,30 @@ for a in E:
     net.write('{0} {1} {2}\n'.format(E[a][0],E[b][0],E[a][1][b]))
 net.close()
 ```
-Previous code:
+
+When I use
+```
+E = {}
+for i,a in enumerate(bigrams):
+  S = sorted(bigrams[a]); T = {}; c = S[0]; n = 0
+  for z in S:
+    if z == c: n = n+1
+    else: T[c] = n; c = z; n = 1
+  T[c] = n; E[a] = [i+1,T]
+```
+I got the answer: 
+```
+---------------------------------------------------------------------------
+IndexError                                Traceback (most recent call last)
+<ipython-input-88-b212bee2f1bb> in <module>()
+      1 E = {}
+      2 for i,a in enumerate(bigrams):
+----> 3   S = sorted(bigrams[a]); T = {}; c = S[0]; n = 0
+      4   for z in S:
+      5     if z == c: n = n+1
+IndexError: list index out of range
+```
+I use previous code instead:
 ```
 E = {}
 for i,a in enumerate(bigrams):
@@ -85,7 +108,18 @@ for i,a in enumerate(bigrams):
     print(str(i+1),a,T) 
     E[a] = [i+1,T]
 ```
-
+But there is a problem as well:
+```
+IndexError                                Traceback (most recent call last)
+<ipython-input-86-f07c349f89bc> in <module>()
+      2 for i,a in enumerate(bigrams):
+      3     S = bigrams[a]; S.sort()
+----> 4     T = {}; c = S[0]; n = 0
+      5     for z in S:
+      6         if z == c: n = n+1
+IndexError: list index out of range
+```
+Old version of writing to Pajek code:
 ```
 net = open("pajek.net", "w")
 n = len(E)
