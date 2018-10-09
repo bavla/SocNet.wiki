@@ -339,21 +339,21 @@ Select Islands 1-74 (incl. freq. 12) = 1037 nodes
 Can inspect them later (saved as Ct`_Islands(1-74). 
 
 2. Islands with the most important links (largest weights) 
-Identified edges with the largest value of the weights 
-Identify corresponding islands 
-Look at the End points of these islands    
-Partition - Identify the corresponding island number    
-Number of Islands ID - Extract them 
+Identified edges with the largest value of the weights    
+Identify corresponding islands    
+Look at the End points of these islands       
+Partition - Identify the corresponding island number       
+Number of Islands ID - Extract them    
 
-Find some names by looking at the Line values - we`ve chosen [7.5]
-Network - Transform - Remove lines with values - Lower then [7.5] 
-Make partition - centrality - all 
-Save as network, so that we can look at the names 
+Find some names by looking at the Line values - we`ve chosen [7.5]   
+Network - Transform - Remove lines with values - Lower then [7.5]    
+Make partition - centrality - all    
+Save as network, so that we can look at the names    
 
-Make Islands of Ct` - Line weights (Simple) [2, 50] 
-Extract the Islands and saved (Operations - Network + Partition)    
+Make Islands of Ct` - Line weights (Simple) [2, 50]    
+Extract the Islands and saved (Operations - Network + Partition)      
 
-Look at the Network and Partition: search for the surnames from network in the network (Info - Vertex label to Vertex Number), and then open the partition and search manualy for the associated clusters numbers.   
+Look at the Network and Partition: search for the surnames from network in the network (Info - Vertex label to Vertex Number), and then open the partition and search manualy for the associated clusters numbers.      
 ```
 19. BORGATTI_S   
 13957   
