@@ -354,50 +354,47 @@ Make Islands of Ct` - Line weights (Simple) [2, 50]
 Extract the Islands and saved (Operations - Network + Partition)      
 
 Look at the Network and Partition: search for the surnames from network in the network (Info - Vertex label to Vertex Number), and then open the partition and search manualy for the associated clusters numbers.      
-```
-19. BORGATTI_S   
-13957   
-```
 New list
 ```
- 1 "BORGATTI_S"   
- 2 "BARABASI_A"   
- 3 "LATKIN_C"     
- 4 "FOWLER_J"     
- 5 "GRABOWSK_A"   
- 6 "CHRISTAK_N"   
- 7 "WANG_Y"       
- 8 "LITWIN_H"     
- 9 "DAVEY-RO_M"   
-10 "PATTISON_P"   
-11 "ROBINS_G"     
-12 "CHEN_K"       
-13 "EVERETT_M"    
-14 "KOSINSKI_R"   
-15 "STEINHAU_H"   
-16 "KIMURA_M"     
-17 "SAITO_K"      
-18 "ARENTZE_T"    
-19 "METZKE_C"     
-20 "SHEN_H"       
-21 "AGUILLO_I"    
-22 "CARMINAT_B"   
-23 "MA_J"         
-24 "MEYBODI_M"    
-25 "REZVANIA_A"   
-26 "FERRARI_E"    
-27 "ORTEGA_J"     
-28 "TIMMERMA_H"   
-29 "LISBOA_E"     
-30 "COUTINHO_C"   
-31 "POSFAI_M"     
-32 "STOECKEL_K"   
+ 1 "BORGATTI_S"  19    13946
+ 2 "BARABASI_A"   124   13381
+ 3 "LATKIN_C"     304   13431
+ 4 "FOWLER_J"    812    14024
+ 5 "GRABOWSK_A"   826   13418
+ 6 "CHRISTAK_N"  844    14024
+ 7 "WANG_Y"   1152     14112
+ 8 "LITWIN_H"     1319     6439
+ 9 "DAVEY-RO_M"   1587   13431
+10 "PATTISON_P"   1610   14221
+11 "ROBINS_G"     1995   14221
+12 "CHEN_K"    2773    14210
+13 "EVERETT_M" 3101    13946
+14 "KOSINSKI_R"   3510   13418
+15 "STEINHAU_H"  4451     1409
+16 "KIMURA_M"   4545      3956
+17 "SAITO_K"      4546     3956
+18 "ARENTZE_T"    4719   14031
+19 "METZKE_C"  4757     1409
+20 "SHEN_H"   4797     14210 
+21 "AGUILLO_I" 6957   14220
+22 "CARMINAT_B"  12051   8394
+23 "MA_J" 12249         14112
+24 "MEYBODI_M"    12274    5875
+25 "REZVANIA_A" 12280    5875
+26 "FERRARI_E" 13717      8394
+27 "ORTEGA_J"     13940   14220
+28 "TIMMERMA_H"   15323   14031
+29 "LISBOA_E"     18052   14222
+30 "COUTINHO_C"  18053  14222
+31 "POSFAI_M"    33030    13381
+32 "STOECKEL_K"  35719   6439
 + 
-SNIJDERS_T (357) -  13922
+SNIJDERS_T   357    13916
 ```
 Extract these clusters as a line: 
 ```
-13957,13433,14038,14126,6461,14235,13394,14234,12248,5894,13922
+1409, 3956, 5875, 6439, 8394, 13381, 13418, 13431, 13946, 14024, 14031, 14112, 14210, 14220, 14221, 14222
+
 ```
 -----
 The idea of the analysis: need to find reasonable criteria to extract
