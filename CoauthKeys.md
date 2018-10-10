@@ -32,6 +32,7 @@ Density [2-Mode] = 0.00097398
 Average Degree = 46.81815645
 ```
 
+### Key words for a given island 
 Ct` 
 Islands [2,50] Partition     
 Canonical partition on complete network    
@@ -40,7 +41,7 @@ Identify interesting islands. We decided to look at some largest islands. Look a
 Extracted Islands [1-26]      
 Drow the islands      
 Visually inspected      
-Select some - we selected island 2 [ID of Island]    
+Select some - we selected island 1,2,3 [ID of Island]    
 ```
       Rank    Vertex                       Value   Id
 --------------------------------------------------------
@@ -97,8 +98,114 @@ Select some - we selected island 2 [ID of Island]
 --------------------------------------------------------
 Sum (all values):                      2272.0000
 ```
-
-### Key words for a given island 
+Island 1 (35 nodes)
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      1845                     22.0000   uganda
+         2        52                     21.0000   social
+         3        57                     20.0000   network
+         4       776                     18.0000   south
+         5       291                     15.0000   experience
+         6        99                     14.0000   approach
+         7       235                     11.0000   epidemiology
+         8      1852                     11.0000   match
+         9       230                     11.0000   case
+        10      3654                     11.0000   overlap
+        11       451                     11.0000   rural
+        12      7004                     11.0000   tb
+        13      3355                     11.0000   molecular
+        14      1639                     11.0000   metaanalysis
+        15     12826                     11.0000   pmca
+        16       799                     11.0000   prevalence
+        17       193                     11.0000   africa
+        18       185                     11.0000   development
+        19      2926                     11.0000   tuberculosis
+        20      2924                     11.0000   mycobacterium
+        21        44                     11.0000   community
+        22       709                     11.0000   area
+        23       174                     11.0000   transmission
+        24      5580                     11.0000   genotype
+        25       622                     11.0000   spatial
+        26       153                     11.0000   link
+        27       580                     11.0000   innovation
+        28       579                     11.0000   market
+        29     18558                     11.0000   seemingly
+        30     18557                     11.0000   unconnected
+        31      1151                     11.0000   learn
+        32        70                     11.0000   high
+        33      2207                     11.0000   capacity
+        34       130                     11.0000   hiv
+        35      1045                     11.0000   develop
+        36      1043                     11.0000   agricultural
+        37      2051                     11.0000   chain
+        38       352                      8.0000   behavior
+        39       160                      8.0000   collaborative
+        40      1987                      7.0000   location
+        41      1907                      7.0000   preventive
+        42       227                      7.0000   trial
+        43       108                      7.0000   user
+        44       213                      7.0000   randomize
+        45      1613                      7.0000   saharan
+        46       781                      7.0000   cluster
+        47       763                      7.0000   issue
+        48      6023                      7.0000   resistant
+        49      5615                      7.0000   multidisciplinary
+        50      2797                      7.0000   sub
+        51       166                      7.0000   identify
+        52     10669                      7.0000   isoniazid
+        53       326                      7.0000   dynamics
+        54      1209                      7.0000   recent
+        55       141                      7.0000   drug
+        56       134                      7.0000   therapy
+        57      4270                      7.0000   incidence
+        58       157                      6.0000   information
+        59      1127                      6.0000   media
+        60      1627                      5.0000   preference
+        61      1584                      5.0000   setting
+        62       791                      5.0000   behavioral
+        63       390                      5.0000   natural
+        64        90                      5.0000   organization
+        65      1389                      5.0000   reciprocity
+        66       339                      5.0000   technology
+        67      1316                      5.0000   agreement
+        68      1293                      5.0000   synthesis
+        69      1244                      5.0000   crisis
+        70      1193                      5.0000   elementary
+        71      2222                      5.0000   situation
+        72      8458                      5.0000   coercive
+        73      2107                      5.0000   emergency
+        74       518                      5.0000   child
+        75       514                      5.0000   school
+        76     31269                      4.0000   socialstory
+        77     31268                      4.0000   storyboard
+        78        58                      4.0000   model
+        79      3704                      4.0000   consideration
+        80      1842                      4.0000   green
+        81       114                      4.0000   influence
+        82      3661                      4.0000   storytelling
+        83       448                      4.0000   exposure
+        84      1748                      4.0000   owner
+        85      1661                      4.0000   special
+        86       774                      4.0000   acceptance
+        87      1546                      4.0000   intention
+        88      6144                      4.0000   emission
+        89       758                      4.0000   cohort
+        90       353                      4.0000   share
+        91       172                      4.0000   control
+        92       171                      4.0000   impact
+        93     10839                      4.0000   elearning
+        94        41                      4.0000   support
+        95      5218                      4.0000   car
+        96      2547                      4.0000   operative
+        97      1180                      4.0000   attitude
+        98      4717                      4.0000   air
+        99      9160                      4.0000   twitter
+       100      4569                      4.0000   vehicle
+--------------------------------------------------------
+Sum (all values):                       932.0000
+```
+### Procedure 
 Partition - Binarize Partition (mean "Select only authors belonging to given Island) 
 ```
 ==============================================================================
