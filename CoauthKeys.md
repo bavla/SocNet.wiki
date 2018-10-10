@@ -32,180 +32,9 @@ Density [2-Mode] = 0.00097398
 Average Degree = 46.81815645
 ```
 
-### Key words for a given island 
-Ct` 
-Islands [2,50] Partition     
-Canonical partition on complete network    
+## Key words for a given island 
 
-Identify interesting islands. We decided to look at some largest islands. Look at the distribution, and select +M islands. 
-Extracted Islands [1-26]      
-Drow the islands      
-Visually inspected      
-Select some - we selected island 1,2,3 [ID of Island]    
-```
-      Rank    Vertex                       Value   Id
---------------------------------------------------------
-         1        40                     21.0000   social
-         2        45                     20.0000   network
-         3       313                     12.0000   new
-         4       110                     11.0000   use
-         5        29                      9.0000   support
-         6       115                      9.0000   structure
-         7        54                      9.0000   knowledge
-         8       352                      9.0000   risk
-         9       320                      9.0000   networking
-        10        32                      9.0000   community
-        11        25                      8.0000   woman
-        12       151                      8.0000   analysis
-        13       147                      8.0000   group
-        14       286                      8.0000   relationship
-        15       129                      8.0000   drug
-        16      1009                      7.0000   resource
-        17       491                      7.0000   education
-        18       118                      7.0000   hiv
-        19       438                      7.0000   survey
-        20        96                      7.0000   user
-        21        46                      7.0000   model
-        22       708                      7.0000   online
-        23       353                      7.0000   exchange
-        24       341                      7.0000   share
-        25       340                      7.0000   behavior
-        26       305                      7.0000   intervention
-        27       145                      7.0000   information
-        28       527                      7.0000   population
-        29       249                      6.0000   city
-        30       495                      6.0000   integration
-        31       119                      6.0000   factor
-        32       117                      6.0000   man
-        33       114                      6.0000   role
-        34       435                      6.0000   abuse
-        35       105                      6.0000   human
-        36        49                      6.0000   base
-        37       781                      6.0000   young
-        38        93                      6.0000   datum
-        39       370                      6.0000   self
-        40       709                      6.0000   site
-        41        87                      6.0000   approach
-        42        84                      6.0000   complex
-        43       163                      6.0000   pattern
-        44       325                      6.0000   communication
-        45       648                      6.0000   environment
-        46        37                      6.0000   health
-        47       142                      6.0000   international
-        48       140                      6.0000   state
-        49       555                      6.0000   transition
-        50       124                      5.0000   injection
---------------------------------------------------------
-Sum (all values):                      2272.0000
-```
-Island 1 (35 nodes)
-```
-      Rank    Vertex                       Value   Id
---------------------------------------------------------
-         1      1845                     22.0000   uganda
-         2        52                     21.0000   social
-         3        57                     20.0000   network
-         4       776                     18.0000   south
-         5       291                     15.0000   experience
-         6        99                     14.0000   approach
-         7       235                     11.0000   epidemiology
-         8      1852                     11.0000   match
-         9       230                     11.0000   case
-        10      3654                     11.0000   overlap
-        11       451                     11.0000   rural
-        12      7004                     11.0000   tb
-        13      3355                     11.0000   molecular
-        14      1639                     11.0000   metaanalysis
-        15     12826                     11.0000   pmca
-        16       799                     11.0000   prevalence
-        17       193                     11.0000   africa
-        18       185                     11.0000   development
-        19      2926                     11.0000   tuberculosis
-        20      2924                     11.0000   mycobacterium
-        21        44                     11.0000   community
-        22       709                     11.0000   area
-        23       174                     11.0000   transmission
-        24      5580                     11.0000   genotype
-        25       622                     11.0000   spatial
-        26       153                     11.0000   link
-        27       580                     11.0000   innovation
-        28       579                     11.0000   market
-        29     18558                     11.0000   seemingly
-        30     18557                     11.0000   unconnected
-        31      1151                     11.0000   learn
-        32        70                     11.0000   high
-        33      2207                     11.0000   capacity
-        34       130                     11.0000   hiv
-        35      1045                     11.0000   develop
-        36      1043                     11.0000   agricultural
-        37      2051                     11.0000   chain
-        38       352                      8.0000   behavior
-        39       160                      8.0000   collaborative
-        40      1987                      7.0000   location
-        41      1907                      7.0000   preventive
-        42       227                      7.0000   trial
-        43       108                      7.0000   user
-        44       213                      7.0000   randomize
-        45      1613                      7.0000   saharan
-        46       781                      7.0000   cluster
-        47       763                      7.0000   issue
-        48      6023                      7.0000   resistant
-        49      5615                      7.0000   multidisciplinary
-        50      2797                      7.0000   sub
-        51       166                      7.0000   identify
-        52     10669                      7.0000   isoniazid
-        53       326                      7.0000   dynamics
-        54      1209                      7.0000   recent
-        55       141                      7.0000   drug
-        56       134                      7.0000   therapy
-        57      4270                      7.0000   incidence
-        58       157                      6.0000   information
-        59      1127                      6.0000   media
-        60      1627                      5.0000   preference
-        61      1584                      5.0000   setting
-        62       791                      5.0000   behavioral
-        63       390                      5.0000   natural
-        64        90                      5.0000   organization
-        65      1389                      5.0000   reciprocity
-        66       339                      5.0000   technology
-        67      1316                      5.0000   agreement
-        68      1293                      5.0000   synthesis
-        69      1244                      5.0000   crisis
-        70      1193                      5.0000   elementary
-        71      2222                      5.0000   situation
-        72      8458                      5.0000   coercive
-        73      2107                      5.0000   emergency
-        74       518                      5.0000   child
-        75       514                      5.0000   school
-        76     31269                      4.0000   socialstory
-        77     31268                      4.0000   storyboard
-        78        58                      4.0000   model
-        79      3704                      4.0000   consideration
-        80      1842                      4.0000   green
-        81       114                      4.0000   influence
-        82      3661                      4.0000   storytelling
-        83       448                      4.0000   exposure
-        84      1748                      4.0000   owner
-        85      1661                      4.0000   special
-        86       774                      4.0000   acceptance
-        87      1546                      4.0000   intention
-        88      6144                      4.0000   emission
-        89       758                      4.0000   cohort
-        90       353                      4.0000   share
-        91       172                      4.0000   control
-        92       171                      4.0000   impact
-        93     10839                      4.0000   elearning
-        94        41                      4.0000   support
-        95      5218                      4.0000   car
-        96      2547                      4.0000   operative
-        97      1180                      4.0000   attitude
-        98      4717                      4.0000   air
-        99      9160                      4.0000   twitter
-       100      4569                      4.0000   vehicle
---------------------------------------------------------
-Sum (all values):                       932.0000
-```
-### Procedure 
+## Islands with large weights of lines 
 Partition - Binarize Partition (mean "Select only authors belonging to given Island) 
 ```
 ==============================================================================
@@ -407,9 +236,218 @@ Litwin
 Sum (all values):                      1015.0000
 ```
 
-- To look at the Google Scholar - works of some authors from islands and check if they are connected to key words. 
-- Take the names and extract the island, and look at the key words 
+## Islands with largest number of nodes     
+Ct` 
+Islands [2,50] Partition     
+Canonical partition on complete network    
 
+Identify interesting islands. We decided to look at some largest islands. Look at the distribution, and select +M islands. 
+Extracted Islands [1-26]      
+Drow the islands      
+Visually inspected     
+Select some - we selected island 1,2,3 [ID of Island]  
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        40                     21.0000   social
+         2        45                     20.0000   network
+         3       313                     12.0000   new
+         4       110                     11.0000   use
+         5        29                      9.0000   support
+         6       115                      9.0000   structure
+         7        54                      9.0000   knowledge
+         8       352                      9.0000   risk
+         9       320                      9.0000   networking
+        10        32                      9.0000   community
+        11        25                      8.0000   woman
+        12       151                      8.0000   analysis
+        13       147                      8.0000   group
+        14       286                      8.0000   relationship
+        15       129                      8.0000   drug
+        16      1009                      7.0000   resource
+        17       491                      7.0000   education
+        18       118                      7.0000   hiv
+        19       438                      7.0000   survey
+        20        96                      7.0000   user
+        21        46                      7.0000   model
+        22       708                      7.0000   online
+        23       353                      7.0000   exchange
+        24       341                      7.0000   share
+        25       340                      7.0000   behavior
+        26       305                      7.0000   intervention
+        27       145                      7.0000   information
+        28       527                      7.0000   population
+        29       249                      6.0000   city
+        30       495                      6.0000   integration
+        31       119                      6.0000   factor
+        32       117                      6.0000   man
+        33       114                      6.0000   role
+        34       435                      6.0000   abuse
+        35       105                      6.0000   human
+        36        49                      6.0000   base
+        37       781                      6.0000   young
+        38        93                      6.0000   datum
+        39       370                      6.0000   self
+        40       709                      6.0000   site
+        41        87                      6.0000   approach
+        42        84                      6.0000   complex
+        43       163                      6.0000   pattern
+        44       325                      6.0000   communication
+        45       648                      6.0000   environment
+        46        37                      6.0000   health
+        47       142                      6.0000   international
+        48       140                      6.0000   state
+        49       555                      6.0000   transition
+        50       124                      5.0000   injection
+--------------------------------------------------------
+Sum (all values):                      2272.0000
+```
+Island 1 (35 nodes)
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      1845                     22.0000   uganda
+         2        52                     21.0000   social
+         3        57                     20.0000   network
+         4       776                     18.0000   south
+         5       291                     15.0000   experience
+         6        99                     14.0000   approach
+         7       235                     11.0000   epidemiology
+         8      1852                     11.0000   match
+         9       230                     11.0000   case
+        10      3654                     11.0000   overlap
+        11       451                     11.0000   rural
+        12      7004                     11.0000   tb
+        13      3355                     11.0000   molecular
+        14      1639                     11.0000   metaanalysis
+        15     12826                     11.0000   pmca
+        16       799                     11.0000   prevalence
+        17       193                     11.0000   africa
+        18       185                     11.0000   development
+        19      2926                     11.0000   tuberculosis
+        20      2924                     11.0000   mycobacterium
+        21        44                     11.0000   community
+        22       709                     11.0000   area
+        23       174                     11.0000   transmission
+        24      5580                     11.0000   genotype
+        25       622                     11.0000   spatial
+        26       153                     11.0000   link
+        27       580                     11.0000   innovation
+        28       579                     11.0000   market
+        29     18558                     11.0000   seemingly
+        30     18557                     11.0000   unconnected
+        31      1151                     11.0000   learn
+        32        70                     11.0000   high
+        33      2207                     11.0000   capacity
+        34       130                     11.0000   hiv
+        35      1045                     11.0000   develop
+        36      1043                     11.0000   agricultural
+        37      2051                     11.0000   chain
+        38       352                      8.0000   behavior
+        39       160                      8.0000   collaborative
+        40      1987                      7.0000   location
+        41      1907                      7.0000   preventive
+        42       227                      7.0000   trial
+        43       108                      7.0000   user
+        44       213                      7.0000   randomize
+        45      1613                      7.0000   saharan
+        46       781                      7.0000   cluster
+        47       763                      7.0000   issue
+        48      6023                      7.0000   resistant
+        49      5615                      7.0000   multidisciplinary
+        50      2797                      7.0000   sub
+        51       166                      7.0000   identify
+        52     10669                      7.0000   isoniazid
+        53       326                      7.0000   dynamics
+        54      1209                      7.0000   recent
+        55       141                      7.0000   drug
+        56       134                      7.0000   therapy
+        57      4270                      7.0000   incidence
+        58       157                      6.0000   information
+        59      1127                      6.0000   media
+        60      1627                      5.0000   preference
+        61      1584                      5.0000   setting
+        62       791                      5.0000   behavioral
+        63       390                      5.0000   natural
+        64        90                      5.0000   organization
+        65      1389                      5.0000   reciprocity
+        66       339                      5.0000   technology
+        67      1316                      5.0000   agreement
+        68      1293                      5.0000   synthesis
+        69      1244                      5.0000   crisis
+        70      1193                      5.0000   elementary
+        71      2222                      5.0000   situation
+        72      8458                      5.0000   coercive
+        73      2107                      5.0000   emergency
+        74       518                      5.0000   child
+        75       514                      5.0000   school
+        76     31269                      4.0000   socialstory
+        77     31268                      4.0000   storyboard
+        78        58                      4.0000   model
+        79      3704                      4.0000   consideration
+        80      1842                      4.0000   green
+        81       114                      4.0000   influence
+        82      3661                      4.0000   storytelling
+        83       448                      4.0000   exposure
+        84      1748                      4.0000   owner
+        85      1661                      4.0000   special
+        86       774                      4.0000   acceptance
+        87      1546                      4.0000   intention
+        88      6144                      4.0000   emission
+        89       758                      4.0000   cohort
+        90       353                      4.0000   share
+        91       172                      4.0000   control
+        92       171                      4.0000   impact
+        93     10839                      4.0000   elearning
+        94        41                      4.0000   support
+        95      5218                      4.0000   car
+        96      2547                      4.0000   operative
+        97      1180                      4.0000   attitude
+        98      4717                      4.0000   air
+        99      9160                      4.0000   twitter
+       100      4569                      4.0000   vehicle
+--------------------------------------------------------
+Sum (all values):                       932.0000
+```
+Island 3 
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      3717                     19.0000   radiation
+         2       222                     19.0000   public
+         3      1356                     19.0000   open
+         4      1298                     19.0000   measurement
+         5       646                     19.0000   environment
+         6       626                     19.0000   project
+         7       146                     19.0000   collaborative
+         8     17722                     19.0000   radioactivity
+         9        30                      2.0000   community
+        10      7598                      2.0000   multimedia
+        11      3749                      2.0000   ethics
+        12       460                      2.0000   characteristic
+        13      7352                      2.0000   computerized
+        14       448                      2.0000   family
+        15       108                      2.0000   use
+        16        94                      2.0000   user
+        17      1513                      2.0000   cancer
+        18      1474                      2.0000   clinical
+        19        44                      2.0000   model
+        20      2728                      2.0000   medicine
+        21       339                      2.0000   share
+        22      2679                      2.0000   autonomy
+        23       325                      2.0000   technology
+        24       323                      2.0000   communication
+        25       639                      2.0000   distribution
+        26       629                      2.0000   internet
+        27       143                      2.0000   information
+        28      1113                      2.0000   media
+        29       270                      2.0000   live
+        30      4132                      2.0000   indirect
+  ---------------------------------------------------
+```
+
+- Take the names and extract the island, and look at the key words 
+- To look at the Google Scholar - works of some authors from islands and check if they are connected to key words. 
 
 ------
 For future research: we can make 2-mode Ps-cores in AK (groups of authors strongly connected to certain groups of keywords)
