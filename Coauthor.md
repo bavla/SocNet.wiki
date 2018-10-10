@@ -396,7 +396,8 @@ Extract these clusters as a line:
 1409, 3956, 5875, 6439, 8394, 13381, 13418, 13431,  13916, 13946, 14024, 14031, 14112, 14210, 14220, 14221, 14222
 
 ```
-Saved as CiteAn_largest weights.net
+
+Saved as Ct`_largest line weights.net
 -----
 The idea of the analysis: need to find reasonable criteria to extract
 - most collaborative 
