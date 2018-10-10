@@ -61,7 +61,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum     93012  100.0000
 ```
-Constant partiton with 32409    
+Constant partiton with 32409 (as AK 2-Mode Network: Rows=93012, Cols=32409)  
 Binarize - 1st    
 Constant - 2nd    
 Fuse patitions    
@@ -105,7 +105,7 @@ Partition
 Vecor+Partition - Extract (take out) 2   
 
 To get labels we need to complete this with vector   
-Constant vector of 0 of set A (size of cluster)   
+Constant vector of 0 of set A (size of cluster that we search for)   
 Constant vector   
 Extracted vector    
 Fuse vectors   
@@ -115,12 +115,13 @@ Vector - Info - we can see the labels (most important keywords for certain islan
 - To look at the Google Scholar - works of some authors from islands and check if they are connected to key words. 
 - Take the names and extract the island, and look at the key words 
 
+
 ------
 For future research: we can make 2-mode Ps-cores in AK (groups of authors strongly connected to certain groups of keywords)
   
 Indegree weighted
 2-modes 
-Operationa - Vector + Partition 
+Operations - Vector + Partition 
 Got Vector 
 Created Constant Vector with N of Rows
 Fused
@@ -245,11 +246,6 @@ Standard deviation:                      18.3698
 ```
 
 TBD: 
-- Journals 
-- Key words 
-- Citations among authors 
-- Citations among journals 
-- Temporal part 
 - Get the key words for each cluster and then make clustering 
 
 
