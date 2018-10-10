@@ -40,7 +40,63 @@ Identify interesting islands. We decided to look at some largest islands. Look a
 Extracted Islands [1-26]      
 Drow the islands      
 Visually inspected      
-Select some - we selected N2   [ID of Island]    
+Select some - we selected island 2 [ID of Island]    
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        40                     21.0000   social
+         2        45                     20.0000   network
+         3       313                     12.0000   new
+         4       110                     11.0000   use
+         5        29                      9.0000   support
+         6       115                      9.0000   structure
+         7        54                      9.0000   knowledge
+         8       352                      9.0000   risk
+         9       320                      9.0000   networking
+        10        32                      9.0000   community
+        11        25                      8.0000   woman
+        12       151                      8.0000   analysis
+        13       147                      8.0000   group
+        14       286                      8.0000   relationship
+        15       129                      8.0000   drug
+        16      1009                      7.0000   resource
+        17       491                      7.0000   education
+        18       118                      7.0000   hiv
+        19       438                      7.0000   survey
+        20        96                      7.0000   user
+        21        46                      7.0000   model
+        22       708                      7.0000   online
+        23       353                      7.0000   exchange
+        24       341                      7.0000   share
+        25       340                      7.0000   behavior
+        26       305                      7.0000   intervention
+        27       145                      7.0000   information
+        28       527                      7.0000   population
+        29       249                      6.0000   city
+        30       495                      6.0000   integration
+        31       119                      6.0000   factor
+        32       117                      6.0000   man
+        33       114                      6.0000   role
+        34       435                      6.0000   abuse
+        35       105                      6.0000   human
+        36        49                      6.0000   base
+        37       781                      6.0000   young
+        38        93                      6.0000   datum
+        39       370                      6.0000   self
+        40       709                      6.0000   site
+        41        87                      6.0000   approach
+        42        84                      6.0000   complex
+        43       163                      6.0000   pattern
+        44       325                      6.0000   communication
+        45       648                      6.0000   environment
+        46        37                      6.0000   health
+        47       142                      6.0000   international
+        48       140                      6.0000   state
+        49       555                      6.0000   transition
+        50       124                      5.0000   injection
+--------------------------------------------------------
+Sum (all values):                      2272.0000
+```
 
 ### Key words for a given island 
 Partition - Binarize Partition (mean "Select only authors belonging to given Island) 
@@ -111,6 +167,138 @@ Extracted vector
 Fuse vectors   
 
 Vector - Info - we can see the labels (most important keywords for certain island) 
+
+```
+Barabasi 
+         1        30                      8.0000   network
+         2        31                      7.0000   model
+         3       246                      7.0000   time
+         4        25                      7.0000   social
+         5       153                      7.0000   scale
+         6       299                      7.0000   dynamics
+         7        17                      7.0000   community
+         8       134                      7.0000   web
+         
+Borgatti
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       244                      4.0000   world
+         2        14                      4.0000   disease
+         3        27                      4.0000   model
+         4        54                      4.0000   structural
+         5        26                      4.0000   network
+         6        96                      4.0000   structure
+         7        95                      4.0000   role
+         8        21                      4.0000   social
+         9       334                      4.0000   exchange
+        10        78                      4.0000   graph
+--------------------------------------------------------
+Sum (all values):                       880.0000
+
+Fowler, Christakis 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       127                      3.0000   group
+         2       507                      3.0000   population
+         3       506                      3.0000   association
+         4       991                      3.0000   mobilization
+         5       977                      3.0000   facebook
+         6       975                      3.0000   ownership
+         7       486                      3.0000   child
+         8      1946                      3.0000   weight
+         9       242                      3.0000   national
+        10       120                      3.0000   state
+--------------------------------------------------------
+Sum (all values):                      1250.0000
+
+Robins and Pattison 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        63                      2.0000   complex
+         2       255                      2.0000   difference
+         3      4081                      2.0000   wireless
+         4       126                      2.0000   group
+         5       506                      2.0000   population
+         6       505                      2.0000   association
+         7      1011                      2.0000   ground
+         8      2018                      2.0000   chain
+         9       501                      2.0000   perceive
+        10       248                      2.0000   similarity
+--------------------------------------------------------
+Sum (all values):                       856.0000
+
+Snijders - the same result 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       250                      4.0000   similarity
+         2       452                      4.0000   peer
+         3        27                      4.0000   model
+         4        26                      4.0000   network
+         5       431                      4.0000   family
+         6      1479                      4.0000   orient
+         7        91                      4.0000   use
+         8      1467                      4.0000   actor
+         9        21                      4.0000   social
+        10       321                      4.0000   behavior
+--------------------------------------------------------
+Sum (all values):                       947.0000
+
+Grabowska 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        26                      8.0000   network
+         2       242                      7.0000   time
+         3        27                      7.0000   model
+         4        13                      7.0000   community
+         5        21                      7.0000   social
+         6       149                      7.0000   scale
+         7       295                      7.0000   dynamics
+         8       130                      7.0000   web
+         9       244                      6.0000   world
+        10       321                      6.0000   behavior
+--------------------------------------------------------
+Sum (all values):                      1351.0000
+
+Ma J. 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        28                      6.0000   network
+         2        23                      6.0000   social
+         3      2498                      6.0000   ranking
+         4        15                      5.0000   community
+         5       124                      5.0000   link
+         6       246                      5.0000   world
+         7       241                      5.0000   framework
+         8        29                      5.0000   model
+         9        57                      5.0000   evolution
+        10      1848                      5.0000   attack
+--------------------------------------------------------
+Sum (all values):                      4184.0000
+
+
+Litwin 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        32                     14.0000   social
+         2       206                     13.0000   older
+         3        37                     13.0000   network
+         4        29                     12.0000   health
+         5        21                     12.0000   support
+         6        16                     12.0000   life
+         7       245                     11.0000   people
+         8       203                     10.0000   adult
+         9      2724                     10.0000   israel
+        10       442                      9.0000   family
+--------------------------------------------------------
+Sum (all values):                      1015.0000
+```
 
 - To look at the Google Scholar - works of some authors from islands and check if they are connected to key words. 
 - Take the names and extract the island, and look at the key words 
