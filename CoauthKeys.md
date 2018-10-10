@@ -1,5 +1,7 @@
 # Key words in coauthorship islands
 
+File Analysis Reduced(2).paj 
+
 We are working with reduced networks     
 nAWr x nWKr = AK       
 WAr: Rows=70792, Cols=93012       
@@ -31,15 +33,14 @@ Average Degree = 46.81815645
 ```
 
 Ct` 
-Islands [2,50] 
-Partition 
-Canonical partition on complete network 
+Islands [2,50] Partition     
+Canonical partition on complete network    
 
 Identify interesting islands. We decided to look at some largest islands. Look at the distribution, and select +M islands. 
-Extracted Islands [1-26]   
-Drow the islands   
-Visually inspected   
-Select some - we selected N2   [ID of Island] 
+Extracted Islands [1-26]      
+Drow the islands      
+Visually inspected      
+Select some - we selected N2   [ID of Island]    
 
 ### Key words for a given island 
 Partition - Binarize Partition (mean "Select only authors belonging to given Island) 
