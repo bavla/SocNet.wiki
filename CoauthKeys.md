@@ -85,7 +85,7 @@ Frequency distribution of cluster values:
 ```
 Select AK network   
 Operations - Extract 1-*  
-this partition should be used later     
+this network should be used later     
 ```
 Frequency distribution of cluster values:
 
