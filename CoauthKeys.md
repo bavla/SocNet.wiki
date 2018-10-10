@@ -450,15 +450,18 @@ Island 3
 - To look at the Google Scholar - works of some authors from islands and check if they are connected to key words. 
 
 ------
-For future research: we can make 2-mode Ps-cores in AK (groups of authors strongly connected to certain groups of keywords)
-  
-Indegree weighted
-2-modes 
-Operations - Vector + Partition 
-Got Vector 
-Created Constant Vector with N of Rows
-Fused
-Inspected 
+TBD:    
+
+We can make 2-mode Ps-cores in AK (groups of authors strongly connected to certain groups of keywords)
+
+(???)    
+Indegree weighted    
+2-modes     
+Operations - Vector + Partition     
+Got Vector     
+Created Constant Vector with N of Rows    
+Fused   
+Inspected    
 ```
 ==============================================================================
 32. Fusion of V31 and V30 (125421)
@@ -577,8 +580,7 @@ Sum (all values):                     80305.2633
 Arithmetic mean:                          0.6403
 Standard deviation:                      18.3698
 ```
-
-TBD: 
+ 
 - Get the key words for each cluster and then make clustering 
 
 
