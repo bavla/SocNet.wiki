@@ -230,7 +230,7 @@ Robins and Pattison
 --------------------------------------------------------
 Sum (all values):                       856.0000
 
-Snijders - the same result 
+Snijders
 
       Rank    Vertex                       Value   Id
 --------------------------------------------------------
