@@ -33,9 +33,11 @@ Average Degree = 46.81815645
 ```
 
 ## Key words for a given island 
+Ct` network 
+Ct` clustering with islands (58. Islands [Line Weights /Simple] in N25 [2,50] (93012)) 
 
 ## Islands with large weights of lines 
-Partition - Binarize Partition (mean "Select only authors belonging to given Island) 
+Partition - Binarize Partition (mean "Select only authors belonging to given Island") 
 ```
 ==============================================================================
 33. Binarized C31 [2] (93012)
@@ -53,7 +55,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum     93012  100.0000
 ```
-Constant partiton with 32409 (as AK 2-Mode Network: Rows=93012, Cols=32409)  
+Constant partiton with 32409 with 1 (as AK 2-Mode Network: Rows=93012, Cols=32409)  
 Binarize - 1st    
 Constant - 2nd    
 Fuse patitions    
