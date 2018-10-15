@@ -246,6 +246,8 @@ Extracted Islands [1-26]
 Drow the islands      
 Visually inspected     
 Select some - we selected island 1,2,3 [ID of Island]  
+
+Island 2     
 ```
       Rank    Vertex                       Value   Id
 --------------------------------------------------------
