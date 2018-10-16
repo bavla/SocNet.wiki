@@ -433,3 +433,10 @@ Sum (all values):                   1301219.0000
 Arithmetic mean:                          0.9515
 Standard deviation:                     496.6830
 ```
+#WJ Reduced
+
+Opem WJn Rows=1297133, Cols=70425
+Rows=1297132, Cols=70425
+
+Make constant partition (70425) with 1
+Open DCn.clu - 1st partition Constant partition - 2nd partition Fuse partitions
