@@ -440,3 +440,5 @@ Rows=1297132, Cols=70425
 
 Make constant partition (70425) with 1
 Open DCn.clu - 1st partition Constant partition - 2nd partition Fuse partitions
+
+! Pajek is not working correctly on 2-mode networks 
