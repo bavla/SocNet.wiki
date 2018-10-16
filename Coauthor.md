@@ -296,12 +296,9 @@ We can extract some islands:
 
 1. look at the largest islands 
 Visualy inspect and select the interesting ones
-
 Canonical partition 
-(?) Add distribution of Islands    
-
-Select Islands 1-73 (incl. freq. 12) = 1022 nodes 
-Can inspect them later - saved as Ct`_Islands(1-73) + partition  
+Select Islands 1-73 (incl. freq. 12) = 1022 nodes        
+Can inspect them later - saved as Ct`_Islands(1-73) + partition           
 ```
 1,2,9,8,11,10,12,17,13,16,18,14,24,26,23,25,22,40,42,37,48,27,31,29,28,44,43,39,62,51,65,72,54,64,53,61,66,69,68,59,58
 ```
@@ -310,8 +307,8 @@ Can inspect them later - saved as Ct`_Islands(1-73) + partition
 1,2,9,8,11,10,13,16,18,14,26,23,25,22,40,42,48,27,31,29,28,44,43,39,62,51,65,72,54,64,53,61,66,69,68,59,58,32,57,60
 ```
 Saved       
-Ct`_Islands simple (1-73)_chosen clusters.net      
-Ct` Islands (1-73)_chosen clusters.clu      
+Ct`_Islands simple (1-73)_chosen clusters.net               
+Ct` Islands (1-73)_chosen clusters.clu          
 
 2. Islands with the most important links (largest weights) 
 Identified edges with the largest value of the weights    
@@ -322,8 +319,8 @@ Number of Islands ID - Extract them
 
 Find some names by looking at the Line values - we`ve chosen [7.5]   
 Network - Transform - Remove lines with values - Lower then [7.5]    
-Make partition - centrality - all    
-
+Make partition - centrality - all 
+Extract network               
 Save as network, so that we can look at the names    
 
 Make Islands of Ct` - Line weights (Simple) [2, 50]    
