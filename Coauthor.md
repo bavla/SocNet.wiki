@@ -291,52 +291,27 @@ This procedure was not so good according to Chinese group
 
 ### Islands   
 Line Islands (Simple) [2, 50]    
-We got huge number of Islands, looked at them 
+We got huge number of Islands (14 222), looked at them 
 We can extract some islands:
 
 1. look at the largest islands 
 Visualy inspect and select the interesting ones
 
-to change 
 Canonical partition 
-Add distribution of Islands    
-```
-==============================================================================
-9. Canonized [Decreasing frequencies] C8 (93012)
-==============================================================================
-Dimension: 93012
-The lowest value:     0
-The highest value: 2195
+(?) Add distribution of Islands    
 
-Frequency distribution of cluster values:
-
-   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
- ----------------------------------------------------------------
-         0     78785   84.7041     78785   84.7041 PERSON_B
-         1        35    0.0376     78820   84.7418 HORTON_D
-         2        23    0.0247     78843   84.7665 NEAIGUS_A
-         3        21    0.0226     78864   84.7891 SIMON_C
-         4        19    0.0204     78883   84.8095 D'AMATO_M
-         5        18    0.0194     78901   84.8288 ALAMSYAH_A
-         6        18    0.0194     78919   84.8482 GROSSO_G
-         7        17    0.0183     78936   84.8665 MASSEY_D
-         8        17    0.0183     78953   84.8847 BERTOLI_M
-         9        17    0.0183     78970   84.9030 CAVUS_N
-        10        16    0.0172     78986   84.9202 HAGGLUND_K
-        11        16    0.0172     79002   84.9374 GUTMAN_I
-        12        16    0.0172     79018   84.9546 MONTES_F
-        13        15    0.0161     79033   84.9708 KLEIN_M
-        14        15    0.0161     79048   84.9869 SAFAR_M
-        15        15    0.0161     79063   85.0030 LITWIN_H
-        16        15    0.0161     79078   85.0191 HOLZNER_B
-        17        15    0.0161     79093   85.0353 MORELLI_M
-        18        15    0.0161     79108   85.0514 TORRE_I
-        19        15    0.0161     79123   85.0675 BENCIC_A
-        20        15    0.0161     79138   85.0836 ABDO_A
-...
+Select Islands 1-73 (incl. freq. 12) = 1022 nodes 
+Can inspect them later - saved as Ct`_Islands(1-73) + partition  
 ```
-Select Islands 1-74 (incl. freq. 12) = 1037 nodes 
-Can inspect them later (saved as Ct`_Islands(1-74). 
+1,2,9,8,11,10,12,17,13,16,18,14,24,26,23,25,22,40,42,37,48,27,31,29,28,44,43,39,62,51,65,72,54,64,53,61,66,69,68,59,58
+```
+2nd try 
+```
+1,2,9,8,11,10,13,16,18,14,26,23,25,22,40,42,48,27,31,29,28,44,43,39,62,51,65,72,54,64,53,61,66,69,68,59,58,32,57,60
+```
+Saved       
+Ct`_Islands simple (1-73)_chosen clusters.net      
+Ct` Islands (1-73)_chosen clusters.clu      
 
 2. Islands with the most important links (largest weights) 
 Identified edges with the largest value of the weights    
@@ -348,6 +323,7 @@ Number of Islands ID - Extract them
 Find some names by looking at the Line values - we`ve chosen [7.5]   
 Network - Transform - Remove lines with values - Lower then [7.5]    
 Make partition - centrality - all    
+
 Save as network, so that we can look at the names    
 
 Make Islands of Ct` - Line weights (Simple) [2, 50]    
