@@ -276,15 +276,160 @@ Extract the Islands [12-115]
 Network - Info - +104 (number of lines)
 JJf_Islands_Pairs
   
-#Shrinking 
+  
+#Shrinking
+``` 
 ==============================================================================
 Vertex Number and its Label
 ==============================================================================
 1297164. AM J SOCIOL
-
 ==============================================================================
 Vertex Number and its Label
 ==============================================================================
 1301542. AMER J SOCIOL
-
+```
+```
 1297164, 1301542
+```
+
+Cluser - create empty cluster   
+Write numbers     
+1297164 (- 1297133) = 31
+1301542	(- 1297133) = 4409
+Partition From cluster (70425)    
+Constant partition (1297133) 
+Fuse - Constant + From Cluster 
+Got the network of (1367558) nodes   
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1   1297133   94.8503   1297133   94.8503 M NEEDS LATINO YOU 2
+         2     70423    5.1495   1367556   99.9999 *****
+         3         2    0.0001   1367558  100.0000 AM J SOCIOL
+ ----------------------------------------------------------------
+       Sum   1367558  100.0000
+```
+Binarized C3 [3] (1367558) (according to 3) 
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0   1367556   99.9999   1367556   99.9999 M NEEDS LATINO YOU 2
+         1         2    0.0001   1367558  100.0000 AM J SOCIOL
+ ----------------------------------------------------------------
+       Sum   1367558  100.0000
+```
+Operation - Network + Partition - Shrink [0]      
+Got net WJnp + clustering Shrinking C4 [0] (1367557)     
+
+##Indegree distribution 
+```
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1   1297135                 580569.0000   *****
+         2   1298022                   7080.0000   LECT NOTES COMPUT SC
+         3   1297138                   3859.0000   SOC SCI MED
+         4   1297159                   3408.0000   J PERS SOC PSYCHOL
+         5   1300482                   2719.0000   COMPUT HUM BEHAV
+         6   1297150                   2631.0000   SCIENCE
+         7   1297320                   2602.0000   AM J PUBLIC HEALTH
+         8   1297426                   2599.0000   P NATL ACAD SCI USA
+         9   1297279                   2208.0000   NATURE
+        10   1297175                   2058.0000   AM SOCIOL REV
+        11   1297427                   1945.0000   PHYSICA A
+        12   1299025                   1815.0000   ANIM BEHAV
+        13   1297243                   1778.0000   JAMA-J AM MED ASSOC
+        14         1                   1765.0000   #AM J SOCIOL
+        15   1297293                   1763.0000   LANCET
+        16   1297510                   1759.0000   SCIENTOMETRICS
+        17   1297167                   1703.0000   ACAD MANAGE J
+        18   1298677                   1632.0000   LECT NOTES ARTIF INT
+        19   1297172                   1573.0000   J APPL PSYCHOL
+        20   1297197                   1551.0000   SOC NETWORKS
+        21   1297251                   1509.0000   AM ECON REV
+        22   1297393                   1433.0000   J MARRIAGE FAM
+        23   1297249                   1400.0000   BRIT MED J
+        24   1298395                   1399.0000   CHILD DEV
+        25   1297657                   1373.0000   EXPERT SYST APPL
+        26   1297474                   1365.0000   NEW ENGL J MED
+        27   1297183                   1363.0000   COMMUN ACM
+        28   1297206                   1355.0000   RES POLICY
+        29   1297855                   1279.0000   GERONTOLOGIST
+        30   1297606                   1275.0000   BRIT J PSYCHIAT
+        31   1297177                   1271.0000   SOC FORCES
+        32   1297490                   1258.0000   AM J PSYCHIAT
+        33   1298712                   1221.0000   J BUS RES
+        34   1297162                   1217.0000   MANAGE SCI
+        35   1297170                   1185.0000   ACAD MANAGE REV
+        36   1297400                   1182.0000   J CONSULT CLIN PSYCH
+        37   1297166                   1151.0000   ORGAN SCI
+        38   1297475                   1150.0000   ADDICTION
+        39   1297176                   1143.0000   STRATEGIC MANAGE J
+        40   1297613                   1087.0000   J GERONTOL B-PSYCHOL
+        41   1297520                   1075.0000   PEDIATRICS
+        42   1297247                   1055.0000   AM J EPIDEMIOL
+        43   1299708                   1050.0000   COMPUT EDUC
+        44   1297609                   1022.0000   DEV PSYCHOL
+        45   1297139                   1022.0000   PSYCHOL BULL
+        46   1298169                   1007.0000   J ADOLESCENT HEALTH
+        47   1298295                    997.0000   J MARKETING
+        48   1297528                    996.0000   ARCH GEN PSYCHIAT
+        49   1297233                    994.0000   AIDS BEHAV
+        50   1299973                    972.0000   PERS INDIV DIFFER
+        51   1298189                    949.0000   PERS SOC PSYCHOL B
+        52   1299335                    947.0000   J BUS ETHICS
+        53   1298298                    939.0000   J MARKETING RES
+        54   1311973                    925.0000   INFORM SCIENCES
+        55   1297169                    916.0000   HARVARD BUS REV
+        56   1297986                    915.0000   IEEE T KNOWL DATA EN
+        57   1297471                    901.0000   DRUG ALCOHOL DEPEN
+        58   1297333                    900.0000   WORLD DEV
+        59   1297308                    899.0000   AM J PREV MED
+        60   1297483                    895.0000   ADDICT BEHAV
+        61   1298290                    893.0000   J CONSUM RES
+        62   1297235                    886.0000   PSYCHOL MED
+        63   1297632                    885.0000   J ADV NURS
+        64   1297672                    874.0000   J AM GERIATR SOC
+        65   1297144                    873.0000   AM PSYCHOL
+        66   1297209                    868.0000   PHYS REV E
+        67   1297192                    868.0000   J MANAGE
+        68   1297402                    866.0000   AM J COMMUN PSYCHOL
+        69   1297241                    865.0000   AIDS
+        70   1311344                    854.0000   PLOS ONE
+        71   1297628                    848.0000   DECIS SUPPORT SYST
+        72   1297311                    847.0000   URBAN STUD
+        73   1297269                    828.0000   J AM SOC INF SCI TEC
+        74   1297411                    825.0000   PREV MED
+        75   1298139                    816.0000   BEHAV ECOL SOCIOBIOL
+        76   1297230                    801.0000   AIDS CARE
+        77   1297367                    793.0000   ENVIRON PLANN A
+        78   1299787                    790.0000   NEW MEDIA SOC
+        79   1297304                    783.0000   J EPIDEMIOL COMMUN H
+        80   1297521                    771.0000   HEALTH PSYCHOL
+        81   1297980                    766.0000   AM POLIT SCI REV
+        82   1298310                    757.0000   PSYCHOL SCI
+        83   1301624                    755.0000   LNCS
+        84   1297731                    744.0000   HUM RELAT
+        85   1298410                    738.0000   J YOUTH ADOLESCENCE
+        86   1311697                    735.0000   PROCD SOC BEHV
+        87   1297238                    718.0000   J HEALTH SOC BEHAV
+        88   1297280                    716.0000   J THEOR BIOL
+        89   1297648                    713.0000   J INT BUS STUD
+        90   1297794                    689.0000   SOC PSYCH PSYCH EPID
+        91   1297719                    687.0000   EUR J OPER RES
+        92   1297180                    687.0000   J MANAGE STUD
+        93   1297841                    685.0000   SEX ROLES
+        94   1312189                    682.0000   P ROY SOC B-BIOL SCI
+        95   1297290                    669.0000   AM BEHAV SCI
+        96   1297171                    667.0000   ADMIN SCI QUART
+        97   1300470                    662.0000   TOURISM MANAGE
+        98   1297916                    659.0000   INT MIGR REV
+        99   1297231                    658.0000   MED CARE
+       100   1297456                    653.0000   MIS QUART
+--------------------------------------------------------
+Sum (all values):                   1301219.0000
+
+Arithmetic mean:                          0.9515
+Standard deviation:                     496.6830
+```
