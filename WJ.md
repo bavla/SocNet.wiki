@@ -321,7 +321,7 @@ Binarized C3 [3] (1367558) (according to 3)
 Operation - Network + Partition - Shrink [0]      
 Got net WJnp + clustering Shrinking C4 [0] (1367557)     
 
-##Indegree distribution 
+## Indegree distribution 
 ```
 Highest values: 
 
