@@ -433,6 +433,21 @@ Sum (all values):                   1301219.0000
 Arithmetic mean:                          0.9515
 Standard deviation:                     496.6830
 ```
+# Distributionof of works and journals 
+```
+number<-read.table(file="WJnp_Input degree.vec", sep=",", header=FALSE, skip=1)
+t<-table(number)
+head(t)
+t
+length (t)
+names(t)
+articles <- as.integer(names(t))
+typeof(articles)
+length(articles)
+x <- articles[2:length(articles)]
+y <- as.vector(t[2:length(t)])
+plot (x,y,log="xy",pch=16, xlab="N of works", ylab="N of journals", main="N of works per journal")
+```
 # WJ Reduced
 
 Opem WJn Rows=1297133, Cols=70425
