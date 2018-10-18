@@ -277,7 +277,7 @@ Network - Info - +104 (number of lines)
 JJf_Islands_Pairs
   
   
-#Shrinking
+# Shrinking
 ``` 
 ==============================================================================
 Vertex Number and its Label
@@ -433,7 +433,7 @@ Sum (all values):                   1301219.0000
 Arithmetic mean:                          0.9515
 Standard deviation:                     496.6830
 ```
-#WJ Reduced
+# WJ Reduced
 
 Opem WJn Rows=1297133, Cols=70425
 Rows=1297132, Cols=70425
