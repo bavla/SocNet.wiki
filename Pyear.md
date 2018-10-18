@@ -189,4 +189,4 @@ Number of iterations to convergence: 8
 Achieved convergence tolerance: 6.763e-06
 > lines(y,predict(model,list(x=2018-year)),col="red",lw=2)
 ```
-![Publication year of hits distribution](https://github.com/bavla/SocNet/blob/master/pics/yearshits7.pdf)
+![Publication year of hits distribution](https://github.com/bavla/SocNet/blob/master/analysis/year/yearshits7.pdf) 
