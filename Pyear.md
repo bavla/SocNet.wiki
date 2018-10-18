@@ -158,5 +158,35 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum     70792  100.0000
 ```
+R code
+```
+> Y <- read.csv("./yearN_DC=1.clu",header=FALSE,skip=2)$V1
+> t <- table(Y)
+> t
+Y
+1894 1901 1934 1939 1941 1946 1948 1950 1951 1953 1954 1955 1956 1957 1958 1959 1960 1961 1962 1963 
+   1    1    1    1    1    1    1    2    1    2    4    1    1    3    1    2    2    1    2    2 
+1964 1965 1966 1967 1968 1969 1970 1971 1972 1973 1974 1975 1976 1977 1978 1979 1980 1981 1982 1983 
+   2    4    2    5    1    5   21    7    6   12   14   20   24   34   36   39   51   62   65   80 
+1984 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 
+  77   92   70   77   77   69   91  148  188  210  229  249  310  313  336  370  377  427  466  562 
+2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 
+ 603  707  915 1576 2119 2955 3564 4333 5035 6081 7006 9285 9693 9042 2618 
+> years <- as.integer(names(t))
+> freq <- as.vector(t[1984<=year & year<=2018])
+> y <- 1984:2018
+> plot(y,freq,cex=0.75,main="Hits per year")
+> model <- nls(freq~c*dlnorm(2018-y,a,b),start=list(c=1e6,a=2,b=0.7))
+> model
+Nonlinear regression model
+  model: freq ~ c * dlnorm(2018 - y, a, b)
+   data: parent.frame()
+        c         a         b 
+7.110e+04 1.501e+00 9.587e-01 
+ residual sum-of-squares: 9618707
 
+Number of iterations to convergence: 8 
+Achieved convergence tolerance: 6.763e-06
+> lines(y,predict(model,list(x=2018-year)),col="red",lw=2)
+```
 
