@@ -444,7 +444,7 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00050894
 Average Degree = 22.62896677
 ```
-WKr - Norm norm1.mcr - Transpose 
+WKr - Norm norm1.mcr - Transpose (norm1?) 
 WKr - Newman norm 
 Multiply 
 
