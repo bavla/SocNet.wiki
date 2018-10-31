@@ -475,15 +475,21 @@ Transpose back
 Extract ***** (Vertex number - Transform)     
 Indegree       
 = WJ_sn (JOURN folder)    
+----
+need to produce WJsr (look the page "Reduced")
+----
+CiteR     
+Norm (macro norm1)        
+Transform 1-mode to 2-mode        
+Select as second network    
+WJ_sr - Transpose - as 1st netw    
+Multiply     
 
-CiteR 
-Norm (macro norm1)   
-Transform 1-mode to 2-mode   
-Select as second network 
+Select Multiplied - as 1st         
+WJ_sr - as 2nd        
+Multiply       
 
-WJ_sn - Transpose - as 1st netw
-
-Multiply 
+= JJsf (JOUR folder)    
 
 
 
