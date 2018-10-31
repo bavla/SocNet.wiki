@@ -475,9 +475,12 @@ Transpose back
 Extract ***** (Vertex number - Transform)     
 Indegree       
 = WJ_sn (JOURN folder)    
-----
+
+
 need to produce WJsr (look the page "Reduced")
-----
+
+
+
 CiteR     
 Norm (macro norm1)        
 Transform 1-mode to 2-mode        
