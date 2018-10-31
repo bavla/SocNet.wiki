@@ -459,4 +459,21 @@ Open DCn.clu - 1st partition Constant partition - 2nd partition Fuse partitions
 ## Whole network shrinking 
 
 We needed to prepare a clustering file to shrink the nodes denotimg the same journal. 
-The procedure is presented [here](http://vladowiki.fmf.uni-lj.si/doku.php?id=ru:dm:sn:jeq)
+The procedure is described [here](http://vladowiki.fmf.uni-lj.si/doku.php?id=ru:dm:sn:jeq).
+
+As a result, we got a file Journals.clu. 
+WJn: Rows=1297133, Cols=70425      
+Transpose WJn: Rows=70425, Cols=1297133    
+
+Journals.clu. 
+Constant partition (1297133 - 0)
+Fuse 
+
+Extract ***** (Vertex number - Transform) 
+
+
+
+
+        
+
+
