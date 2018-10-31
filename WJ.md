@@ -469,7 +469,22 @@ Journals.clu.
 Constant partition (1297133 - 0)
 Fuse 
 
-Extract ***** (Vertex number - Transform) 
+Shrink (70426 will not be shrunk) 
+Set all lines = 1
+Transpose back 
+Extract ***** (Vertex number - Transform)     
+Indegree       
+= WJ_sn (JOURN folder)    
+
+CiteR 
+Norm (macro norm1)   
+Transform 1-mode to 2-mode   
+Select as second network 
+
+WJ_sn - Transpose - as 1st netw
+
+Multiply 
+
 
 
 
