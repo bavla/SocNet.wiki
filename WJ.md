@@ -275,9 +275,8 @@ Make those islands of the size 2
 Extract the Islands [12-115]
 Network - Info - +104 (number of lines)
 JJf_Islands_Pairs
-  
-  
-# Shrinking
+ 
+## Shrinking
 ``` 
 ==============================================================================
 Vertex Number and its Label
@@ -291,7 +290,6 @@ Vertex Number and its Label
 ```
 1297164, 1301542
 ```
-
 Cluser - create empty cluster   
 Write numbers     
 1297164 (- 1297133) = 31
@@ -321,7 +319,7 @@ Binarized C3 [3] (1367558) (according to 3)
 Operation - Network + Partition - Shrink [0]      
 Got net WJnp + clustering Shrinking C4 [0] (1367557)     
 
-## Indegree distribution 
+### Indegree distribution 
 ```
 Highest values: 
 
@@ -433,7 +431,7 @@ Sum (all values):                   1301219.0000
 Arithmetic mean:                          0.9515
 Standard deviation:                     496.6830
 ```
-# Distributionof of works and journals 
+### Distributionof of works and journals 
 ```
 number<-read.table(file="WJnp_Input degree.vec", sep=",", header=FALSE, skip=1)
 t<-table(number)
@@ -448,7 +446,7 @@ x <- articles[2:length(articles)]
 y <- as.vector(t[2:length(t)])
 plot (x,y,log="xy",pch=16, xlab="N of works", ylab="N of journals", main="N of works per journal")
 ```
-# WJ Reduced
+### WJ Reduced
 
 Opem WJn Rows=1297133, Cols=70425
 Rows=1297132, Cols=70425
@@ -460,9 +458,5 @@ Open DCn.clu - 1st partition Constant partition - 2nd partition Fuse partitions
 
 ## Whole network shrinking 
 
-ggg
-
-ddd
-ddd
-
-dd
+We needed to prepare a clustering file to shrink the nodes denotimg the same journal. 
+The procedure is presented [here](http://vladowiki.fmf.uni-lj.si/doku.php?id=ru:dm:sn:jeq)
