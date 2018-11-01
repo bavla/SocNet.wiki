@@ -336,7 +336,8 @@ Frequency distribution of cluster values:
 ```
 Input degree partition        
 Binarized partition          
-Partition - Max of 2 partitions (First, Second)        
+Partition - Max of 2 partitions (First, Second) 
+Extract network        
 ```
 ==============================================================================
 Info on 2-Mode Network 7. Extracting N5 according to C19 [1-*] (80011)
