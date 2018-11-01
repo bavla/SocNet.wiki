@@ -472,27 +472,24 @@ Fuse
 Shrink (70426 will not be shrunk) 
 Set all lines = 1
 Transpose back 
-Extract ***** (Vertex number - Transform)     
+Extract: ***** - 1297134 | HTMLSTART  - 1320018 (Vertex number - Transform)  
+= WJ_sN (JOURN folder) 
 Indegree       
-= WJ_sn (JOURN folder)    
-
-
+   
 need to produce WJsr (look the page "Reduced")
-
-
 
 CiteR     
 Norm (macro norm1)        
 Transform 1-mode to 2-mode        
-Select as second network    
-WJ_sr - Transpose - as 1st netw    
+Select as 1nd network    
+WJs_red - Transpose - as 1st netw    
 Multiply     
 
 Select Multiplied - as 1st         
-WJ_sr - as 2nd        
+WJs_red - as 2nd        
 Multiply       
 
-= JJsf (JOUR folder)    
+= JJsfn (JOUR folder)    
 
 
 
