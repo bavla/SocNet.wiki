@@ -481,7 +481,7 @@ Shrink (70426 will not be shrunk)
 Set all lines = 1
 Transpose back 
 Extract: ***** - 1297134 | HTMLSTART  - 1320018 (Vertex number - Transform)  
-= WJ_sN (JOURN folder) 
+= WJs_new (WJ shrinknig folder) 
 Indegree       
    
 need to produce WJsr (look the page "Reduced")
