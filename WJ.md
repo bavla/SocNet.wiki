@@ -497,7 +497,7 @@ Select Multiplied - as 1st
 WJs_red - as 2nd        
 Multiply       
 
-= JJsfn (JOUR folder)    
+= JJsfn (Journals shrinking folder)    
 
 ## JJsfn 
 
