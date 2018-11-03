@@ -484,7 +484,25 @@ Extract: ***** - 1297134 | HTMLSTART  - 1320018 (Vertex number - Transform)
 = WJs_new (WJ shrinknig folder) 
 Indegree       
    
-need to produce WJsr (look the page "Reduced")
+need to produce WJsred (look the page "Reduced")
+```
+==============================================================================
+Info on 2-Mode Network 52. WJs_red [2-Mode] (79735)
+==============================================================================
+Number of vertices (n): 79735
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 61741              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=70792, Cols=8943
+Density [2-Mode] = 0.00009752
+Average Degree = 1.54865492
+```
 
 CiteR     
 Norm (macro norm1)        
@@ -497,7 +515,27 @@ Select Multiplied - as 1st
 WJs_red - as 2nd        
 Multiply       
 
-= JJsfn (Journals shrinking folder)    
+= JJsfn (Journals shrinking folder) 
+```
+==============================================================================
+55. JJsfn (8943)
+==============================================================================
+Number of vertices (n): 8943
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           3585              0
+Number of lines with value#1         134022              0
+----------------------------------------------------------
+Total number of lines                137607              0
+----------------------------------------------------------
+Number of loops                        1503              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00172058
+Average Degree = 30.77423683
+```
 
 ## JJsfn 
 
@@ -565,6 +603,8 @@ Islands [2,50]: 193 islands
 Main island (50)   
 Other islands (3-6 size)     
 Pairs of journals
+
+Analysis: JJsf.paj
 
 
 
