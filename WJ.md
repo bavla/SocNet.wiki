@@ -157,6 +157,8 @@ Sum (all values):                   1301276.0000
 Operations - Vector + Partition - Extract SubVector [2] (=70425 nodes)   
 Saved vector as WJ_IndegreeN
 
+***
+
 ## Citations among Journals
 CiteR
 WJr
@@ -202,6 +204,8 @@ Line values
 500 threshold 
 Remove lines 
 We were not satisfied with the result, used another approach 
+
+***
 
 ### Fractional approach 
 JJf = t(WJ) * n(Ci) * WJ
@@ -276,6 +280,8 @@ Extract the Islands [12-115]
 Network - Info - +104 (number of lines)
 JJf_Islands_Pairs
  
+***
+
 ## Shrinking
 ``` 
 ==============================================================================
@@ -431,7 +437,7 @@ Sum (all values):                   1301219.0000
 Arithmetic mean:                          0.9515
 Standard deviation:                     496.6830
 ```
-### Distributionof of works and journals 
+### Distribution of of works and journals 
 ```
 number<-read.table(file="WJnp_Input degree.vec", sep=",", header=FALSE, skip=1)
 t<-table(number)
@@ -455,6 +461,8 @@ Make constant partition (70425) with 1
 Open DCn.clu - 1st partition Constant partition - 2nd partition Fuse partitions
 
 ! Pajek is not working correctly on 2-mode networks 
+
+***
 
 ## Whole network shrinking 
 
@@ -490,6 +498,73 @@ WJs_red - as 2nd
 Multiply       
 
 = JJsfn (JOUR folder)    
+
+## JJsfn 
+
+Loops 
+Weighted outdegree
+1st vec, 2nd vec - divide     
+
+Then we need to order them     
+
+Order by loops:           
+select the loops vector   
+Vector/Make Permutation    
+Permutation/Mirror Permutation    
+Operations/Network+Permutation/Reorder Network    
+Operations/Vector+Permutation/Reorder Vector 
+File/Vector/Change Label [JJsf_loops perm]
+
+select the divided vector:    
+Operations/Vector+Permutation/Reorder Vector   
+File/Vector/Change Label [jjsf_divide outdegree_perm]   
+
+Islands [2,50]: 193 islands 
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      8460   94.5991      8460   94.5991 ACTA TROP
+         1        50    0.5591      8510   95.1582 #SOC SCI MED
+         2         6    0.0671      8516   95.2253 J SOCIOLING
+         3         6    0.0671      8522   95.2924 #DEV PSYCHOL
+         4         5    0.0559      8527   95.3483 PLAST RECONSTR SURG
+         5         5    0.0559      8532   95.4042 #HOSP COMMUNITY PSYCH
+         6         4    0.0447      8536   95.4490 #AM ANTIQUITY
+         7         4    0.0447      8540   95.4937 #DRUG ALCOHOL DEPEN
+         8         4    0.0447      8544   95.5384 #APPL ECON
+         9         4    0.0447      8548   95.5831 #AM ECON REV
+        10         4    0.0447      8552   95.6279 TRANSL INTERPRET STU
+        11         4    0.0447      8556   95.6726 TOP STROKE REHABIL
+        12         4    0.0447      8560   95.7173 #BRIT J PSYCHIAT
+        13         4    0.0447      8564   95.7620 EDUC TRAIN MENT RET
+        14         4    0.0447      8568   95.8068 MENT RETARD
+        15         4    0.0447      8572   95.8515 #STUDIES CONFLICT TER
+        16         3    0.0335      8575   95.8850 INT J FORECASTING
+        17         3    0.0335      8578   95.9186 REV ESTUD ANDAL
+        18         3    0.0335      8581   95.9521 #AUST NZ J PSYCHIAT
+        19         3    0.0335      8584   95.9857 #J CHILD PSYCHOL PSYC
+        20         3    0.0335      8587   96.0192 ERGONOMICS
+        21         3    0.0335      8590   96.0528 EUR ARCH PSY NEUR SC
+        22         3    0.0335      8593   96.0863 FAM SOC-J CONTEMP S
+        23         3    0.0335      8596   96.1199 HEALTH EDUC QUART
+        24         3    0.0335      8599   96.1534 #J CARDIOVASC NURS
+        25         3    0.0335      8602   96.1870 WORLD J SURG
+        26         3    0.0335      8605   96.2205 #J ECON THEORY
+        27         3    0.0335      8608   96.2541 AN PSICOL-SPAIN
+        28         3    0.0335      8611   96.2876 TRANSPORT REV
+        29         3    0.0335      8614   96.3211 #LIB HI TECH
+        30         3    0.0335      8617   96.3547 #BEHAV ECOL
+        31         2    0.0224      8619   96.3771 J EARLY CHRISTIAN ST
+..........................................................................
+        97         2    0.0224      8751   97.8531 CAN GEOGR-GEOGR CAN
+        98         2    0.0224      8753   97.8754 #LEISURE SCI
+        99         2    0.0224      8755   97.8978 REV ESPAN CARDIOL
+ ----------------------------------------------------------------
+       Sum      8943   97.8978
+```
+Main island (50)   
+Other islands (3-6 size)     
+Pairs of journals
 
 
 
