@@ -68,15 +68,15 @@ We had to shrink the WJ network as there were many same journals written in diff
 ```
 
 ## Multiplied networks: 
--AK 
+- AK 
 ```
 2-mode network: Rows=93012, Cols=32409, Edges = 2935990 
 ```
--CiteA
+- CiteA
 ```
 1-mode network: number of nodes = 93012,  Arcs = 2349187              
 ```
--JJsfn 
+- JJsfn 
 ```
 1-mode network:Number of vertices (n): 8943, Total number of lines 137607 
 ```
