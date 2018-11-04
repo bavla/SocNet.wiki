@@ -58,7 +58,8 @@ Average Degree = 50.51363265
 ### Islands 
 Looked
 
-## Network without Wasserman(1994)    
+## Network without Wasserman(1994) 
+### Not normalized version    
 CiteR - delete node 33   
 WAr - delete node 33   
 the same procedure (without norm)   
@@ -87,6 +88,7 @@ Look for Islands
 
 Largest island: combination of large N of citations (to Wasserman, Granovetter, Boyd, Newman) blured with the Chinese cloud. This contatains well-known researchers from social networks and complex networks fields.   
 
+### Normalized version 
 Then we made normalized version without Wasserman and run the same procedures. Islands [5, 200] 
 ```
 ==============================================================================
