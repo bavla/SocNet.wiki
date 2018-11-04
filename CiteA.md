@@ -1,16 +1,15 @@
 # Citations among authors
-Chapter 2, p.44
-Acite=t(WAr) * nCiteR * WAr 
+Chapter 2, p.44   
+Acite=t(WAr) * nCiteR * WAr    
 
 The value of element Acite[u;v] is equal to the number of citations from works coauthored by u to works coauthored by v.
 
-CiteR    
-norm1.mcr (70792) 
-Transform - 1-mode to 2-mode
+CiteR      
+norm1.mcr (70792)    
+Transform - 1-mode to 2-mode    
 
-Transposed + Transformed CiteR to 2-mode - Multiply 
-Multiplied + WAr - Multiply 
-
+Transposed + Transformed CiteR to 2-mode - Multiply     
+Multiplied + WAr - Multiply   
 ```
 ==============================================================================
 9. Multiplying N6 * N3 [1-Mode] (93012)
@@ -89,5 +88,26 @@ Look for Islands
 Largest island: combination of large N of citations (to Wasserman, Granovetter, Boyd, Newman) blured with the Chinese cloud. This contatains well-known researchers from social networks and complex networks fields.   
 
 Then we made normalized version without Wasserman and run the same procedures. Islands [5, 200] 
+```
+==============================================================================
+13. ACiteN (93012)
+==============================================================================
+Number of vertices (n): 93012
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1          80309              0
+Number of lines with value#1        2251662              0
+----------------------------------------------------------
+Total number of lines               2331971              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00026955
+Density2 [no loops allowed] = 0.00026956
+Average Degree = 50.14344386
+```
 * saved Main Island
 * saved Islands from 2 to 22 (up to 10 size) 
