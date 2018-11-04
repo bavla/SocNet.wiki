@@ -15,6 +15,7 @@
   * [[Jaccard|Jaccard]]
   * [[To do|ToDo]]
   * [[Mix|mix]]
+  * [[All networks|Nets]]
 
 ## Report 
   * [[Report|Report]]
