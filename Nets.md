@@ -58,11 +58,11 @@ CiteR 			70 792		398 199
 ## WJ shrinknig 
 We had to shrink the WJ network as there were many same journals written in different way 
 - journals.clu 
-- WJs_new (shrunk network) 
+- WJs_new (shrunk network) = WJsn
 ```
 2-Mode Network: Rows=1297133, Cols=69146, Arcs=720044 
 ```
-- WJs_red (shrunk network reduced)
+- WJs_red (shrunk network reduced) = WJsr
 ```
 2-Mode Network: Rows=70792, Cols=8943, Arcs=61741   
 ```
