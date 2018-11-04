@@ -72,7 +72,7 @@ We had to shrink the WJ network as there were many same journals written in diff
 ```
 2-mode network: Rows=93012, Cols=32409, Edges = 2935990 
 ```
--ACiteN (normalized version without Wasserman, 1994) 
+- ACiteN (normalized version without Wasserman, 1994) 
 ```
 1-mode network: number of nodes = 93012,  Arcs = 2349187              
 ```
