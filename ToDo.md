@@ -11,7 +11,7 @@
 
 # From 03.11.2018 
 loops JJsf/weighted outdegree JJsf (fractional approach: count each paper equally) 
-ZIP
+ZIP     
 - collect basic networks, + description, sizes 
 - networks with pictures (Vlado comp)
 read 
