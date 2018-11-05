@@ -1,6 +1,7 @@
 ## Adding time to WA network 
 
-These commands are stored in the file MakeTimeWA.py.
+These commands are stored in the file MakeTimeWA.py.    
+Be sure that file is saved without BOM, and does not have [] (replace them). 
 ```
 cdir = 'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/Charts'
 ddir = "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Obtained networks/Reduced nets"
