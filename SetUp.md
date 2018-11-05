@@ -48,11 +48,6 @@ TQ.combinatorial()
 (1, 21, 1, 7)
 >>> TQ.TqSummary(p)
 (2, 20, 1, 10)
->>> from Nets import *
->>> cdir = 'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/Charts'
->>> TQmax = 12; Tmin = 0; Tmax = 21; w = 600; h = 180
->>> tit = 'temporal sum'
->>> Nets.TQshow(s,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
 ```
 We had to copy the files d3.v3.min.js and barData.js to Charts folder (C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Temporal analysis\Charts), and then (because I have an association between html and TextPad) we changed the extension of TQchart from "html" to "htm" (usually it is not needed).  
   
