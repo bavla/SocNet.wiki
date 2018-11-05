@@ -40,3 +40,12 @@ loaded:  Mon Nov  5 17:22:33 2018
 time used:  0:01:58.634235
 >>> 
 ```
+
+**To do:** 
+Problem - character [  in
+```
+3653 "[ANON]_(2005)22:25"
+```
+in "c:/users/batagelj/work/python/graph/graph\GraphNew.py", line 551, in loadPajek
+
+Implement reading BOM Unicode files. Currently the files should be saved without BOM.
