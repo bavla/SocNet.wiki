@@ -20,4 +20,6 @@ read
 - collab 
 - journ 
 - keywords 
+- Cite network 
 - look in some at weighted temporal indegrees and outdegrees (to program something - Vlado) 
+- look at the groups of authors 
