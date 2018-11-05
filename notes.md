@@ -21,7 +21,7 @@
   * [[Setting up|SetUp]]
   * [[Temporal WA network|WAt]]
   * [[Temporal WK network|WKt]]
-  * [[WJ network|WJ]]
+  * [[Temporal WJ network|WJt]]
 
   * [[Citation network|Cite]]
   * [[Bounded citation network|Bound]]
