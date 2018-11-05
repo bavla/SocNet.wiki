@@ -1,5 +1,6 @@
 ## Adding time to WA network
-These commands are stored in the file MakeTimeWK.py.      
+These commands are stored in the file MakeTimeWK.py.  
+Be sure that file is saved without BOM, and does not have [] (replace them).        
 Report
 ```
 RESTART: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WK/MakeTimeWK.py 
