@@ -30,4 +30,52 @@ sOne = 0
 7
 >>>
 ```
+Then 
+```
+a = [(1, 5, 2), (6, 8, 1), (11, 12, 3), (14, 16, 2),
+(17, 18, 5), (19, 20, 1)]
+b = [(2, 3, 4), (4, 7, 3), (9, 10, 2), (13, 15, 5), (16, 21, 1)]
+
+TQ.combinatorial()
+>>> s = TQ.sum(a,b)
+>>> s
+[(1, 2, 2), (2, 3, 6), (3, 4, 2), (4, 5, 5), (5, 6, 3), (6, 7, 4),
+(7, 8, 1), (9, 10, 2), (11, 12, 3), (13, 14, 5), (14, 15, 7), (15, 16, (16, 17, 1), (17, 18, 6), (18, 19, 1), (19, 20, 2), (20, 21, 1)]
+>>> p = TQ.prod(a,b)
+>>> p
+[(2, 3, 8), (4, 5, 6), (6, 7, 3), (14, 15, 10), (17, 18, 5), (19, 20, 1)]
+>>> TQ.TqSummary(s)
+(1, 21, 1, 7)
+>>> TQ.TqSummary(p)
+(2, 20, 1, 10)
+>>> from Nets import *
+>>> cdir = 'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/Charts'
+>>> TQmax = 12; Tmin = 0; Tmax = 21; w = 600; h = 180
+>>> tit = 'temporal sum'
+>>> Nets.TQshow(s,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
+```
+We had to copy the files d3.v3.min.js and barData.js to Charts folder (C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Temporal analysis\Charts), and then (because I have an association between html and TextPad) we changed the extension of TQchart from "html" to "htm" (usually it is not needed).  
+  
+Opened Nets (C:\Nets), found TQshow, and changed "html" in the following command as "htm".
+```
+b.open(cdir+'/TQchart.htm')
+```
+Final code
+```
+>>> gdir = 'C:/Nets'
+>>> import sys, os, datetime
+>>> sys.path = [gdir]+sys.path
+>>> from TQ import *
+>>> from Nets import Network as N
+>>> a = [(1, 5, 2), (6, 8, 1), (11, 12, 3), (14, 16, 2),
+(17, 18, 5), (19, 20, 1)]
+>>> b = [(2, 3, 4), (4, 7, 3), (9, 10, 2), (13, 15, 5), (16, 21, 1)]
+>>> s = TQ.sum(a,b)
+>>> s
+[(1, 2, 2), (2, 3, 6), (3, 4, 2), (4, 5, 5), (5, 6, 3), (6, 7, 4), (7, 8, 1), (9, 10, 2), (11, 12, 3), (13, 14, 5), (14, 15, 7), (15, 16, 2), (16, 17, 1), (17, 18, 6), (18, 19, 1), (19, 20, 2), (20, 21, 1)]
+>>> cdir = 'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/Charts'
+>>> TQmax = 12; Tmin = 0; Tmax = 21; w = 600; h = 180
+>>> tit = 'temporal sum'
+>>> N.TQshow(s,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
+```
 
