@@ -20,9 +20,10 @@
 ## Temporal Analyses 
   * [[Setting up|SetUp]]
   * [[Temporal WA network|WAt]]
+  * [[Temporal WK network|WKt]]
+
   * [[Citation network|Cite]]
   * [[WJ network|WJ]]
-  * [[WK network|WK]]
   * [[Bounded citation network|Bound]]
   * [[Reduced networks|Reduce]]
   * [[Coauthorship networks|Coauthor]]
