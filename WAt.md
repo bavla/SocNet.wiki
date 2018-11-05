@@ -21,13 +21,13 @@ t3 = datetime.datetime.now(); print("\nconverted to instantaneous TN: ",t3.ctime
 Report 
 ```
 RESTART: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/MakeTimeWA.py 
-started:  Mon Nov  5 17:20:39 2018 
+started:  Mon Nov  5 17:36:47 2018 
 
-loaded:  Mon Nov  5 17:22:33 2018 
-time used:  0:01:53.968109
+converted to cumulative TN:  Mon Nov  5 17:38:52 2018 
+time used:  0:02:05.261659
 
-loaded:  Mon Nov  5 17:22:33 2018 
-time used:  0:01:58.634235
+converted to instantaneous TN:  Mon Nov  5 17:40:11 2018 
+time used:  0:01:18.446390
 >>> 
 ```
 
