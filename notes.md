@@ -5,7 +5,7 @@
 ## Analyses 
   * [[Year of publication|Pyear]]
   * [[Citation network|Cite]]
-  * [[WA network|WA]]
+  * [[Temporal WA network|WAt]]
   * [[WJ network|WJ]]
   * [[WK network|WK]]
   * [[Bounded citation network|Bound]]
