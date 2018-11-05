@@ -73,4 +73,21 @@ Final code
 >>> tit = 'temporal sum'
 >>> N.TQshow(s,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
 ```
+## Exporting pictures 
 
+The procedure Graph.TQshow displays a given TQ using the Chrome web browser. The picture can be saved either as a bitmap or as an SVG le.
+1) Bitmap     
+Use [Irfanview](https://www.irfanview.net/).     
+Make PrtSc of the Pic in browser, and insert it to the Irfanview, then select what is needed - edit - crop selection. Save as png. file.   
+ 
+2) SVG    
+To do the later activate in Chrome   
+```
+Tools/More tools/Developer tools (Дополнительные настройки - Инструменты разработчика - Elements). 
+```
+Select the line with the <svg> tag and right click on it. Select the option    
+```
+Copy/Copy element    
+```
+and open a text editor (TextPad). Paste the element and save as an SVG.le.    
+Using Inkscape or some other vector graphics editor you can convert it to PDF (Файл - Свойства документа - Подогнать размер страницы под содержимое / Сохранить как pdf).    
