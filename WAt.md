@@ -40,3 +40,11 @@ Problem - character [  in
 in "c:/users/batagelj/work/python/graph/graph\GraphNew.py", line 551, in loadPajek
 
 Implement reading BOM Unicode files. Currently the files should be saved without BOM.
+
+## Analysis
+Read JSON 
+```
+ddir = "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA"
+net = ddir+"/WAcum.json"
+WAc = N.loadNetJSON(net)
+```
