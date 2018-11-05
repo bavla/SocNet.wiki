@@ -16,7 +16,8 @@ ZIP
 - networks with pictures (Vlado comp)
 read 
 
-temp analysis 
+# Temporal analysis 
 - collab 
 - journ 
 - keywords 
+- look in some at weighted temporal indegrees and outdegrees (to program something - Vlado) 
