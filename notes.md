@@ -22,8 +22,8 @@
   * [[Temporal WA network|WAt]]
   * [[Temporal WK network|WKt]]
   * [[Temporal WJ network|WJt]]
+  * [[Temporal Citation network|CiteT]]
 
-  * [[Citation network|Cite]]
   * [[Bounded citation network|Bound]]
   * [[Reduced networks|Reduce]]
   * [[Coauthorship networks|Coauthor]]
