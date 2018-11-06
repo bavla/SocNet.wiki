@@ -164,13 +164,8 @@ ELLISON_N
 ```
 its ok! 
 
--------
-in WAn, besides these, are also:
-```
-"#COLEMAN_J(1988)94:95"
-#WASSERMA_S(1994)171:"
-"#HASHTAG(2012):"
-```
+Saved as WAsr.net (Obtained - Reduced) 
+
 
 ## WK 
 Open WKn     
