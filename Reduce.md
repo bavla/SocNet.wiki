@@ -144,6 +144,34 @@ Average Degree = 2.63608947
 ```
 Save as WAr   
 
+## WAr network problem (05.11.2018)
+```
+#GRANOVET_M(1973)78:1360 (21)
+GRANOVET_M
+GRANOVET_
+```
+here is a problem 
+```
+#WASSERMA_S(1994): (33)
+WASSERMA_S
+FAUST_K
+```
+it ok! 
+```
+#BOYD_D(2007)13:210 (8389)
+BOYD_D
+ELLISON_N
+```
+its ok! 
+
+-------
+in WAn, besides these, are also:
+```
+"#COLEMAN_J(1988)94:95"
+#WASSERMA_S(1994)171:"
+"#HASHTAG(2012):"
+```
+
 ## WK 
 Open WKn     
 Rows=1297133, Cols=32409      
