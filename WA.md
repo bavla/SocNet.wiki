@@ -1,4 +1,4 @@
-# WA
+# WAn
 
 ```
 ==============================================================================
@@ -327,14 +327,20 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum   1297133  100.0000
 ```
-## WAr shrinkning Granovetter 
+## WAn shrinkning Granovetter 
 
-Read WAr    
+Read WAn    
 Transpose    
 Find    
 ```
-GRANOVET_M  - 63
-GRANOVET_   - 22953
+#GRANOVET_M(1973)78:1360
+GRANOVET_M  - 110
+GRANOVET_   - 75758
+
+#COLEMAN_J(1988)94:95"
+#WASSERMA_S(1994)171:"
+#HASHTAG(2012):"
+is ok 
 ```
 Cluster - Create empty cluster    
 Open - Add vertexes   
