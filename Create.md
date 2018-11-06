@@ -246,31 +246,13 @@ http://vlado.fmf.uni-lj.si/dl/WoS/SN17-sep.zip  http://vlado.fmf.uni-lj.si/dl/Wo
 
 http://vlado.fmf.uni-lj.si/dl/WoS/cluN.zip
 
-## WAr network problem (05.11.2018)
-```
-#GRANOVET_M(1973)78:1360 (21)
-GRANOVET_M
-GRANOVET_
-```
-here is a problem 
-```
-#WASSERMA_S(1994): (33)
-WASSERMA_S
-FAUST_K
-```
-it ok! 
-```
-#BOYD_D(2007)13:210 (8389)
-BOYD_D
-ELLISON_N
-```
-its ok! 
+### WAn network 
 
--------
-in WAn, besides these, are also:
-```
+#GRANOVET_M(1973)78:1360 (21)
+GRANOVET_M  - 63
+GRANOVET_   - 22953
+
 "#COLEMAN_J(1988)94:95"
 #WASSERMA_S(1994)171:"
 "#HASHTAG(2012):"
 ```
-
