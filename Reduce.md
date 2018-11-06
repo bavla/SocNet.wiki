@@ -164,6 +164,65 @@ ELLISON_N
 ```
 its ok! 
 
+### WAr shrinkning Granovetter 
+
+Read WAr    
+Transpose    
+Find    
+```
+GRANOVET_M  - 63
+GRANOVET_   - 22953
+```
+Cluster - Create empty cluster    
+Open - Add vertexes   
+Cluster - Make partition [dimention - number of authors 93012]   
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     93010   99.9978     93010   99.9978         1
+         1         2    0.0022     93012  100.0000        63
+ ----------------------------------------------------------------
+       Sum     93012  100.0000
+```
+Create Constant partition (70792)
+From Cluster - as 1st    
+Constant - as 2nd    
+Fuse partitions    
+
+Binarize partition (1)
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0    163802   99.9988    163802   99.9988 PERSON_B
+         1         2    0.0012    163804  100.0000 GRANOVET_M
+ ----------------------------------------------------------------
+       Sum    163804  100.0000
+```
+Shrinking  
+Transpose network   
+Save network    
+```
+==============================================================================
+Info on 2-Mode Network 13. Transpose of N12 [2-Mode] (163803)
+==============================================================================
+Number of vertices (n): 163803
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1         215897              0
+Number of lines with value#1              2              0
+----------------------------------------------------------
+Total number of lines                215899              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=70792, Cols=93011
+Density [2-Mode] = 0.00003279
+Average Degree = 2.63608115
+```
+
 Saved as WAsr.net (Obtained - Reduced) 
 
 
