@@ -863,12 +863,12 @@ Options - Mark vertices using clusters on 2nd partition
 ```
 1,2,9,7,10,11,15,20,16,17,27,23,44,43,39,47,33,46,36,49,32,37,29,45,35,57,64,59,58,60,74,56,62,74,73,69
 ```
-*search for islands with largest line weights: 
-Indegree
-Operations - Network + Partition - Extract Network [1]
-Then choose the Partition again:
-Operations - Vector + Partition - Extract Vector [1]
-Network - Info - Line values 
+*search for islands with largest line weights:     
+Indegree    
+Operations - Network + Partition - Extract Network [1]     
+Then choose the Partition again:     
+Operations - Vector + Partition - Extract Vector [1]     
+Network - Info - Line values      
 ```
 ==============================================================================
 37. Extracting N25 according to C19 [1] (35)
@@ -949,6 +949,34 @@ Highest value of line:              2.10000000
 ---------------------------------------------------------------------------------------------------
   Total                                                       32    100.0000
 ```
+* Interesting authors     
+(look at those with high level of collaborativeness) 
+```
+529. VALENTE_T -  14233
+95. PARK_H   -  14005
+PARK_S (844)  -  13980
+CHRISTAK_N (1522)  -  14038
+KAZIENKO_P (8378)  -  14019
+JOHNSON_J (1601)  -   7190
+3531. ROBINS_G -  14235
+1103. RAHMAN_M -  12936
+2814. PATTISON_P - 14235
+416. GONZALEZ_M -  13434
+5218. RODRIGUE_J -  13092
+11100. SINGH_A -  14024
+642. BERKMAN_L -  13472
+319. SMITH_A -   7024
+5544. CONTRACT_N -  13939
+2894. GONZALEZ_A -   6980
+1577. PENTLAND_A -  14163
+1172. SMITH_M -   9434
+5024. RODRIGUE_M - 6551
+4813. RICE_E -  13081
+```
+```
+14233,14005,13980,14038,14019,7190,14235,12936,14235,13434,13092,14024,13472,7024,13939,6980,14163,9434,6551,13081
+```
+
 * Islands with the most important links (largest weights) 
 Find some names by looking at the Line values - we`ve chosen [7.5]    
 Network - Transform - Remove lines with values - Lower then [7.5]
