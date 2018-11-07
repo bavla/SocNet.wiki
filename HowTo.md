@@ -67,6 +67,10 @@ for i in L: print(i,mDeg[i],WAc._nodes[i+70793][3]['lab'])
 >>> Tot = [ TQ.total(e[1]) for e in wInDeg ]
 >>> Tot[528]
 97
->>> 
-
+>>> tq = wInDeg[528][1]
+>>> TQ.TqSummary(tq)
+(1894, 2019, 0, 9)
+>>> TQmax = 12; Tmin = 1994; Tmax = 2019; w = 800; h = 500
+>>> tit = wInDeg[528][0]
+>>> N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
 ```
