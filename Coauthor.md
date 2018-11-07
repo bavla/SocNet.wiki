@@ -673,8 +673,9 @@ Density1 [loops allowed]    = 0.00006745
 Density2 [no loops allowed] = 0.00006745
 Average Degree = 6.27390309
 ```
-### Islands
-* Line islands [5, 50] = 2638 islands 
+## Islands
+### Line islands 
+[5, 50] = 2638 islands    
 ```
 ==============================================================================
 17. Canonized [Decreasing frequencies] C16 (93011)
@@ -761,11 +762,146 @@ Frequency distribution of cluster values:
         71        20    0.0215     74422   80.0142 BERG_D
 ```
 
-Line Islands (Simple) [2, 50]
-* Largest islands 
-* Islands with the most important links (largest weights) 
+### Line Islands (Simple) 
+[2, 50]  
+```
+==============================================================================
+21. Canonized [Decreasing frequencies] C20 (93011)
+==============================================================================
+Dimension: 93011
+The lowest value:      0
+The highest value: 14236
 
-### Situation on Granovetter 
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     47446   51.0112     47446   51.0112 BAUMEIST_R
+         1        35    0.0376     47481   51.0488 HORTON_D
+         2        23    0.0247     47504   51.0735 NEAIGUS_A
+         3        21    0.0226     47525   51.0961 SIMON_C
+         4        19    0.0204     47544   51.1165 D'AMATO_M
+         5        18    0.0194     47562   51.1359 ALAMSYAH_A
+         6        18    0.0194     47580   51.1552 GROSSO_G
+         7        17    0.0183     47597   51.1735 CAVUS_N
+         8        17    0.0183     47614   51.1918 BERTOLI_M
+         9        17    0.0183     47631   51.2101 MASSEY_D
+        10        16    0.0172     47647   51.2273 GUTMAN_I
+        11        16    0.0172     47663   51.2445 HAGGLUND_K
+        12        16    0.0172     47679   51.2617 MONTES_F
+        13        15    0.0161     47694   51.2778 HOLZNER_B
+        14        15    0.0161     47709   51.2939 SAFAR_M
+        15        15    0.0161     47724   51.3101 LITWIN_H
+        16        15    0.0161     47739   51.3262 MORELLI_M
+        17        15    0.0161     47754   51.3423 TORRE_I
+        18        15    0.0161     47769   51.3584 BENCIC_A
+        19        15    0.0161     47784   51.3746 KLEIN_M
+        20        15    0.0161     47799   51.3907 ABDO_A
+        21        14    0.0151     47813   51.4057 VISMARA_M
+        22        14    0.0151     47827   51.4208 SAHIN_A
+        23        14    0.0151     47841   51.4359 MORALES_M
+        24        14    0.0151     47855   51.4509 HOLT_D
+        25        14    0.0151     47869   51.4660 PALONEN_T
+        26        14    0.0151     47883   51.4810 FRATERNA_P
+        27        14    0.0151     47897   51.4961 THOMPSON_G
+        28        13    0.0140     47910   51.5100 ORBAEK_P
+        29        13    0.0140     47923   51.5240 SIXSMITH_A
+        30        13    0.0140     47936   51.5380 STRUHAL_W
+        31        13    0.0140     47949   51.5520 HEMINGWA_H
+        32        13    0.0140     47962   51.5659 CHABROL_H
+        33        13    0.0140     47975   51.5799 MOORE_A
+        34        13    0.0140     47988   51.5939 WILLIAMS_A
+        35        13    0.0140     48001   51.6079 NEWMAN_M
+        36        13    0.0140     48014   51.6219 CEYHAN_E
+        37        13    0.0140     48027   51.6358 FRIEDMAN_S
+        38        13    0.0140     48040   51.6498 LABARBER_D
+        39        13    0.0140     48053   51.6638 BAUER_R
+        40        13    0.0140     48066   51.6778 COHEN_S
+        41        13    0.0140     48079   51.6917 ALTAMURA_A
+        42        13    0.0140     48092   51.7057 BERTHE_A
+        43        13    0.0140     48105   51.7197 HOX_J
+        44        13    0.0140     48118   51.7337 JARVENPA_S
+        45        13    0.0140     48131   51.7476 VAZQUEZ_M
+        46        13    0.0140     48144   51.7616 REQUENA_G
+        47        13    0.0140     48157   51.7756 WILLIAMS_E
+        48        13    0.0140     48170   51.7896 NOBILE_C
+        49        13    0.0140     48183   51.8036 EGELE_M
+        50        12    0.0129     48195   51.8165 WIDMER_E
+        51        12    0.0129     48207   51.8294 PUIG_J
+        52        12    0.0129     48219   51.8423 MAZZOCCO_K
+        53        12    0.0129     48231   51.8552 GOETZMAN_L
+        54        12    0.0129     48243   51.8681 METCALFE_S
+        55        12    0.0129     48255   51.8810 HAMULIC_I
+        56        12    0.0129     48267   51.8939 KYRIAZIS_D
+        57        12    0.0129     48279   51.9068 LINDSAY_D
+        58        12    0.0129     48291   51.9197 WILLIAMS_D
+        59        12    0.0129     48303   51.9326 RICHARDS_L
+        60        12    0.0129     48315   51.9455 BERG_D
+        61        12    0.0129     48327   51.9584 AXELROD_R
+        62        12    0.0129     48339   51.9713 GIANI_U
+        63        12    0.0129     48351   51.9842 STANLEY_M
+        64        12    0.0129     48363   51.9971 AMRI_C
+        65        12    0.0129     48375   52.0100 NIJKAMP_P
+        66        12    0.0129     48387   52.0229 SAJJADI_H
+        67        12    0.0129     48399   52.0358 HELMINEN_A
+        68        12    0.0129     48411   52.0487 FRANCHIN_L
+        69        12    0.0129     48423   52.0616 WINKLER_D
+        70        12    0.0129     48435   52.0745 RUIZ_M
+        71        12    0.0129     48447   52.0874 TEKLI_J
+        72        12    0.0129     48459   52.1003 ALEXANDR_F
+        73        12    0.0129     48471   52.1132 CASTELLA_G
+        74        12    0.0129     48483   52.1261 JONES_N
+```
+* Largest islands 
+
+* Islands with the most important links (largest weights) 
+Find some names by looking at the Line values - we`ve chosen [7.5]    
+Network - Transform - Remove lines with values - Lower then [7.5]
+Make partition - Сentrality - all - Extract network
+Save as network, so that we can look at the names (Ct`_largest line weights) 
+
+Look at the Islands of Ct` (Line weights (Simple) [2, 50]) 
+Extract the Islands and saved (Operations - Network + Partition)
+
+Look at the Network and Partition: search for the surnames from network in the network (Info - Vertex label to Vertex Number), and then open the partition and search manualy for the associated clusters numbers.
+```
+1 "BORGATTI_S" - 31 -   13957
+2 "BARABASI_A" - 207
+3 "LATKIN_C"  - 515
+4 "FOWLER_J" - 1475
+5 "GRABOWSK_A" - 1498
+6 "CHRISTAK_N" - 1522
+7 "WANG_Y" - 2039
+8 "LITWIN_H" - 2321
+9 "DAVEY-RO_M" - 2781
+10 "PATTISON_P" - 2814
+11 "ROBINS_G" - 3531
+12 "CHEN_K" - 4955
+13 "EVERETT_M" - 5567
+14 "KOSINSKI_R" - 6388
+15 "STEINHAU_H" - 8193
+16 "KIMURA_M" - 8380
+17 "SAITO_K" - 8381
+18 "ARENTZE_T" - 8709
+19 "METZKE_C" - 8773
+20 "SHEN_H" - 8848
+21 "AGUILLO_I" - 13323
+22 "CARMINAT_B" - 24235
+23 "MA_J" - 24611
+24 "MEYBODI_M" - 24657
+25 "REZVANIA_A" - 24665
+26 "FERRARI_E" - 27447
+27 "ORTEGA_J" - 27877
+28 "TIMMERMA_H" - 30661
+29 "LISBOA_E" - 35813
+30 "COUTINHO_C" - 35814
+31 "POSFAI_M" - 66143
+32 "STOECKEL_K" - 71495
+SNIJDERS_T - 606
+```
+
+
+## Situation on Granovetter 
 Collaborativeness:   
 ```
 511 GRANOVET_M     8.833333333      11      0.196969697
