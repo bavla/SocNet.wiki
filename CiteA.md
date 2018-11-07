@@ -199,7 +199,7 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.00027200
 Average Degree = 50.59872488
 ```
-= CiteA_new
+= CiteA_new      
 loops     
 loops/ weighted indegree   
 (saved vectors)    
