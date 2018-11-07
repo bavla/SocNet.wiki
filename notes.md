@@ -19,6 +19,7 @@
 
 ## Temporal Analyses 
   * [[Setting up|SetUp]]
+  * [[How to|HowTo]]
   * [[Temporal WA network|WAt]]
   * [[Temporal WK network|WKt]]
   * [[Temporal WJ network|WJt]]
