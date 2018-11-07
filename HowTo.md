@@ -1,0 +1,150 @@
+# How to
+
+`start.py`
+```
+gdir = 'c:/users/batagelj/work/python/graph/Nets'
+wdir = "C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/work"
+ddir = 'C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/WAt'
+cdir = "C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/work/chart"
+import sys, os, re, datetime, json
+sys.path = [gdir]+sys.path; os.chdir(wdir)
+from TQ import *
+from Nets import Network as N
+```
+
+```
+net = ddir+"/WAcum.json"
+net
+WAc = N.loadNetJSON(net)
+A = list(WAc.nodesMode(2))
+wIndeg = [ [WAc._nodes[a][3]['lab'],WAc.TQnetInSum(a)] for a in A ]
+mDeg = [ d[100][-1][-1][2] for d in wIndeg ]
+max(mDeg)
+> 410
+L = [ i for (i,m) in enumerate(mDeg) if m > 80 ]
+for i in L: print(i,mDeg[i],WAc._nodes[i+70793][3]['lab'])
+>
+86 167 CHEN_L
+94 113 PARK_H
+103 110 WANG_B
+121 81 NEWMAN_M
+214 304 LI_Y
+433 149 KIM_S
+514 130 LATKIN_C
+528 97 VALENTE_T
+609 81 WU_Z
+770 252 WANG_J
+773 167 CHEN_J
+802 227 LEE_J
+825 88 YANG_H
+843 109 PARK_S
+866 339 WANG_X
+875 111 LI_W
+881 285 WANG_H
+980 92 HUANG_J
+981 210 LEE_S
+1016 155 WANG_W
+1024 132 LIU_Z
+1036 332 ZHANG_Y
+1054 207 CHEN_H
+1174 183 WANG_C
+1287 111 PARK_J
+1343 90 YANG_X
+1579 90 WANG_F
+1591 91 DUNBAR_R
+1671 124 LI_L
+1676 139 CHEN_W
+1678 89 LIU_W
+1964 168 WU_J
+2007 133 LIU_H
+2031 88 LEE_C
+2036 84 XU_X
+2038 410 WANG_Y
+2296 108 LI_S
+2408 83 WANG_Q
+2718 211 KIM_J
+2748 165 KIM_H
+2938 121 KIM_Y
+3076 305 LI_J
+3170 107 LEE_H
+3171 106 LEE_K
+3172 86 LEE_Y
+3250 91 KIM_K
+3390 171 CHEN_X
+3555 165 WANG_Z
+3556 310 ZHANG_J
+3573 148 ZHANG_C
+3579 166 CHEN_C
+3583 166 LIU_X
+3813 185 ZHANG_Z
+3815 137 LIU_L
+3816 221 WANG_L
+3899 221 LIU_J
+4074 149 ZHANG_H
+4203 317 CHEN_Y
+4265 142 WU_Y
+4331 84 WANG_P
+4691 321 LIU_Y
+4724 115 CHEN_S
+4734 97 WANG_D
+4735 81 WANG_T
+4894 115 LIU_C
+4954 85 CHEN_K
+4978 98 WU_B
+5025 110 YANG_S
+5265 99 CHEN_Z
+5280 100 YANG_C
+5281 162 ZHANG_L
+5393 99 SUN_Y
+5599 166 LI_Z
+5839 287 LI_X
+5843 149 YANG_J
+6071 99 ZHOU_Y
+6250 102 YANG_L
+6271 180 WANG_S
+6328 90 WU_C
+6451 113 ZHAO_Y
+6689 96 HUANG_C
+6905 138 LI_C
+7360 103 ZHOU_X
+7364 92 LI_Q
+7590 84 XU_Y
+7808 97 LIN_C
+7863 96 JUNG_J
+7982 93 ZHANG_S
+8181 96 YU_J
+8236 95 XU_J
+8847 81 SHEN_H
+9174 90 HUANG_H
+9176 84 ZHU_X
+9182 189 LI_H
+9841 102 WANG_G
+9844 143 YANG_Y
+10169 103 LIN_Y
+10360 87 LI_D
+10562 109 ZHANG_W
+10596 94 HUANG_Y
+11173 109 LI_M
+12759 97 TANG_J
+14208 212 ZHANG_X
+14209 87 ZHAO_J
+14566 81 LIU_Q
+23512 81 GUO_L
+24611 125 MA_J
+>>> wIndeg[528]
+['VALENTE_T', [(1894, 1995, 0), (1995, 1996, 1), (1996, 1997, 2), (1997, 1998, 3), (1998, 1999, 5), (1999, 2000, 9), (2000, 2001, 10), (2001, 2003, 13), (2003, 2004, 16), (2004, 2005, 20), (2005, 2006, 23), (2006, 2007, 28), (2007, 2008, 35), (2008, 2009, 36), (2009, 2010, 39), (2010, 2011, 44), (2011, 2012, 51), (2012, 2013, 58), (2013, 2014, 65), (2014, 2015, 71), (2015, 2016, 80), (2016, 2017, 84), (2017, 2018, 93), (2018, 2019, 97)]]
+>>> 
+```
+```
+>>> net = ddir+"/WAins.json"
+>>> WAi = N.loadNetJSON(net)
+>>> A = list(WAi.nodesMode(2))
+>>> wInDeg = [ [WAi._nodes[a][3]['lab'],WAi.TQnetInSum(a)] for a in A ]
+>>> wInDeg[528]
+['VALENTE_T', [(1894, 1995, 0), (1995, 1998, 1), (1998, 1999, 2), (1999, 2000, 4), (2000, 2001, 1), (2001, 2002, 3), (2002, 2003, 0), (2003, 2004, 3), (2004, 2005, 4), (2005, 2006, 3), (2006, 2007, 5), (2007, 2008, 7), (2008, 2009, 1), (2009, 2010, 3), (2010, 2011, 5), (2011, 2014, 7), (2014, 2015, 6), (2015, 2016, 9), (2016, 2017, 4), (2017, 2018, 9), (2018, 2019, 4)]]
+>>> Tot = [ TQ.total(e[1]) for e in wInDeg ]
+>>> Tot[528]
+97
+>>> 
+
+```
