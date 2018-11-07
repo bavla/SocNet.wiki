@@ -978,7 +978,7 @@ JOHNSON_J (1601)  -   7190
 ```
 
 * Islands with the most important links (largest weights) 
-Find some names by looking at the Line values - we`ve chosen [7.5]    
+Find some names by looking at the Line values - we have chosen [7.5]    
 Network - Transform - Remove lines with values - Lower then [7.5]
 Make partition - Сentrality - all - Extract network
 Save as network, so that we can look at the names (Ct`_largest line weights) 
