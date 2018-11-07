@@ -863,43 +863,47 @@ Save as network, so that we can look at the names (Ct`_largest line weights)
 Look at the Islands of Ct` (Line weights (Simple) [2, 50]) 
 Extract the Islands and saved (Operations - Network + Partition)
 
-Look at the Network and Partition: search for the surnames from network in the network (Info - Vertex label to Vertex Number), and then open the partition and search manualy for the associated clusters numbers.
+Look at the Network and Partition: search for the surnames from network in the network (Info - Vertex label to Vertex Number), and then open the partition and search manualy for the associated clusters numbers (look at the network, so not to seach for 2 people in each pair). 
 ```
 1 "BORGATTI_S" - 31 -   13957
-2 "BARABASI_A" - 207
-3 "LATKIN_C"  - 515
-4 "FOWLER_J" - 1475
-5 "GRABOWSK_A" - 1498
-6 "CHRISTAK_N" - 1522
-7 "WANG_Y" - 2039
-8 "LITWIN_H" - 2321
-9 "DAVEY-RO_M" - 2781
-10 "PATTISON_P" - 2814
-11 "ROBINS_G" - 3531
-12 "CHEN_K" - 4955
-13 "EVERETT_M" - 5567
-14 "KOSINSKI_R" - 6388
-15 "STEINHAU_H" - 8193
-16 "KIMURA_M" - 8380
-17 "SAITO_K" - 8381
-18 "ARENTZE_T" - 8709
-19 "METZKE_C" - 8773
-20 "SHEN_H" - 8848
-21 "AGUILLO_I" - 13323
-22 "CARMINAT_B" - 24235
-23 "MA_J" - 24611
-24 "MEYBODI_M" - 24657
-25 "REZVANIA_A" - 24665
-26 "FERRARI_E" - 27447
-27 "ORTEGA_J" - 27877
-28 "TIMMERMA_H" - 30661
-29 "LISBOA_E" - 35813
-30 "COUTINHO_C" - 35814
-31 "POSFAI_M" - 66143
-32 "STOECKEL_K" - 71495
-SNIJDERS_T - 606
+2 "BARABASI_A" - 207 -  13434
+3 "LATKIN_C"  - 515 -  13443
+4 "FOWLER_J" - 1475 -  14038
+5 "GRABOWSK_A" - 1498 -  13381
+6 "CHRISTAK_N" - 1522 - XX 
+7 "WANG_Y" - 2039 -  14126
+8 "LITWIN_H" - 2321 -   6311
+9 "DAVEY-RO_M" - 2781 - XX  
+10 "PATTISON_P" - 2814 -  14235
+11 "ROBINS_G" - 3531  - XX
+12 "CHEN_K" - 4955  -  14224
+13 "EVERETT_M" - 5567  - XX
+14 "KOSINSKI_R" - 6388 - XX
+15 "STEINHAU_H" - 8193 -   1265
+16 "KIMURA_M" - 8380 -   4166
+17 "SAITO_K" - 8381  - XX
+18 "ARENTZE_T" - 8709 -  14045
+19 "METZKE_C" - 8773  - XX
+20 "SHEN_H" - 8848  - XX
+21 "AGUILLO_I" - 13323 -  14234
+22 "CARMINAT_B" - 24235 -  11638
+23 "MA_J" - 24611 -  XX
+24 "MEYBODI_M" - 24657 -  14234
+25 "REZVANIA_A" - 24665  - XX
+26 "FERRARI_E" - 27447  - XX
+27 "ORTEGA_J" - 27877  - XX
+28 "TIMMERMA_H" - 30661  - XX
+29 "LISBOA_E" - 35813 -  14236
+30 "COUTINHO_C" - 35814  - XX
+31 "POSFAI_M" - 66143   - XX
+32 "STOECKEL_K" - 71495  - XX
+SNIJDERS_T - 606 -  13920
 ```
+Line of clusters 
+```
+1265,4166,6311,13381,13434,13443,13920,13957,14038,14045,14126,14224,14234,14235,14236,14234,11638
 
+```
 
 ## Situation on Granovetter 
 Collaborativeness:   
