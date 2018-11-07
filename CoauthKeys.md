@@ -146,7 +146,7 @@ Normalize with norm2.mcr
 Transposed nWAsr - as 1st (46. Transpose of N45 [2-Mode] (163803))     
 nWK - as 2nd   
 Multiply   
-AK    
+AK_new    
 ```
 ==============================================================================
 Info on 2-Mode Network 46. Transpose of N45 [2-Mode] (163803)
@@ -184,7 +184,7 @@ Number of multiple lines                  0              0
 
 2-Mode Network: Rows=70792, Cols=32409
 ```
-Result - network AK
+Result - network AK_new
 ```
 ==============================================================================
 Info on 2-Mode Network 8. AK_new (125420)
