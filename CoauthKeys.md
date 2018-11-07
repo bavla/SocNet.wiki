@@ -135,9 +135,122 @@ Inspected
  
 - Get the key words for each cluster and then make clustering 
 
+# Key words in coauthorship islands with WAsr
 
+We are working with reduced networks     
+nAWsr x nWKr = AK 
+      
+WAsr_simpl: Rows=70792, Cols=93011    
+WKr: Rows=70792, Cols=32409 (! set all line values = 1) 
+Normalize with norm2.mcr   
+Transposed nWAsr - as 1st (46. Transpose of N45 [2-Mode] (163803))     
+nWK - as 2nd   
+Multiply   
+AK    
+```
+==============================================================================
+Info on 2-Mode Network 46. Transpose of N45 [2-Mode] (163803)
+==============================================================================
+Number of vertices (n): 163803
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1          13157              0
+Number of lines with value#1         202742              0
+----------------------------------------------------------
+Total number of lines                215899              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+2-Mode Network: Rows=93011, Cols=70792
+```
+```
+==============================================================================
+Info on 2-Mode Network 7. Normalized network N (103201)
+==============================================================================
+Number of vertices (n): 103201
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1             15              0
+Number of lines with value#1        1167651              0
+----------------------------------------------------------
+Total number of lines               1167666              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
+2-Mode Network: Rows=70792, Cols=32409
+```
+Result - network AK
+```
+==============================================================================
+Info on 2-Mode Network 8. AK_new (125420)
+==============================================================================
+Number of vertices (n): 125420
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0             12
+Number of lines with value#1              0        2935974
+----------------------------------------------------------
+Total number of lines                     0        2935986
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
+2-Mode Network: Rows=93011, Cols=32409
+```    
 
- 
+## Key words for a given island
+We decided to find the islands (Simple Islands, 2-50, = 14236 nodes) for the following known authors: 
+```
+"BORGATTI_S" - 31 -   13957
+"BARABASI_A" - 207 -  13434
+"FOWLER_J" - 1475 -  14038
+"PATTISON_P" - 2814 -  14235
+"ROBINS_G" - 3531  - XX
+"EVERETT_M" - 5567  - XX
+"SNIJDERS_T - 606 -  13920
+529. VALENTE_T -  14233
+5544. CONTRACT_N -  13939
+```
+Partition - Binarize Partition (mean "Select only authors belonging to given Island")
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     93007   99.9957     93007   99.9957 #GRANOVET_M
+         1         4    0.0043     93011  100.0000 BORGATTI_S
+ ----------------------------------------------------------------
+       Sum     93011  100.0000
+```
+Constant partiton with 32409 with 1 (as AK 2-Mode Network: Rows=93012, Cols=32409)
+Binarize - 1st
+Constant - 2nd
+Fuse patitions
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     93007   74.1564     93007   74.1564 #GRANOVET_M
+         1         4    0.0032     93011   74.1596 BORGATTI_S
+         2     32409   25.8404    125420  100.0000 life
+ ----------------------------------------------------------------
+       Sum    125420  100.0000
+```
+Select AK network
+Operations - Extract 1-*
 
+Input WEIGHTED degree vector
+Partition
+Vecor+Partition - Extract (take out) 2
+
+To get labels we need to complete this with vector
+Constant vector of 0 of set A (size of cluster that we search for)
+Constant vector
+Extracted vector
+Fuse vectors
+
+Vector - Info - we can see the labels (most important keywords for certain island)
