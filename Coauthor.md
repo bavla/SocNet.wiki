@@ -678,6 +678,10 @@ Line Islands (Simple) [2, 50]
 * Largest islands 
 * Islands with the most important links (largest weights) 
 
+### Situation on Granovetter 
+
+```
+```
 
 
 
