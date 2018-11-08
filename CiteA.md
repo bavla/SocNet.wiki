@@ -227,7 +227,7 @@ Density2 [no loops allowed] = 0.00027066
 Average Degree = 50.34746428
 ```
 
-## Generl Islands [5,200]
+## General Islands [5,200]
 414 islands   
 ```
 ==============================================================================
@@ -303,4 +303,6 @@ Frequency distribution of cluster values:
         59        11    0.0118     90728   97.5455 KRAUSE_J
         60        11    0.0118     90739   97.5573 HEATHERL_R
 ```
-
+Loops    
+Loops/Weighted indegree     
+saved as vectors     
