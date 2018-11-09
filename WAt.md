@@ -87,4 +87,14 @@ WAc = N.loadNetJSON(net)
 ## 09 November
 start.py [linkk](https://github.com/bavla/SocNet/wiki/HowTo)        
 MakeTimeWA - changed names of files (WAsrw, without [])       
+```
+started:  Fri Nov  9 16:36:40 2018 
 
+
+converted to cumulative TN:  Fri Nov  9 16:38:42 2018 
+time used:  0:02:02.206767
+
+converted to instantaneous TN:  Fri Nov  9 16:40:42 2018 
+time used:  0:01:59.906014
+>>> 
+```
