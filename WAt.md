@@ -85,6 +85,6 @@ WAc = N.loadNetJSON(net)
 >>> 
 ```
 ## 09 November
-start.py (linkk)[https://github.com/bavla/SocNet/wiki/HowTo]
-MakeTimeWA - changed names of files (WAsrw, without []) 
+start.py [linkk](https://github.com/bavla/SocNet/wiki/HowTo)        
+MakeTimeWA - changed names of files (WAsrw, without [])       
 
