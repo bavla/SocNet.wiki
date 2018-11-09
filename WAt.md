@@ -133,7 +133,7 @@ PICTURES
 ```
 >>> def picture(i,c="red"):
     tq = wIndeg[i][1]; tit = wIndeg[i][0]
-    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
 >>> picture(1521,c="green")
 >>> ai = { WAi._nodes[a][3]['lab']:i for i,a in enumerate (A)}
 >>> ai['VALENTE_T']
