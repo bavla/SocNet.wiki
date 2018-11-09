@@ -84,3 +84,7 @@ WAc = N.loadNetJSON(net)
 >>> N.TQshow(BE,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
 >>> 
 ```
+## 09 November
+start.py (linkk)[https://github.com/bavla/SocNet/wiki/HowTo]
+MakeTimeWA - changed names of files (WAsrw, without []) 
+
