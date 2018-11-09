@@ -98,3 +98,38 @@ converted to instantaneous TN:  Fri Nov  9 16:40:42 2018
 time used:  0:01:59.906014
 >>> 
 ```
+```
+>>> net = wdir+"/WAins.json"
+>>> net
+'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/WAins.json'
+>>> WAi = N.loadNetJSON(net)
+>>> A = list(WAi.nodesMode(2))
+>>> len(A)
+93011
+>>> wInDeg = [ [WAi._nodes[a][3]['lab'],WAi.TQnetInSum(a)] for a in A ]
+>>> Tot = [ TQ.total(e[1]) for e in wInDeg ]
+>>> L = [ i for (i,t) in enumerate(Tot) if t > 80 ]
+>>> WAi._info['dim']
+[70792, 93011]
+>>> for i in L: print(i,Tot[i],WAi._nodes[70793+i][3]['lab'])
+...
+86 167 CHEN_L
+94 113 PARK_H
+103 110 WANG_B
+121 81 NEWMAN_M
+214 304 LI_Y
+433 149 KIM_S
+514 130 LATKIN_C
+528 97 VALENTE_T
+...
+>>> wIndeg[121]
+['NEWMAN_M', [(1894, 1999, 0), (1999, 2000, 2), (2000, 2001, 4), (2001, 2002, 9), (2002, 2003, 10), (2003, 2004, 9), (2004, 2005, 15), (2005, 2006, 7), (2006, 2007, 13), (2007, 2008, 4), (2008, 2009, 1), (2009, 2010, 2), (2010, 2011, 3), (2011, 2016, 0), (2016, 2017, 2), (2017, 2019, 0)]]
+>>> tq = wIndeg[121][1]
+>>> TQ.TqSummary(tq)
+(1894, 2019, 0, 15)
+>>> TQmax = 16; Tmin = 1990; Tmax = 2019; w = 800; h = 500
+>>> i = 121; tq = wIndeg[i][1]; tit = wIndeg[i][0]
+>>> N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
+>>> 
+```
+
