@@ -129,4 +129,14 @@ time used:  0:01:59.906014
 >>> N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
 >>> 
 ```
+PICTURES
+```
+>>> def picture(i,c="red"):
+    tq = wIndeg[i][1]; tit = wIndeg[i][0]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill
+>>> picture(1521,c="green")
+>>> ai = { WAi._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+>>> ai['VALENTE_T']
+>>> picture(ai['EVERETT_M'],c="blue")
+```
 
