@@ -139,4 +139,45 @@ PICTURES
 >>> ai['VALENTE_T']
 >>> picture(ai['EVERETT_M'],c="blue")
 ```
-
+Some names
+```
+>>> picture
+<function picture at 0x00000073CB1F6730>
+>>> picture(1591)
+>>> picture(1521,c="green")
+>>> picture(30,c="blue")
+>>> picture(53,c="blue")
+>>> picture(85,c="blue")
+>>> picture(24610,c="blue")
+>>> TQmax = 30; Tmin = 1970; Tmax = 2019; w = 800; h = 500
+>>> picture(24610,c="blue")
+>>> TQmax = 50; Tmin = 1970; Tmax = 2019; w = 800; h = 500
+>>> picture(24610,c="blue")
+>>> picture(2038,c="blue")
+>>> TQmax = 80; Tmin = 1970; Tmax = 2019; w = 800; h = 500
+>>> picture(2038,c="blue")
+>>> ia=dict(zip(WAi._nodes[70792:][3]['lab'],range(93011)))
+Traceback (most recent call last):
+  File "<pyshell#43>", line 1, in <module>
+    ia=dict(zip(WAi._nodes[70792:][3]['lab'],range(93011)))
+TypeError: unhashable type: 'slice'
+>>> ai = { WAi._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+>>> ai['VALENTE_T']
+528
+>>> picture(ai['EVERETT_M'],c="blue")
+>>> TQmax = 16; Tmin = 1970; Tmax = 2019; w = 800; h = 500
+>>> picture(ai['EVERETT_M'],c="blue")
+>>> picture(ai['BATAGELJ_V'],c="blue")
+>>> picture(ai['FERLIGOJ_A'],c="blue")
+>>> picture(ai['GRANOVET_M'],c="blue")
+Traceback (most recent call last):
+  File "<pyshell#51>", line 1, in <module>
+    picture(ai['GRANOVET_M'],c="blue")
+KeyError: 'GRANOVET_M'
+>>> picture(ai['#GRANOVET_M'],c="blue")
+>>> picture(ai['BARABASI_A'],c="blue")
+>>> picture(ai['WASSERMA_S'],c="blue")
+>>> picture(ai['SNIJDERS_T'],c="red")
+>>> picture(ai['PATTISON_P'],c="red")
+>>> 
+```
