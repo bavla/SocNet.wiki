@@ -119,9 +119,9 @@ time used:  0:01:59.906014
 514 130 LATKIN_C
 528 97 VALENTE_T
 ...
->>> wIndeg[121]
+>>> wInDeg[121]
 ['NEWMAN_M', [(1894, 1999, 0), (1999, 2000, 2), (2000, 2001, 4), (2001, 2002, 9), (2002, 2003, 10), (2003, 2004, 9), (2004, 2005, 15), (2005, 2006, 7), (2006, 2007, 13), (2007, 2008, 4), (2008, 2009, 1), (2009, 2010, 2), (2010, 2011, 3), (2011, 2016, 0), (2016, 2017, 2), (2017, 2019, 0)]]
->>> tq = wIndeg[121][1]
+>>> tq = wInDeg[121][1]
 >>> TQ.TqSummary(tq)
 (1894, 2019, 0, 15)
 >>> TQmax = 16; Tmin = 1990; Tmax = 2019; w = 800; h = 500
@@ -129,10 +129,10 @@ time used:  0:01:59.906014
 >>> N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
 >>> 
 ```
-PICTURES
+PICTURES (!) 
 ```
 >>> def picture(i,c="red"):
-    tq = wIndeg[i][1]; tit = wIndeg[i][0]
+    tq = wInDeg[i][1]; tit = wInDeg[i][0]
     N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
 >>> picture(1521,c="green")
 >>> ai = { WAi._nodes[a][3]['lab']:i for i,a in enumerate (A)}
@@ -164,3 +164,5 @@ Some names
 >>> picture(ai['SNIJDERS_T'],c="red")
 >>> picture(ai['PATTISON_P'],c="red")
 ```
+
+## Collaboration in time
