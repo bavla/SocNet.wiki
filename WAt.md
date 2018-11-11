@@ -411,6 +411,8 @@ Sort by Contribution (Indegree) - 2nd variant
 Pictures
 ```
 >>> ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+By L (Indegree)
+```
 >>> def picture(i,c="red"):
     tq = L[i][2]; tit = L[i][1]
     N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
@@ -421,6 +423,29 @@ Pictures
 >>> TQmax = 130; Tmin = 1970; Tmax = 2019; w = 800; h = 500	    
 >>> picture(ai['LATKIN_C'],c="red")	    
 >>> picture(ai['VALENTE_T'],c="red")
+```
+By Col (Proportion)
+```
+>>> def picture(i,c="red"):
+    tq = Col[i]; tit = L[i][1]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)	    
+>>> picture(ai['DOREIAN_P'],c="blue")	    
+>>> TQmax = 1.05; Tmin = 1970; Tmax = 2019; w = 800; h = 500	    
+>>> picture(ai['LATKIN_C'],c="blue")    
+>>> picture(ai['VALENTE_T'],c="blue")	    
+>>> picture(ai['CHRISTAK_N'],c="blue")	    
+>>> picture(ai['ROBINS_G'],c="blue")	    
+>>> picture(ai['PATTISON_P'],c="blue")	    
+>>> picture(ai['BURT_R'],c="red")	    
+>>> picture(ai['NEWMAN_M'],c="red")	    
+>>> picture(ai['DOREIAN_P'],c="red")	    
+>>> picture(ai['WELLMAN_B'],c="red")	    
+>>> picture(ai['DUNBAR_R'],c="red")	    
+>>> picture(ai['WHITE_H'],c="red")	    
+>>> picture(ai['SNIJDERS_T'],c="red")	    
+>>> picture(ai['BORGATTI_S'],c="red")	    
+>>> picture(ai['CARLEY_K'],c="red")
+	    
 ```
 
 
