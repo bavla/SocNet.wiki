@@ -330,6 +330,91 @@ RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Temporal
 ```
 
 ## Collaboration in time: WAcum network 
+### Collaborativeness in Co network 
+```
+ RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Temporal analysis\start.py 
+>>> net = wdir+"/WAcum.json"
+>>> net
+'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/WAcum.json'
+```
+Network constructin 
+```
+>>> WAtc = N.loadNetJSON(net)
+>>> N1 = WAtc.TQnormal()
+>>> N2 = WAtc.transpose()
+>>> CCo = N.TQmultiply(N2,N1,oneMode=True)
+```
+Geet loops
+```
+>>> A = list(CCo.nodes())
+>>> Do = [ CCo.getLink((v,v),'tq') for v in A ]
+>>> L = [ [a,CCo._nodes[a][3]['lab'],CCo.TQnetInSum(a)] for a in A ]
+>>> for v in range(20): print (v,L[v][1],Do[v])
+```
+Get Indegree 
+```
+>>> Au = list(WAtc.nodesMode(2))
+>>> Au[:10]
+>>> Ind = [ [a-70792,WAtc._nodes[a][3]['lab'],WAtc.TQnetInDeg(a)] for a in Au ]
+```
+Proportion 
+```
+>>> D = Ind[0][2]
+>>> C = Do[0]
+>>> S = TQ.proportion(C,D)
+>>> S
+>>> S = [TQ.proportion(Do[a-1],Ind[a-1][2]) for a in A]
+>>> Col = [TQ.sum(TQ.binary(s),TQ.minus(s)) for s in S]
+```
+Sort by Contribution (Indegree) - 1st variant 
+```
+>>> def takeSecond(elem): return elem[1]
+```
+```
+>>> Tot = [(e[0], TQ.TqMax(e[2])) for e in L ] #maximum value 
+>>> for i in range(20): print (i, Tot[i][1],CCo._nodes[Tot[i][0]][3]['lab'])
 
+>>> Tot.sort(key=takeSecond, reverse=True)
+>>> for i in range(20): print (i, Tot[i][1],CCo._nodes[Tot[i][0]][3]['lab'])
+0 409.9999999999995 WANG_Y
+1 338.99999999999915 WANG_X
+2 331.9999999999986 ZHANG_Y
+3 320.9999999999993 LIU_Y
+4 316.99999999999864 CHEN_Y
+5 309.9999999999991 ZHANG_J
+...
+```
+>>> Tot.sort(key=takeSecond, reverse=True)
+>>> for i in range(20): print (i, Tot[i][1],CCo._nodes[Tot[i][0]][3]['lab'])
+```
+>>> Tot = [(e[0],Ind[e[0]-1][2][-1][-1]) for e in L ]
+>>> Tot[:20]
+0 410 WANG_Y
+1 339 WANG_X
+2 332 ZHANG_Y
+3 321 LIU_Y
+4 317 CHEN_Y
+5 310 ZHANG_J
+6 305 LI_J
+7 304 LI_Y
+8 287 LI_X
+9 285 WANG_H
+10 252 WANG_J
+...
+```
+Pictures
+```
+>>> ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+>>> def picture(i,c="red"):
+    tq = L[i][2]; tit = L[i][1]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+>>> ai['LATKIN_C']	    
+514
+>>> tq = L[514][2]    
+>>> tq
+>>> TQmax = 130; Tmin = 1970; Tmax = 2019; w = 800; h = 500	    
+>>> picture(ai['LATKIN_C'],c="red")	    
+>>> picture(ai['VALENTE_T'],c="red")
+```
 
 
