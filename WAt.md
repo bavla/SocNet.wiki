@@ -411,6 +411,7 @@ Sort by Contribution (Indegree) - 2nd variant
 Pictures
 ```
 >>> ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+```
 By L (Indegree)
 ```
 >>> def picture(i,c="red"):
@@ -444,8 +445,7 @@ By Col (Proportion)
 >>> picture(ai['WHITE_H'],c="red")	    
 >>> picture(ai['SNIJDERS_T'],c="red")	    
 >>> picture(ai['BORGATTI_S'],c="red")	    
->>> picture(ai['CARLEY_K'],c="red")
-	    
+>>> picture(ai['CARLEY_K'],c="red")	    
 ```
 
 
