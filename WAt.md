@@ -384,8 +384,10 @@ Sort by Contribution (Indegree) - 1st variant
 5 309.9999999999991 ZHANG_J
 ...
 ```
+```
 >>> Tot.sort(key=takeSecond, reverse=True)
 >>> for i in range(20): print (i, Tot[i][1],CCo._nodes[Tot[i][0]][3]['lab'])
+```
 ```
 >>> Tot = [(e[0],Ind[e[0]-1][2][-1][-1]) for e in L ]
 >>> Tot[:20]
