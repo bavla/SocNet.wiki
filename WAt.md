@@ -382,6 +382,11 @@ Sort by Contribution (Indegree) - 1st variant
 3 320.9999999999993 LIU_Y
 4 316.99999999999864 CHEN_Y
 5 309.9999999999991 ZHANG_J
+6 304.9999999999988 LI_J
+7 303.99999999999886 LI_Y
+8 286.9999999999986 LI_X
+9 284.99999999999943 WANG_H
+10 251.99999999999912 WANG_J
 ...
 >>> Tot.sort(key=takeSecond, reverse=True)
 >>> for i in range(20): print (i, Tot[i][1],CCo._nodes[Tot[i][0]][3]['lab'])
