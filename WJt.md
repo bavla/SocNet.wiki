@@ -106,6 +106,7 @@ L how naby papers in J in each y, and Lb - binarized
 ```
 Y - number of journals per year 
 ```
+>>> Y = []
 >>> for t in Lb: Y = TQ.sum(Y,t)	  
 >>> Y
 >>> TQ.TqSummary(Y)  
@@ -113,7 +114,7 @@ Y - number of journals per year
 >>> tit = 'Journals per year'
 >>> N.TQshow(Y,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
 ```
-Average 
+Average (not used)
 ```
 >>> Av = TQ.proportion(S,Y)	  
 >>> Av
@@ -136,8 +137,9 @@ sN    =  []
 sE    =  [(1, inf, inf)]
 rPF   =  2 
 ```
-Max number of papers publishe on SN per year 
+Max number of papers published on SN per year 
 ```
+>>> n = len(J)
 >>> Lm = []
 >>> for t in range(n): Lm = TQ.sum(Lm,L[t][2])
 >>> Lm
