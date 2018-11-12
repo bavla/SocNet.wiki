@@ -235,7 +235,7 @@ Picture
 >>> picture(ji['#MIS QUART'],c="blue")	       
 >>> picture(ji['ADDICTION'],c="blue")
 ```
-
+Make height = 105 
 
 
 
