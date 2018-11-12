@@ -100,8 +100,6 @@ test
 ```
 L how naby papers in J in each y, and Lb - binarized  
 ```
->>> L = [ [WJi._nodes[j][3]['lab'], WJi.TQnetInSum(j)] for j in J]  
->>> L[0]
 >>> L = [ [j-70793,WJi._nodes[j][3]['lab'], WJi.TQnetInSum(j)] for j in J] # with number of node   
 >>> L[0]
 >>> Lb = [ TQ.binary(t[2]) for t in L ] # binarize, delete the years when the j was not active 
