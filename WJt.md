@@ -78,6 +78,9 @@ RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Temporal
 >>> J = list(WJi.nodesMode(2))
 >>> J[0]
 70793
+```
+Indegree
+```
 >>> S = []
 >>> for e in WJi.links(): S = TQ.sum(S,WJi.getLink(e,'tq'))
 >>> S
