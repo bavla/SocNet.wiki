@@ -110,3 +110,93 @@ KeyboardInterrupt
 >>> picture(ki['animal'],c="red")
 >>> 
 ```
+## Proportion
+```
+>>> net = wdir+"/WKins.json"
+>>> net
+'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WK/WKins.json'
+>>> WKi = N.loadNetJSON(net)
+>>> K = list(WKi.nodesMode(2))
+>>> K[0]
+70793
+>>> S = []
+>>> for e in WKi.links(): S = TQ.sum(S,WKi.getLink(e,'tq'))
+```
+```
+>>> S
+>>> TQ.TqSummary(S)
+(1894, 2019, 2, 164607)
+>>> TQmax = 165000; Tmin = 1894; Tmax = 2019; w = 600; h = 180
+>>> tit = 'Keywords on SN per year'
+>>> N.TQshow(S,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
+```
+```
+>>> L = [ [WKi._nodes[j][3]['lab'], WKi.TQnetInSum(j)] for j in K]
+>>> L[0]
+>>> L = [ [j-70793,WKi._nodes[j][3]['lab'], WKi.TQnetInSum(j)] for j in K]
+>>> L[0]
+>>> Lb = [ TQ.binary(t[2]) for t in L ]
+```
+```
+>>> Y = []
+>>> for t in Lb: Y = TQ.sum(Y,t)
+>>> Y
+>>> TQ.TqSummary(Y)
+(1894, 2019, 2, 12336)
+>>> TQmax = 12400; Tmin = 1894; Tmax = 2019; w = 600; h = 180
+>>> tit = 'Different keywords per year'
+>>> N.TQshow(Y,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
+```
+```
+>>> TQ.maxmin()
+>>> TQ.report()
+>>> n = len(K)
+>>> Lm = []
+>>> for t in range(n): Lm = TQ.sum(Lm,L[t][2])
+>>> Lm
+```
+```
+>>> TQ.combinatorial()
+>>> Lmn = TQ.prodConst(Lm,0.01)
+>>> Lmn
+>>> Lmn = TQ.cutGT(Lmn,0)
+>>> Lmn
+>>> LP = [ TQ.proportion(L[t][2],Lmn) for t in range(n)]
+>>> LP[0]
+```
+```
+>>> ki = { WKi._nodes[j][3]['lab']:i for i,j in enumerate (K)}
+>>> ki['network']
+21
+>>> LP[21]
+>>> TQ.TqSummary(LP[50])
+(1894, 2019, 0.0, 100.0)
+>>> TQmax = 105; Tmin = 1894; Tmax = 2019; w = 600; h = 180
+>>> def picture(i,c="red"):
+    tq = LP[i]; tit = L[i][1]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+```
+```
+>>> picture(ki['social'],c="green")
+>>> picture(ki['network'],c="green")
+>>> picture(ki['model'],c="green")
+>>> picture(ki['online'],c="green")
+>>> picture(ki['community'],c="green")
+>>> picture(ki['knowledge'],c="green")
+>>> picture(ki['media'],c="green")
+>>> picture(ki['internet'],c="green")
+>>> picture(ki['web'],c="green")
+>>> picture(ki['dynamics'],c="green")
+>>> picture(ki['strong'],c="green")
+>>> picture(ki['trust'],c="green")
+>>> TQmax = 35; Tmin = 1894; Tmax = 2019; w = 600; h = 180
+>>> picture(ki['trust'],c="green")
+>>> TQmax = 10; Tmin = 1894; Tmax = 2019; w = 600; h = 180
+>>> picture(ki['trust'],c="green")
+>>> picture(ki['strong'],c="green")
+>>> picture(ki['community'],c="green")
+```
+
+
+
+
