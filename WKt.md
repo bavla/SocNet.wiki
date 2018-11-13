@@ -177,24 +177,49 @@ KeyboardInterrupt
     N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
 ```
 ```
->>> picture(ki['social'],c="green")
->>> picture(ki['network'],c="green")
->>> picture(ki['model'],c="green")
+>>> TQmax = 105; Tmin = 1940; Tmax = 2019; w = 600; h = 180
+>>> picture(ki['graph'],c="green")
+>>> picture(ki['structure'],c="green")
+>>> picture(ki['theory'],c="green")
+>>> picture(ki['organization'],c="green")
+>>> picture(ki['relationship'],c="green")
+>>> picture(ki['role'],c="green")
+>>> picture(ki['innovation'],c="green")
+>>> picture(ki['family'],c="green")
+>>> TQmax = 35; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> picture(ki['online'],c="green")
+>>> TQmax = 30; Tmin = 1970; Tmax = 2019; w = 600; h = 180
 >>> picture(ki['online'],c="green")
 >>> picture(ki['community'],c="green")
->>> picture(ki['knowledge'],c="green")
 >>> picture(ki['media'],c="green")
 >>> picture(ki['internet'],c="green")
 >>> picture(ki['web'],c="green")
->>> picture(ki['dynamics'],c="green")
+>>> picture(ki['networking'],c="green")
+>>> picture(ki['behavior'],c="green")
+>>> picture(ki['risk'],c="green")
+>>> picture(ki['complex'],c="green")
+>>> picture(ki['algorithm'],c="green")
+>>> picture(ki['complex'],c="green")
+>>> picture(ki['mobile'],c="green")
+>>> TQmax = 15; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> picture(ki['tie'],c="green")
 >>> picture(ki['strong'],c="green")
 >>> picture(ki['trust'],c="green")
->>> TQmax = 35; Tmin = 1894; Tmax = 2019; w = 600; h = 180
->>> picture(ki['trust'],c="green")
->>> TQmax = 10; Tmin = 1894; Tmax = 2019; w = 600; h = 180
->>> picture(ki['trust'],c="green")
->>> picture(ki['strong'],c="green")
+>>> picture(ki['facebook'],c="green")
+>>> picture(ki['technology'],c="green")
+>>> picture(ki['service'],c="green")
+>>> TQmax = 50; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> picture(ki['health'],c="green")
 >>> picture(ki['community'],c="green")
+>>> picture(ki['knowledge'],c="green")
+>>> picture(ki['support'],c="green")
+>>> picture(ki['animal'],c="green")
+>>> TQmax = 10; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> picture(ki['animal'],c="green")
+>>> picture(ki['detection'],c="green")
+>>> TQmax = 15; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> picture(ki['detection'],c="green")
+>>>
 ```
 
 
