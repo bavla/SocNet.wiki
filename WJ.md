@@ -606,6 +606,19 @@ Pairs of journals
 
 Analysis: JJsf.paj
 
+## Citation among journals for shrunk netw
+WJsr + CiteR    
+Transpose WJsr    
+CiteR - Transform 1-mode to 2-mode           
+Multiply        
+Select Multiplied - as 1st             
+WJsr - as 2nd         
+Multiply    
+= JCiJ network    
+Loops       
+Line weights (treshold 205)  = 27 nodes    
+Saved network as JCiJ_line weights(27 nodes).net    
+Project file: CiteA_JCiJ_not norm.paj   
 
 
 
