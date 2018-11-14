@@ -24,6 +24,7 @@
   * [[Temporal WK network|WKt]]
   * [[Temporal WJ network|WJt]]
   * [[Temporal Citation network|CiteT]]
+  * [[Temporal Citation among journals|JCiJt]]
 
   * [[Bounded citation network|Bound]]
   * [[Reduced networks|Reduce]]
