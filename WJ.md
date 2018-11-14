@@ -615,7 +615,63 @@ Select Multiplied - as 1st
 WJsr - as 2nd         
 Multiply    
 = JCiJ network    
-Loops       
+Loops  
+```
+ Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        51                   4443.0000   #SOC NETWORKS
+         2      1698                   2058.0000   #COMPUT HUM BEHAV
+         3       212                    569.0000   PHYSICA A
+         4        60                    429.0000   #PHYS REV E
+         5       577                    382.0000   #LECT NOTES COMPUT SC
+         6      1427                    339.0000   #CYBERPSYCHOL BEHAV
+         7         2                    328.0000   #SOC SCI MED
+         8        23                    315.0000   #AM J SOCIOL
+         9      3339                    303.0000   PLOS ONE
+        10      1085                    258.0000   #ANIM BEHAV
+        11       264                    246.0000   SCIENTOMETRICS
+        12      1813                    232.0000   J MED INTERNET RES
+        13       211                    226.0000   #P NATL ACAD SCI USA
+        14        25                    209.0000   #ORGAN SCI
+        15       639                    194.0000   BEHAV ECOL SOCIOBIOL
+        16      3360                    188.0000   #INFORM SCI
+        17        26                    164.0000   ACAD MANAGE J
+        18        30                    149.0000   ADMIN SCI QUART
+        19        34                    140.0000   #AM SOCIOL REV
+        20       196                    138.0000   #AM J COMMUN PSYCHOL
+        21        82                    137.0000   AIDS BEHAV
+        22      2457                    125.0000   KNOWL-BASED SYST
+        23       359                    120.0000   #EXPERT SYST APPL
+        24      1426                    114.0000   NEW MEDIA SOC
+        25       343                    114.0000   #DECIS SUPPORT SYST
+        26      2358                    110.0000   INTERNET RES
+        27      1499                    107.0000   PERS INDIV DIFFER
+        28      3921                     95.0000   #SCI REP-UK
+        29      1398                     85.0000   #COMPUT EDUC
+        30       364                     84.0000   #J MATH SOCIOL
+        31        57                     76.0000   #RES POLICY
+        32       683                     75.0000   #J COMPUT-MEDIAT COMMUN
+        33       932                     72.0000   #LECT NOTES ARTIF INT
+        34       118                     71.0000   SEX TRANSM DIS
+        35      3434                     69.0000   INFORM COMMUN SOC
+        36       233                     68.0000   J MANAGE INFORM SYST
+        37       914                     66.0000   PREV VET MED
+        38        35                     63.0000   #STRATEGIC MANAGE J
+        39       115                     61.0000   NATURE
+        40        91                     60.0000   #AM J EPIDEMIOL
+        41       107                     59.0000   #J AM SOC INF SCI TEC
+        42       557                     55.0000   IEEE T KNOWL DATA EN
+        43      2139                     52.0000   INT J HUM-COMPUT INT
+        44        31                     51.0000   J APPL PSYCHOL
+        45      3620                     51.0000   P ROY SOC B-BIOL SCI
+        46       229                     50.0000   #MIS QUART
+        47      2895                     48.0000   #PUBLIC RELAT REV
+        48       234                     47.0000   J ETHN MIGR STUD
+        49       792                     47.0000   #J RES ADOLESCENCE
+        50      1947                     46.0000   WORLD WIDE WEB
+--------------------------------------------------------
+Sum (all values):                     21506.0000
+```     
 Line weights (treshold 205)  = 27 nodes    
 Saved network as JCiJ_line weights(27 nodes).net    
 Project file: CiteA_JCiJ_not norm.paj   
