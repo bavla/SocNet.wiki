@@ -217,3 +217,5 @@ PICTURES _ LOOPS
 >>> tit = 'BORGATTI_S'	    
 >>> N.TQshow(BE,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
 ```
+## ACnA
+Cite normalized netw   
