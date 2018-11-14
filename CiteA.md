@@ -306,3 +306,128 @@ Frequency distribution of cluster values:
 Loops    
 Loops/Weighted indegree     
 saved as vectors     
+
+## Not normalized version (with WAsr) 
+
+CiteA=t(WAsr) * CiteR * WAsr   
+WAsr    
+CiteR    
+
+WAsr - Transpose 2-mode     
+CiteR - Transform - 1-mode to 2-mode    
+
+Multiply    
+Cite_Not_Norm.net   
+```
+==============================================================================
+6. CiteA_Multiplying N5 * N1 [1-Mode] (93011)
+==============================================================================
+Number of vertices (n): 93011
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1        1877883              0
+Number of lines with value#1         475236              0
+----------------------------------------------------------
+Total number of lines               2353119              0
+----------------------------------------------------------
+Number of loops                       11685              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00027200
+Average Degree = 50.59872488
+```
+Get loops
+```
+==============================================================================
+1. Loops from N6 (93011)
+==============================================================================
+Dimension: 93011
+The lowest value:                         0.0000
+The highest value:                      589.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      1592                    589.0000   DUNBAR_R
+         2       515                    387.0000   LATKIN_C
+         3      1522                    292.0000   CHRISTAK_N
+         4       529                    280.0000   VALENTE_T
+         5        86                    268.0000   BURT_R
+         6       122                    248.0000   NEWMAN_M
+         7      3531                    232.0000   ROBINS_G
+         8      2814                    224.0000   PATTISON_P
+         9      1475                    221.0000   FOWLER_J
+        10      1707                    204.0000   CROFT_D
+        11       207                    201.0000   BARABASI_A
+        12     23567                    191.0000   FARINE_D
+        13       606                    188.0000   SNIJDERS_T
+        14       388                    153.0000   WELLMAN_B
+        15      1911                    148.0000   DOREIAN_P
+        16        31                    146.0000   BORGATTI_S
+        17      3588                    146.0000   ZENOU_Y
+        18      4813                    143.0000   RICE_E
+        19      1708                    142.0000   JAMES_R
+        20      1670                    141.0000   KRAUSE_J
+        21      7864                    136.0000   JUNG_J
+        22        95                    132.0000   PARK_H
+        23     28518                    129.0000   SUEUR_C
+        24       719                    123.0000   KILDUFF_M
+        25      2039                    118.0000   WANG_Y
+        26      2257                    115.0000   FARMER_T
+        27      3086                    112.0000   STEGLICH_C
+        28       524                    106.0000   ROTHENBE_R
+        29      4914                    103.0000   FRANK_K
+        30       448                     98.0000   BRASS_D
+        31      1019                     97.0000   LEYDESDO_L
+        32     24657                     96.0000   MEYBODI_M
+        33     19264                     94.0000   SHELDON_B
+        34       508                     84.0000   FRIEDMAN_S
+        35     16055                     84.0000   LEUNG_C
+        36        54                     84.0000   CARLEY_K
+        37      1037                     82.0000   ZHANG_Y
+        38      5567                     81.0000   EVERETT_M
+        39       862                     80.0000   NOWAK_M
+        40      8378                     79.0000   KAZIENKO_P
+        41      5546                     78.0000   BUTTS_C
+        42      2321                     78.0000   LITWIN_H
+        43       882                     77.0000   WANG_H
+        44      5787                     77.0000   MUTH_S
+        45       867                     76.0000   WANG_X
+        46       705                     76.0000   KRACKHAR_D
+        47        73                     76.0000   PORTER_M
+        48       554                     76.0000   KELLY_J
+        49      1004                     72.0000   KASKI_K
+        50       166                     72.0000   TUCKER_J
+--------------------------------------------------------
+Sum (all values):                     48861.0000
+```
+Delete loops
+```
+==============================================================================
+7. Deleted loops in N6 (93011)
+==============================================================================
+Number of vertices (n): 93011
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1        1871589              0
+Number of lines with value#1         469845              0
+----------------------------------------------------------
+Total number of lines               2341434              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00027065
+Density2 [no loops allowed] = 0.00027066
+Average Degree = 50.34746428
+```
+Line weights - Treshold 95 - Save network (CiteA_largest line weights.net)
+ 
+
+
+
