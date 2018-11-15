@@ -100,6 +100,30 @@ NameError: name 'ai' is not defined
 >>> picture2 ('#COMPUT HUM BEHAV', 'PERS INDIV DIFFER')
 ```
 Create pictures of pairs of journals (largest line weights) and self-citation (according to JCJ analysis in Pajek). 
+Loops
+```
+>>> TQmax = 600; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> picture2 ('#SOC NETWORKS', '#SOC NETWORKS')
+>>> picture2 ('#COMPUT HUM BEHAV', '#COMPUT HUM BEHAV')
+>>> picture2 ('PHYSICA A', 'PHYSICA A')
+>>> picture2 ('#PHYS REV E', '#PHYS REV E')
+>>> TQmax = 200; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> picture2 ('PHYSICA A', 'PHYSICA A')
+>>> picture2 ('#PHYS REV E', '#PHYS REV E')
+>>> picture2 ('#LECT NOTES COMPUT SC', '#LECT NOTES COMPUT SC')
+>>> TQmax = 140; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> picture2 ('PHYSICA A', 'PHYSICA A')
+>>> picture2 ('#PHYS REV E', '#PHYS REV E')
+>>> picture2 ('#LECT NOTES COMPUT SC', '#LECT NOTES COMPUT SC')
+>>> picture2 ('#CYBERPSYCHOL BEHAV', '#CYBERPSYCHOL BEHAV')
+>>> picture2 ('#SOC SCI MED', '#SOC SCI MED')
+>>> picture2 ('#AM J SOCIOL', '#AM J SOCIOL')
+>>> picture2 ('PLOS ONE', 'PLOS ONE')
+>>> picture2 ('#ANIM BEHAV', '#ANIM BEHAV')
+>>> picture2 ('SCIENTOMETRICS', 'SCIENTOMETRICS')
+>>> picture2 ('BEHAV ECOL SOCIOBIOL', 'BEHAV ECOL SOCIOBIOL')
+>>> picture2 ('#ANIM BEHAV', 'BEHAV ECOL SOCIOBIOL')
+```
 
 ## JCiJ normalized
 used the previously defined networks (json)    
@@ -112,4 +136,180 @@ used the previously defined networks (json)
 >>> len(Cin._links)
 398199
 >>> JCJn = N.TQmultiply(N.TQmultiply(WJi.transpose(),Cin.one2twoMode()),WJc,True)
+```
+Sum by Rows: how many journals are cited by certain journal
+```
+>>> sn = JCJn.TQnetOutSum(ji['#SOC NETWORKS'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 1419)
+>>> TQmax = 1500; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'#SOC NETWORKS',fill='blue')
+```
+Sun by Columns: how many other jourmals cite the certain journal 
+```
+>>> sni = JCJn.TQnetInSum(ji['#SOC NETWORKS'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 3375)
+>>> TQmax = 3400; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'#SOC NETWORKS',fill='blue')
+```
+### Delete diagonal: self citations of the journal    
+Sum by Rows without loops 
+```
+>>> JCJn.delLoops()
+>>> sno = JCJn.TQnetOutSum(ji['#SOC NETWORKS'])
+>>> TQ.TqSummary(sno)
+(1894, 2019, 0, 1093)
+>>> TQmax = 1500; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'#SOC NETWORKS',fill='blue')
+```
+Sum by columns without loops 
+```
+>>> snii = JCJn.TQnetOutSum(ji['#SOC NETWORKS'])
+>>> TQmax = 3400; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'#SOC NETWORKS',fill='blue')
+```
+
+
+To make pictures for comparison: 
+- by rows with loops \ without loops
+- by columns with loops \ without loops 
+
+Decided to choose the set of journals from the previous search and to look at them:
+```
+#SOC NETWORKS
+#AM J SOCIOL
+#LECT NOTES COMPUT SC
+#COMPUT HUM BEHAV
+PHYSICA A
+PLOS ONE
+#ANIM BEHAV  
+```
+PICTURES: 
+We created JCJn and JCJw (without loops)   
+```
+>>> from copy import copy, deepcopy      # inserted into the "start" file 
+>>> JCJn = N.TQmultiply(N.TQmultiply(WJi.transpose(),Cin.one2twoMode()),WJc,True)
+>>> JCJw = deepcopy (JCJn)
+>>> JCJw.delLoops()
+>>> len(JCJn)
+8943
+>>> len(JCJn._links)
+137543
+>>> len(JCJw._links)
+136041
+```
+```
+>>> sn = JCJn.TQnetOutSum(ji['#SOC NETWORKS'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 1419)
+>>> TQmax = 1500; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'#SOC NETWORKS',fill='blue')
+>>> sno = JCJw.TQnetOutSum(ji['#SOC NETWORKS'])
+>>> TQ.TqSummary(sno)
+(1894, 2019, 0, 1093)
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'#SOC NETWORKS',fill='green')
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'#SOC NETWORKS',fill='green')
+>>> sn = JCJn.TQnetOutSum(ji['#AM J SOCIOL'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 200)
+>>> TQmax = 210; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'#SOC NETWORKS',fill='blue')
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'#AM J SOCIOL',fill='blue')
+>>> sno = JCJw.TQnetOutSum(ji['#AM J SOCIOL'])
+>>> TQ.TqSummary(sno)
+(1894, 2019, 0, 160)
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'#AM J SOCIOL',fill='green')
+>>> sn = JCJn.TQnetOutSum(ji['#LECT NOTES COMPUT SC'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 1137)
+>>> TQmax = 1150; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'#LECT NOTES COMPUT SC',fill='blue')
+>>> sno = JCJw.TQnetOutSum(ji['#LECT NOTES COMPUT SC'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'#LECT NOTES COMPUT SC',fill='green')
+>>> sn = JCJn.TQnetOutSum(ji['#COMPUT HUM BEHAV'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 2146)
+>>> TQmax = 2150; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'#COMPUT HUM BEHAV',fill='blue')
+>>> sno = JCJw.TQnetOutSum(ji['#COMPUT HUM BEHAV'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'#COMPUT HUM BEHAV',fill='green')
+>>> sn = JCJn.TQnetOutSum(ji['PHYSICA A'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 817)
+>>> TQmax = 850; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'#PHYSICA A',fill='blue')
+>>> sno = JCJw.TQnetOutSum(ji['PHYSICA A'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'#PHYSICA A',fill='green')
+>>> sn = JCJn.TQnetOutSum(ji['PLOS ONE'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 1186)
+>>> TQmax = 1200; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'PLOS ONE',fill='blue')
+>>> sno = JCJw.TQnetOutSum(ji['PLOS ONE'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'PLOS ONE',fill='green')
+>>> sn = JCJn.TQnetOutSum(ji['#ANIM BEHAV'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 262)
+>>> TQmax = 300; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'PLOS ONE',fill='blue')
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'#ANIM BEHAV',fill='blue')
+>>> sno = JCJw.TQnetOutSum(ji['#ANIM BEHAV'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'#ANIM BEHAV',fill='green')
+>>> sni = JCJn.TQnetInSum(ji['#SOC NETWORKS'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 3375)
+>>> TQmax = 3400; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'#SOC NETWORKS',fill='blue')
+>>> snii = JCJw.TQnetInSum(ji['#SOC NETWORKS'])
+>>> TQ.TqSummary(snii)
+(1894, 2019, 0, 3046)
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'#SOC NETWORKS',fill='green')
+>>> sni = JCJn.TQnetInSum(ji['#AM J SOCIOL'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 1530)
+>>> TQmax = 1600; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'#AM J SOCIOL',fill='blue')
+>>> snii = JCJw.TQnetInSum(ji['#AM J SOCIOL'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'#AM J SOCIOL',fill='green')
+>>> TQ.TqSummary(snii)
+(1894, 2019, 0, 1511)
+>>> sni = JCJn.TQnetInSum(ji['#LECT NOTES COMPUT SC'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 483)
+>>> TQmax = 500; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'#LECT NOTES COMPUT SC',fill='blue')
+>>> snii = JCJw.TQnetInSum(ji['#LECT NOTES COMPUT SC'])
+>>> TQ.TqSummary(snii)
+(1894, 2019, 0, 461)
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'#LECT NOTES COMPUT SC',fill='green')
+>>> sni = JCJn.TQnetInSum(ji['#COMPUT HUM BEHAV'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 2195)
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'#COMPUT HUM BEHAV',fill='blue')
+>>> TQmax = 2200; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'#COMPUT HUM BEHAV',fill='blue')
+>>> snii = JCJw.TQnetInSum(ji['#COMPUT HUM BEHAV'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'#COMPUT HUM BEHAV',fill='green')
+>>> sni = JCJn.TQnetInSum(ji['PHYSICA A'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 567)
+>>> TQmax = 600; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'PHYSICA A',fill='blue')
+>>> snii = JCJw.TQnetInSum(ji['PHYSICA A'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'PHYSICA A',fill='green')
+>>> sni = JCJn.TQnetInSum(ji['PLOS ONE'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 615)
+>>> TQmax = 650; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'PLOS ONE',fill='blue')
+>>> snii = JCJw.TQnetInSum(ji['PLOS ONE'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'PLOS ONE',fill='green')
+>>> sni = JCJn.TQnetInSum(ji['#ANIM BEHAV'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 233)
+>>> TQmax = 250; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'#ANIM BEHAV',fill='blue')
+>>> snii = JCJw.TQnetInSum(ji['#ANIM BEHAV'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'#ANIM BEHAV',fill='green')
 ```
