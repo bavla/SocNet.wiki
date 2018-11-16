@@ -68,7 +68,10 @@ Multiplying networks
   100.00% finished.
  Time spent:  0:38:42
 ```
-
-
-
+Multiplied netw - Arcs to Edges (Bidirectional only - sum) 
+Save 
+Delete loops   
+Cut at the level 300   
+Got the network of 34 nodes   
+Save 
 
