@@ -8,6 +8,7 @@ C = n(WA)T * S * n(WA)
 Jaccard - 0.1 line cut   
 size stays the same, do not delete isolates
 
+## 1st try 
 WJsr - norm2 (70792) 
 Transpose   
 
@@ -71,7 +72,14 @@ Multiplying networks
 Multiplied netw - Arcs to Edges (Bidirectional only - sum) 
 Save 
 Delete loops   
-Cut at the level 300   
-Got the network of 34 nodes   
-Save 
+Cut at the level 300 for arcs (600 for edges) 
+Got the network of 34 nodes     
+Multiply by 0.01   
+Save   
+
+## 2nd try 
+same but   
+Jaccard - Cut at the level 0.2
+Multiply 
+Cut 200
 
