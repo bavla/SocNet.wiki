@@ -1,4 +1,4 @@
-# Bibliographic Coupling - Jaccard 
+# Bibliographic Coupling - Jaccard for Jornals 
 Chapter 2 - p.56   
 CiteR    
 Play macro BiCon.mcr    
@@ -82,4 +82,14 @@ same but
 Jaccard - Cut at the level 0.2
 Multiply 
 Cut 200
+
+##3rd try 
+same but 
+Jaccard - Cut at the level 0.085
+Multiply 
+Cut 500, 550, 600 
+
+all saved at SNA Vlado Batagelj\Final\September 2018\Jaccard     
+
+# Bibliographic Coupling - Jaccard for Authors
 
