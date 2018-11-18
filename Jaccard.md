@@ -150,9 +150,31 @@ Average Degree = 555.59208319
 all saved at SNA Vlado Batagelj\Final\September 2018\Jaccard     
 
 # Bibliographic Coupling - Jaccard for Authors
-Jaccard - Cut at the level 0.085   
-70.792 nodes and 13.208.451 lines 
 
+Jaccard - Cut at the level 0.085   
+```
+70.792 nodes and 13.208.451 lines 
+```
+Result of multiplication:
+```
+==============================================================================
+8. Multiplying N7 * N5 [1-Mode] (93011)
+==============================================================================
+Number of vertices (n): 93011
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           6933              0
+Number of lines with value#1      127213310              0
+----------------------------------------------------------
+Total number of lines             127220243              0
+----------------------------------------------------------
+Number of loops                       14131              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+Density [loops allowed] = 0.01470576
+Average Degree = 2735.59563923
+```
 Cut at 2.5
 Got the network of 1162 nodes   
 ```
