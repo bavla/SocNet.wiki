@@ -103,7 +103,7 @@ Jaccard - Cut at the level 0.2
 Multiply 
 Cut 200
 
-##3rd try * (was chosen) 
+## 3rd try * (was chosen) 
 same but 
 Jaccard - Cut at the level 0.085
 ```
@@ -124,8 +124,9 @@ Number of multiple lines                  0              0
 ----------------------------------------------------------
 ```
 Multiply 
-- size of network? 
-Cut at 500, 550, 600 *
+- size of initial network?      
+Cut at 500, 550    
+600 *    
 ```
 ==============================================================================
 17. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\September 2018\Jaccard\JaccardJour(3).net (8943)
@@ -154,7 +155,7 @@ Jaccard - Cut at the level 0.085
 
 Cut at 2.5
 Got the network of 1162 nodes   
-``
+```
 ==============================================================================
 10. Extracting N9 according to C2 [1-*] (1162)
 ==============================================================================
@@ -175,4 +176,29 @@ Average Degree = 17.08433735
 ```
  
 ## Line islands - 9, 123 nodes
+```
+==============================================================================
+6. Islands [Line Weights] in N12 [5,40] (1162, Islands=9)
+==============================================================================
+Dimension: 1162
+The lowest value:  0
+The highest value: 9
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      1039   89.4148      1039   89.4148 #GRANOVET_M
+         1        10    0.8606      1049   90.2754 SMITH_A
+         2        11    0.9466      1060   91.2220 WHITE_R
+         3         7    0.6024      1067   91.8244 KRAUSE_J
+         4        12    1.0327      1079   92.8571 COHEN_S
+         5         5    0.4303      1084   93.2874 MOOS_R
+         6        10    0.8606      1094   94.1480 KASKI_K
+         7        11    0.9466      1105   95.0947 WASSERMA_S
+         8        17    1.4630      1122   96.5577 BORGATTI_S
+         9        40    3.4423      1162  100.0000 WANG_B
+ ----------------------------------------------------------------
+       Sum      1162  100.0000
+```
 ## Line cut (25) - 62 nodes   
