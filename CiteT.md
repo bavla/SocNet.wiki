@@ -219,3 +219,150 @@ PICTURES _ LOOPS
 ```
 ## ACnA
 Cite normalized netw   
+
+We could analyze also networks n(WAc)T * CiC * n(WAc) (every citation has value 1
+that is distributed among authors) and n(WAc)T * n(CiC) * n(WAc) (every work has value
+1 that is distributed among authors). (p.46 Chapter 2) 
+we use 2nd option   
+n(WAc)T * n(CiC) * n(WAc)     
+```
+>>> WAiN = WAi.TQnormal()
+>>> WAcN = WAc.TQnormal()
+>>> ACAn = N.TQmultiply(N.TQmultiply(WAiN.transpose(),Cin.one2twoMode()),WAcN,True)
+>>> ai = ACAn.Index()
+>>> ACAw = deepcopy (ACAn)
+>>> ACAw.delLoops()
+```
+Outdegree
+```
+>>> sn = ACAn.TQnetOutSum(ai['DUNBAR_R'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 5.649999999999998)
+>>> TQmax = 6; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'DUNBAR_R',fill='blue')
+>>> sno = ACAw.TQnetOutSum(ai['DUNBAR_R'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'DUNBAR_R',fill='blue')
+>>> sni = ACAn.TQnetInSum(ai['DUNBAR_R'])
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'DUNBAR_R',fill='blue')
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 14.056167408293321)
+>>> TQmax = 15; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'DUNBAR_R',fill='blue')
+>>> snii = ACAw.TQnetInSum(ai['DUNBAR_R'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'DUNBAR_R',fill='blue')
+>>> sn = ACAn.TQnetOutSum(ai['LATKIN_C'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 3.1041666666666643)
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'DUNBAR_R',fill='blue')
+>>> TQmax = 6; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'DUNBAR_R',fill='blue')
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'LATKIN_C',fill='blue')
+>>> sno = ACAw.TQnetOutSum(ai['LATKIN_C'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'LATKIN_C',fill='blue')
+>>> sn = ACAn.TQnetOutSum(ai['CHRISTAK_N'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 2.7333333333333343)
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'CHRISTAK_N',fill='blue')
+>>> sno = ACAw.TQnetOutSum(ai['CHRISTAK_N'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'CHRISTAK_N',fill='blue')
+>>> sn = ACAn.TQnetOutSum(ai['VALENTE_T'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 3.8333333333333313)
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'VALENTE_T',fill='blue')
+>>> sno = ACAw.TQnetOutSum(ai['VALENTE_T'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'VALENTE_T',fill='blue')
+>>> sn = ACAn.TQnetOutSum(ai['BURT_R'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 5.666666666666671)
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'BURT_R',fill='blue')
+>>> sno = ACAw.TQnetOutSum(ai['BURT_R'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'BURT_R',fill='blue')
+>>> sn = ACAn.TQnetOutSum(ai['ROBINS_G'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 2.8373015873015883)
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'ROBINS_G',fill='blue')
+>>> sno = ACAw.TQnetOutSum(ai['ROBINS_G'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'ROBINS_G',fill='blue')
+>>> sn = ACAn.TQnetOutSum(ai['BARABASI_A'])
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'BARABASI_A',fill='blue')
+>>> sno = ACAw.TQnetOutSum(ai['BARABASI_A'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'BARABASI_A',fill='blue')
+>>> sn = ACAn.TQnetOutSum(ai['NEWMAN_M'])
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'NEWMAN_M',fill='blue')
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 9.616666666666674)
+>>> sno = ACAw.TQnetOutSum(ai['NEWMAN_M'])
+>>> TQmax = 10; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'NEWMAN_M',fill='blue')
+>>> sn = ACAn.TQnetOutSum(ai['FARINE_D'])
+>>> TQ.TqSummary(sn)
+(1894, 2019, 0, 3.37619047619047)
+>>> TQmax = 6; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sn,cdir,TQmax,Tmin,Tmax,w,h,'FARINE_D',fill='blue')
+>>> sno = ACAw.TQnetOutSum(ai['FARINE_D'])
+>>> N.TQshow(sno,cdir,TQmax,Tmin,Tmax,w,h,'FARINE_D',fill='blue')
+```
+Indegree
+```
+>>> sni = ACAn.TQnetInSum(ai['LATKIN_C'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 3.9607152319293704)
+>>> TQmax = 6; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'LATKIN_C',fill='blue')
+>>> snii = ACAw.TQnetInSum(ai['LATKIN_C'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'LATKIN_C',fill='blue')
+>>> sni = ACAn.TQnetInSum(ai['CHRISTAK_N'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 34.32907046463553)
+>>> TQmax = 35; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> sni = ACAn.TQnetInSum(ai['CHRISTAK_N'])
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'CHRISTAK_N',fill='blue')
+>>> snii = ACAw.TQnetInSum(ai['CHRISTAK_N'])
+N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'CHRISTAK_N',fill='blue')
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'CHRISTAK_N',fill='blue')
+>>> sni = ACAn.TQnetInSum(ai['VALENTE_T'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 13.776602178056699)
+>>> TQmax = 15; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'VALENTE_T',fill='blue')
+>>> snii = ACAw.TQnetInSum(ai['VALENTE_T'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'VALENTE_T',fill='blue')
+>>> sni = ACAn.TQnetInSum(ai['BURT_R'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 52.42441849351314)
+>>> TQmax = 55; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'BURT_R',fill='blue')
+>>> snii = ACAw.TQnetInSum(ai['BURT_R'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'BURT_R',fill='blue')
+>>> sni = ACAn.TQnetInSum(ai['ROBINS_G'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 6.406863534016133)
+>>> TQmax = 10; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'ROBINS_G',fill='blue')
+>>> snii = ACAw.TQnetInSum(ai['BURT_R'])
+>>> snii = ACAw.TQnetInSum(ai['ROBINS_G'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'ROBINS_G',fill='blue')
+>>> sni = ACAn.TQnetInSum(ai['BARABASI_A'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 49.297456601041546)
+>>> TQmax = 55; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'BARABASI_A',fill='blue')
+>>> snii = ACAw.TQnetInSum(ai['BARABASI_A'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'BARABASI_A',fill='blue')
+>>> sni = ACAn.TQnetInSum(ai['NEWMAN_M'])
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 145.70728196193392)
+>>> TQmax = 150; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'NEWMAN_M',fill='blue')
+>>> snii = ACAw.TQnetInSum(ai['NEWMAN_M'])
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'NEWMAN_M',fill='blue')
+>>> sni = ACAn.TQnetInSum(ai['FARINE_D'])
+>>> snii = ACAw.TQnetInSum(ai['FARINE_D'])
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'FARINE_D',fill='blue')
+>>> TQ.TqSummary(sni)
+(1894, 2019, 0, 4.137421366305716)
+>>> TQmax = 6; Tmin = 1970; Tmax = 2019; w = 600; h = 180
+>>> N.TQshow(sni,cdir,TQmax,Tmin,Tmax,w,h,'FARINE_D',fill='blue')
+>>> N.TQshow(snii,cdir,TQmax,Tmin,Tmax,w,h,'FARINE_D',fill='blue')
+```
+
