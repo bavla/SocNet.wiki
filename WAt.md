@@ -331,6 +331,7 @@ RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Temporal
 
 ## Collaboration in time: WAcum network 
 ### Collaborativeness in Co network 
+UPD from 25.11.18: it should be called CCn network (second collab net)
 ```
  RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Temporal analysis\start.py 
 >>> net = wdir+"/WAcum.json"
