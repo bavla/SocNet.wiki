@@ -190,3 +190,60 @@ Achieved convergence tolerance: 6.763e-06
 > lines(y,predict(model,list(x=2018-year)),col="red",lw=2)
 ```
 ![Publication year of hits distribution](https://github.com/bavla/SocNet/blob/master/analysis/year/yearshits7.pdf) 
+
+## Years for cited only and hits 
+### Hits 
+yearN_DC=1.clu
+```
+Y <- read.csv("./yearN_DC=1.clu",header=FALSE,skip=2)$V1
+t <- table(Y)
+t
+```
+values for t
+```
+1894 1901 1934 1939 1941 1946 1948 1950 1951 1953 1954 1955 1956 1957 1958 1959 1960 1961 1962 1963 1964 
+   1    1    1    1    1    1    1    2    1    2    4    1    1    3    1    2    2    1    2    2    2 
+1965 1966 1967 1968 1969 1970 1971 1972 1973 1974 1975 1976 1977 1978 1979 1980 1981 1982 1983 1984 1985 
+   4    2    5    1    5   21    7    6   12   14   20   24   34   36   39   51   62   65   80   77   92 
+1986 1987 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 
+  70   77   77   69   91  148  188  210  229  249  310  313  336  370  377  427  466  562  603  707  915 
+2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 
+1576 2119 2955 3564 4333 5035 6081 7006 9285 9693 9042 2618 
+```
+```
+Y
+years <- as.integer(names(t))
+length(years) [75]
+year <- years[22:75] #take only those from 1965 to 2018 
+freq <- t[22:75]
+plot(year,freq,cex=0.75,main="Hits per year")
+```
+Decided to reduce only for those from 1965 to 2015 (there is max of works) 
+```
+yearn <- year[1:51]
+freqn <- freq[1:51]
+model <- nls(freqn~c*a^(yearn-1965),start=list(c=5,a=1.2)) #Vlado proposed these values for c and a 
+model
+```
+The values for the model are
+```
+```
+Nonlinear regression model
+  model: freqn ~ c * a^(yearn - 1965)
+   data: parent.frame()
+     c      a 
+0.2526 1.2338 
+ residual sum-of-squares: 1306602
+```
+To make the picture:
+```
+plot(yearn,freqn,cex=0.75,main="Hits per year", xlab = "Years", ylab = "Freq")
+lines(yearn,predict(model,list(x=yearn-1965)),col="red",lw=2)
+```
+How much the field is growing - it dounles in almost 3 years
+```
+> log(2)/log(1.2338)
+[1] 3.299148
+```
+
+
