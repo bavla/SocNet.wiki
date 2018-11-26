@@ -227,7 +227,6 @@ model
 ```
 The values for the model are
 ```
-```
 Nonlinear regression model
   model: freqn ~ c * a^(yearn - 1965)
    data: parent.frame()
@@ -244,6 +243,36 @@ How much the field is growing - it dounles in almost 3 years
 ```
 > log(2)/log(1.2338)
 [1] 3.299148
+```
+### Cited only 
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/September 2018/Sept 14/Sn17new")
+Y <- read.csv("./yearN_DC=0.clu",header=FALSE,skip=2)$V1
+t <- table(Y)
+t
+Y
+years <- as.integer(names(t))
+length(years)
+years[377:496]
+year <- years[377:496]
+freq <- t[377:496]
+plot(year,freq,cex=0.75,main="Cited only works per year", xlab = "Years", ylab = "Freq")
+model <- nls(freq~c*dlnorm(2019-year,a,b),start=list(c=1e6,a=2,b=0.7))
+model
+lines(year,predict(model,list(x=2019-year)),col="red",lw=2)
+```
+Model
+```
+> model
+Nonlinear regression model
+  model: freq ~ c * dlnorm(2019 - year, a, b)
+   data: parent.frame()
+        c         a         b 
+1.198e+06 2.570e+00 6.831e-01 
+ residual sum-of-squares: 18264224
+
+Number of iterations to convergence: 6 
+Achieved convergence tolerance: 1.284e-07
 ```
 
 
