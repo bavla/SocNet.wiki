@@ -415,3 +415,33 @@ Pictures:
 - Adding constant 1 +  Natural Logarithm       
 - Square root (twice)     
 
+## Picture in R 
+```
+install.packages("plot3D")
+library("plot3D")
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/September 2018/Sept 14/Sn17new")
+
+help("scan")
+A <- scan("YearS_1965-2018.mat", skip = 56)
+C <- matrix(A, ncol = 54, byrow = TRUE)
+C[1:5,1:5]
+C[50:54,50:54]
+y <- 1965:2018
+y
+Years <- as.character(y) #added titles 
+Years
+row.names(C) <- colnames(C) <- Years
+C[50:54,50:54]
+years <- 1965:2018
+
+help("hist3D")
+hist3D(x = years, y = years, z = C, scale = FALSE, expand = 0.003, bty = "g", phi = 20,
+       col = "#0072B2", shade = 0.2, ltheta = 90,
+       space = 0.3, ticktype = "detailed", d = 2)
+```
+```
+hist3D(x = years, y = years, z = C, scale = FALSE, expand = 0.003, bty = "g", phi = 20,
+       col = "lightblue1", shade = 0.9, ltheta = 90,
+       space = 0.3, ticktype = "detailed", d = 2, cex.axis = 1.1)
+```
+
