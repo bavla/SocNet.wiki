@@ -338,5 +338,80 @@ Y
  8045   479     2     2     2 
 ```
 
+# Citations by years 
 
+In Pajek:    
+- CiteB (Bounded net) 
+```
+Number of vertices (n): 222086
+``` 
+- Boundary.clu   
+```
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0   1075047   82.8787   1075047   82.8787         1
+         1    222086   17.1213   1297133  100.0000         2
+ ----------------------------------------------------------------
+       Sum   1297133  100.0000
+```
+- YearN.clu   
+ 
+Extract second (Boundary) from first (YearN)   
+```
+4. Extracting from C2 vertices determined by C1 [1-*] (222086)
+```
+Binarize this partition -- chose the years 1965-2018 
+```
+==============================================================================
+Binarizing Partition
+==============================================================================
+ Time spent:  0:00:00
+
+==============================================================================
+5. Binarized C4 [1965-2018] (222086)
+==============================================================================
+Dimension: 222086
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      2963    1.3342      2963    1.3342 ALEXANDE_C(1964):
+         1    219123   98.6658    222086  100.0000 *CDCP(2002):
+ ----------------------------------------------------------------
+       Sum    222086  100.0000
+```
+Extract subpartition: Binirized [1965]2018] rom previous obtained partition (222086). 
+```
+7. Years 1965-2018_Extracting from C4 vertices determined by C5 [1-*] (219123)
+```
+Extracting Subnetwork according to Partition
+```
+==============================================================================
+8. Extracting from C5 vertices determined by C5 [1-*] (219123)
+==============================================================================
+Dimension: 219123
+The lowest value:  1
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1    219123  100.0000    219123  100.0000         1
+ ----------------------------------------------------------------
+       Sum    219123  100.0000
+```
+Network + Partition - Shrink network     
+Look at the partition and manually change the labels (leave only years)   
+Converting Partition to Permutation
+Save as matrix    
+Pictures:    
+- Natural Logarithm     
+- Adding constant 1 +  Natural Logarithm       
+- Square root (twice)     
 
