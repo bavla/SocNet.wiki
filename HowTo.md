@@ -126,3 +126,83 @@ for i in L: print(i,mDeg[i],WAc._nodes[i+70793][3]['lab'])
 >>> N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
 >>> 
 ```
+
+## Function to get info on certain nodes: 
+```
+>>> net = wdir+"/WAins.json"
+>>> net
+'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/WAins.json'
+>>> WAi = N.loadNetJSON(net)
+>>> I = WAi.Index()
+>>> I["ERDOS_P(1959)6:290"]
+776  #node number 
+>>> I["ERDOS_P"]
+71246
+>>> WAi._nodes[776] #node number 
+[{}, {}, {71246: [1091], 89670: [214562]}, {'mode': 1, 'lab': 'ERDOS_P(1959)6:290', 'act': [[1959, 2019, 1]]}]
+
+>>> WAi._nodes[71246] #first author 
+[{}, {776: [1091], 11539: [25213], 11540: [25214], 15565: [33820], 42898: [129167]}, {}, {'mode': 2, 'lab': 'ERDOS_P', 'act': [[1894, 2019, 1]]}]
+>>> WAi._nodes[89670] #2nd author 
+[{}, {776: [214562], 15565: [215596]}, {}, {'mode': 2, 'lab': 'RENYI_A', 'act': [[1894, 2019, 1]]}]
+
+>>> WAi._links[1091] #links 1st author 
+[776, 71246, True, None, {'tq': [[1959, 1960, 1]]}]
+>>> WAi._links[214562] #links 2nd author 
+[776, 89670, True, None, {'tq': [[1959, 1960, 1]]}]
+```
+## Publications for certain authors in certain years or range of years 
+
+```
+>>> I["BARABASI_A"]
+70999
+>>> WAi._nodes[70999]
+>>> b = I["BARABASI_A"]
+>>> for a in WAi.inStar(b): print (WAi._links[a])
+...
+[52, 70999, True, None, {'tq': [[1999, 2000, 1]]}]
+[111, 70999, True, None, {'tq': [[2002, 2003, 1]]}]
+[212, 70999, True, None, {'tq': [[2002, 2003, 1]]}]
+...
+>>> for a in WAi.inStar(b): #print links for the years that we`ve chosen 
+    t = WAi._links[a][4]['tq'][0][0]
+    if t == 2016 :
+        i = WAi._links[a][0] ; print(i)
+...
+8469
+19214
+70742
+70743
+70744
+70745
+...
+>>> for a in WAi.inStar(b):
+    t = WAi._links[a][4]['tq'][0][0]
+    if t == 2016 :
+        i = WAi._links[a][0] ; print(i)
+        print (WAi._nodes[i][3]['lab'])
+...
+8469
+BARABASI_A(2016):1
+19214
+DEVILLE_P(2016)113:7047
+70742
+BARABASI_A(2016):VII
+70743
+BARABASI_A(2016):21
+...
+
+>>> def works (a,time) :
+   return [ WAi._nodes[WAi._links[p][0]][3]['lab'] for p in WAi.inStar(a)
+           if WAi._links[p][4]['tq'][0][0] in time ]
+
+>>> works(I["BARABASI_A"],[2016])
+	  
+['BARABASI_A(2016):1', 'DEVILLE_P(2016)113:7047', 'BARABASI_A(2016):VII', 'BARABASI_A(2016):21', 'BARABASI_A(2016):43', 'BARABASI_A(2016):73', 'BARABASI_A(2016):113', 'BARABASI_A(2016):165', 'BARABASI_A(2016):203', 'BARABASI_A(2016):233', 'BARABASI_A(2016):271', 'BARABASI_A(2016):321', 'BARABASI_A(2016):379']
+>>> works(I["BARABASI_A"],range(2010,2019))
+	  
+['BARABASI_A(2016):1', 'ONNELA_J(2011)6:0016939', 'BAGROW_J(2011)6:0017680', 'DEVILLE_P(2016)113:7047', 'WANG_P(2013)12:383', 'GAO_L(2014)4:srep03997', 'PALCHYKO_V(2012)2:srep00370', 'BARABASI_A(2016):VII', 'BARABASI_A(2016):21', 'BARABASI_A(2016):43', 'BARABASI_A(2016):73', 'BARABASI_A(2016):113', 'BARABASI_A(2016):165', 'BARABASI_A(2016):203', 'BARABASI_A(2016):233', 'BARABASI_A(2016):271', 'BARABASI_A(2016):321', 'BARABASI_A(2016):379']
+>>> 
+```
+
+
