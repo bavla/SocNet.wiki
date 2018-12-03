@@ -389,7 +389,7 @@ Extract subpartition: Binirized [1965]2018] rom previous obtained partition (222
 ```
 7. Years 1965-2018_Extracting from C4 vertices determined by C5 [1-*] (219123)
 ```
-Extracting Subnetwork according to Partition
+Extracting Subnetwork according to Partition (previous one, with 0 and 1 =219123)
 ```
 ==============================================================================
 8. Extracting from C5 vertices determined by C5 [1-*] (219123)
@@ -409,7 +409,8 @@ Frequency distribution of cluster values:
 Network + Partition - Shrink network     
 Look at the partition and manually change the labels (leave only years)   
 Converting Partition to Permutation
-Save as matrix    
+Network + Permutations - Reorder Network 
+Save as matrix     
 Pictures:    
 - Natural Logarithm     
 - Adding constant 1 +  Natural Logarithm       
