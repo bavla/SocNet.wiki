@@ -445,4 +445,76 @@ hist3D(x = years, y = years, z = C, scale = FALSE, expand = 0.003, bty = "g", ph
        col = "lightblue1", shade = 0.9, ltheta = 90,
        space = 0.3, ticktype = "detailed", d = 2, cex.axis = 1.1)
 ```
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/September 2018/Sept 14/Sn17new")
+library("plot3D")
+A <- scan("YearS_1900-2018.mat", skip = 121)
+C <- matrix(A, ncol = 119, byrow = TRUE)
+C[115:119,115:119]
+y <- 1900:2018
+y
+Years <- as.character(y) #added titles 
+Years
+row.names(C) <- colnames(C) <- Years
+C[115:119,115:119]
+years <- 1900:2018
 
+hist3D(x = years, y = years, z = C, scale = FALSE, expand = 0.003, bty = "g", phi = 20,
+       col = "lightblue1", shade = 0.9, ltheta = 90,
+       space = 0.3, ticktype = "detailed", d = 2, cex.axis = 1.1)
+
+N <- t(scale(t(C), center = rep(0,nrow(C)), scale = rowSums(C)))
+N[115:119,115:119]
+N[is.nan(N)]<-0
+P <- rowSums (N)
+P
+
+hist3D(x = years, y = years, z = N, scale = FALSE, expand = 50, bty = "g", phi = 20,
+       col = "lightblue1", shade = 0.9, ltheta = 90,
+       space = 0.5, ticktype = "detailed", d = 2, cex.axis = 1.1)
+
+NR <- N[91:119,66:119]
+length(NR)
+yearsR <- years[66:119]
+yearsR
+yearsP <- years[91:119]
+yearsP 
+hist3D(x = yearsP, y = yearsR, z = NR, scale = FALSE, expand = 250, bty = "g", phi = 20,
+       col = "lightblue1", shade = 0.9, ltheta = 120,
+       space = 0.2, ticktype = "detailed", d = 2, cex.axis = 1.1, xlab = "from", ylab = "to", zlab = "prob")
+```
+## Yearly citation patterns 
+```
+dim(NR)
+f <- NR[27,]
+f
+plot(f,type="h")
+plot(f,type="l")
+
+for(y in 1:29){
+  f <- NR[y,] 
+  if (y>1) lines(f,type="l")
+  else plot(f,type="l", ylim=c(0,0.1))
+}
+help(plot)
+
+for(y in 1:29){
+  f <- N[y+90,(66-y):(120-y)] 
+  if (y>91) lines(f,type="l")
+  else plot(f,type="l", ylim=c(0,0.1))
+}
+dim(N)
+
+y <- 1
+f <- as.vector (N[(67-y):(120-y), y+90]) 
+x <- 1:54
+length(f)
+length(x)
+plot(x,f)
+
+for(y in 1:29){
+  f <- N[120-y,(66-y):(120-y)] 
+  if (y>1) lines(f,type="l")
+  else plot(f,type="l", ylim=c(0,0.1), xlab = "years", ylab = "prob")
+}
+```
