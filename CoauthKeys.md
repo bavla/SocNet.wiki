@@ -243,14 +243,149 @@ Fuse patitions
 Select AK network
 Operations - Extract 1-*
 
-Input WEIGHTED degree vector
-Partition
+WEIGHTED Input degree vector
+Partition 
+Operations
 Vecor+Partition - Extract (take out) 2
 
-To get labels we need to complete this with vector
-Constant vector of 0 of set A (size of cluster that we search for)
-Constant vector
-Extracted vector
-Fuse vectors
+To get labels we need to complete this with vector   
+Constant vector of 0 of set A (size of cluster that we search for)    
+Constant vector    
+Extracted vector    
+Fuse vectors    
 
 Vector - Info - we can see the labels (most important keywords for certain island)
+
+## Additional search 
+```
+[2-50]
+Skvoretz   3532   14156
+Wasserman  105    14165
+Doreian    1911   14187
+
+Reg Island Wasserman  12563
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        25                      3.8058   network
+         2       216                      1.6586   power
+         3       333                      1.6277   exchange
+         4        20                      1.5218   social
+         5      1881                      1.2301   bias
+         6        26                      1.0751   model
+         7      6332                      1.0000   correction
+         8        95                      0.9204   structure
+         9       309                      0.7765   theory
+        10      5776                      0.6341   theorem
+        11       283                      0.5001   tie
+        12        53                      0.4119   structural
+        13       480                      0.3972   weak
+        14      3510                      0.3905   approximation
+        15       314                      0.3905   simulation
+        16      1002                      0.3883   dynamic
+        17       246                      0.3436   theoretical
+        18       472                      0.3371   strength
+        19       131                      0.3108   analysis
+        20       460                      0.3105   sociology
+--------------------------------------------------------
+Sum (all values):                        33.5190
+
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        24                      2.4529   network
+         2        19                      1.6875   social
+         3      6331                      1.0000   correction
+         4       130                      0.9414   analysis
+         5        25                      0.7270   model
+         6        76                      0.5509   graph
+         7        72                      0.4818   datum
+         8       487                      0.4595   method
+         9       332                      0.4457   exchange
+        10       651                      0.4319   stochastic
+        11        94                      0.4282   structure
+        12      1364                      0.3554   statistical
+        13      2600                      0.3501   blockmodel
+        14      2114                      0.3438   kinship
+        15      2063                      0.3308   equivalence
+        16        52                      0.3118   structural
+        17       394                      0.3079   logit
+        18       377                      0.2666   relation
+        19       857                      0.2611   triad
+        20      2932                      0.2611   census
+--------------------------------------------------------
+Sum (all values):                        29.1417
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        24                      6.0097   network
+         2        19                      3.7088   social
+         3      2063                      1.5308   equivalence
+         4        53                      1.4972   evolution
+         5       387                      1.4917   journal
+         6        52                      1.2177   structural
+         7       446                      1.0395   measure
+         8        94                      0.9402   structure
+         9       126                      0.8107   group
+        10      1862                      0.7987   balance
+        11       130                      0.6923   analysis
+        12      1465                      0.5395   actor
+        13      8573                      0.5067   blockmodeling
+        14      4463                      0.4917   utility
+        15        25                      0.4870   model
+        16      1727                      0.4711   generalized
+        17      2853                      0.4667   stand
+        18      1720                      0.4339   connectivity
+        19      2494                      0.4333   ranking
+        20      2947                      0.4238   regular
+--------------------------------------------------------
+Sum (all values):                        48.1875
+
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        64                     30.0225   network
+         2        59                     20.1127   social
+         3        65                      8.6241   model
+         4       170                      7.3574   analysis
+         5       116                      6.0054   graph
+         6       134                      5.5047   structure
+         7       112                      3.1894   datum
+         8        92                      3.0265   structural
+         9      6371                      3.0000   correction
+        10       372                      2.9594   exchange
+        11      2103                      2.7971   equivalence
+        12       438                      2.6809   random
+        13       348                      2.5432   theory
+        14       255                      2.5255   power
+        15       794                      2.5081   markov
+        16        93                      2.4107   evolution
+        17       166                      2.2839   group
+        18      1404                      2.2531   statistical
+        19       527                      2.1939   method
+        20       333                      2.1816   dynamics
+        21      1767                      1.8844   generalized
+        22       427                      1.8226   journal
+        23      2282                      1.8012   regression
+        24       437                      1.7816   exponential
+        25      2640                      1.7772   blockmodel
+        26       434                      1.7639   logit
+        27      1902                      1.7326   balance
+        28      2422                      1.7253   p
+        29       486                      1.6844   measure
+        30       175                      1.6639   algorithm
+        31       788                      1.6584   cluster
+        32       106                      1.6381   approach
+        33      1505                      1.6222   actor
+        34      2423                      1.5873   logistic
+        35       417                      1.5509   relation
+        36      1667                      1.5398   introduction
+        37      1920                      1.5356   bias
+        38      1041                      1.5144   dynamic
+        39      8613                      1.4467   blockmodeling
+        40      1202                      1.4391   friendship
+--------------------------------------------------------
+Sum (all values):                       371.7399
+```
