@@ -1513,24 +1513,26 @@ Frequency distribution of cluster values:
 
 ### Ct' selected authors 
 ```
-Freeman	89	0
-Breiger	697	0
-White	709	0
-Brandes	3302	12806
-Dunbar	1592	13297
-Watts	425	13417
-Carley	54	13514
-Lazega	3095	13687
-Snijders 	606	13909
-Krackhard	705	13978
-Kazienko	8378	14006
-Moody	        1190	14096
-Skvoretz	3532	14142
-Wasserman	105	14151
-Doreian 	1911	14170
-Valente	        529	14219
-Bonachich	1479	13177
-Batagelj	1516	14209
+Name  --------- Id net -- Simple --- Reg Island 
+Kazienko	8378	14006	13074
+Lazega	3095	13687	12851
+Watts	425	13417	12648
+Krackhard	705	13978	12565
+Carley	54	13514	12565
+Batagelj	1516	14209	12563
+Doreian 	1911	14170	12563
+Wasserman	105	14151	12563
+Skvoretz	3532	14142	12563
+Snijders 	606	13909	12563
+Moody	1190	14096	12518
+Bonachich	1479	13177	12479
+Valente	529	14219	12406
+Dunbar	1592	13297	12370
+Brandes	3302	12806	12211
+Freeman	89	0	
+Breiger	697	0	
+White	709	0	
+
 ```
 ```
 12806,13297,13417,13514,13687,13909,13978,14006,14096,14142,14151,14170,14219,13177,14209
