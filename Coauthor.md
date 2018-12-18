@@ -1445,19 +1445,18 @@ Frequency distribution of cluster values:
 In [20,50]:      
 WANG_B - 69 (28 nodes)      
 Wasserman - 63     
-
 In [2,50]
 Barabasi [207] - island 12637 (8 nodes)     
 
+```
 1240,1361,3064,6415,10984,12264,12574,12579,12594,12637,12655,12697,12799,13078,13079,13200
-
 209,219,338,452,493,501,503,504,507,513,514
-
 63,65,67,69,70
+```
 
 1) 249 
+```
 Frequency distribution of cluster values:
-
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
       1240        17    6.8273        17    6.8273 KIMURA_M
@@ -1478,10 +1477,9 @@ Frequency distribution of cluster values:
      13200         2    0.8032       249  100.0000 LISBOA_E
  ----------------------------------------------------------------
        Sum       249  100.0000
-
-
+```
 2) 224
-
+```
 Frequency distribution of cluster values:
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
@@ -1499,9 +1497,9 @@ Frequency distribution of cluster values:
        514        28   12.5000       224  100.0000 WANG_H
  ----------------------------------------------------------------
        Sum       224  100.0000
-
+```
 3) 143 
-
+```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
         63        42   29.3706        42   29.3706 GALASKIE_J
@@ -1511,6 +1509,7 @@ Frequency distribution of cluster values:
         70        28   19.5804       143  100.0000 WANG_H
  ----------------------------------------------------------------
        Sum       143  100.0000
+```
 
 ### Ct' selected authors 
 ```
