@@ -237,6 +237,45 @@ Picture
 ```
 Make height = 105 
 
+# Number of articles in journals 
+```
+>>> 
+ RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Temporal analysis\start.py 
+>>> net = ddir+"/WJins.json"
+>>> net
+'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/Cite/WJins.json'
+>>> WJi = N.loadNetJSON(net)
+Traceback (most recent call last):
+  File "C:/Nets\Nets.py", line 653, in loadNetJSON
+    try: js = open(file,'r',encoding=encoding)
+FileNotFoundError: [Errno 2] No such file or directory: 'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/Cite/WJins.json'
+Nets.Network.NetworkError: Problems with Pajek file C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/Cite/WJins.json
+>>> ddir = "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WJ"
+>>> net = ddir+"/WJins.json"
+>>> WJi = N.loadNetJSON(net)
+>>> J = list(WJi.nodesMode(2))
+>>> wInDeg = [ [WJi._nodes[a][3]['lab'],WJi.TQnetInSum(a)] for a in J ]
+>>> ji = { WJi._nodes[a][3]['lab']:i for i,a in enumerate (J)}
+>>> ji['#SOC NETWORKS']
+50
+>>> def picture(i,c="red"):
+    tq = wInDeg[i][2]; tit = wInDeg[i][1]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)  
+>>> TQmax = 175; Tmin = 1970; Tmax = 2019; w = 800; h = 500
+>>> wInDeg = [ [a,WJi._nodes[a][3]['lab'],WJi.TQnetInSum(a)] for a in J ]
+>>> picture(ji['#SOC NETWORKS'],c="blue")
+>>> picture(ji['#LECT NOTES COMPUT SC'],c="blue")
+>>> TQmax = 300; Tmin = 1970; Tmax = 2019; w = 800; h = 500
+>>> picture(ji['#LECT NOTES COMPUT SC'],c="blue")
+>>> TQmax = 500; Tmin = 1970; Tmax = 2019; w = 800; h = 500
+>>> picture(ji['#LECT NOTES COMPUT SC'],c="blue")
+>>> picture(ji['#COMPUT HUM BEHAV'],c="blue")
+>>> picture(ji['PLOS ONE'],c="blue")
+>>> picture(ji['#LECT NOTES ARTIF INT'],c="blue")
+>>> picture(ji['PHYSICA A'],c="blue")
+>>> picture(ji['#SOC SCI MED'],c="blue")
+>>> 
+```
 
 
 
