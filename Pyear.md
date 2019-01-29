@@ -359,6 +359,50 @@ Y
  2017  2018  2019  2020  2100 
  8045   479     2     2     2 
 ```
+## Distributions
+*January 29, 2019   
+### Hits 
+```
+number<-read.table(file="yearN_DC=1.clu", sep=",", header=FALSE, skip=2)$V1
+t<-table(number)
+head(t)
+t
+years <- as.integer(names(t))
+length(years)
+years
+year <- years[22:75]
+freq <- t[22:75]
+plot(year,freq,cex=0.75,main="Hits per year")
+yearn <- year[1:51]
+freqn <- freq[1:51]
+model <- nls(freqn~c*a^(yearn-1965),start=list(c=5,a=1.2)) #Vlado proposed these values for c and a 
+model
+max(freqn)
+yt <- c(0,1000,3000,5000,7000,9000); yl <- c("0","1k","3k","5k","7k","9k")
+plot(yearn,freqn,cex=0.75,main="Hits per year",yaxt="n", xlab = "Years", ylab = "Freq")
+axis(side=2,at=yt, labels=yl)
+lines(yearn,predict(model,list(x=yearn-1965)),col="red",lw=2)
+```
+### Cited only works 
+```
+Y <- read.csv("./yearN_DC=0.clu",header=FALSE,skip=2)$V1
+t <- table(Y)
+t
+Y
+years <- as.integer(names(t))
+length(years)
+years[377:496]
+year <- years[377:496]
+freq <- t[377:496]
+
+model <- nls(freq~c*dlnorm(2019-year,a,b),start=list(c=1e6,a=2,b=0.7))
+model
+max(freq)
+yt <- c(0,10000,30000,50000,70000); yl <- c("0","10k","30k","50k","70k")
+plot(year,freq,cex=0.75,main="Cited only works per year", yaxt="n", xlab = "Years", ylab = "Freq")
+axis(side=2,at=yt, labels=yl)
+lines(year,predict(model,list(x=2019-year)),col="red",lw=2)
+```
 
 # Citations by years 
 
