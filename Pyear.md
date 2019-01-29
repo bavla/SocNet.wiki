@@ -78,7 +78,7 @@ In the above picture the y-axis has a single tick. To improve the picture we hav
 ![Publication year distribution](https://github.com/bavla/SocNet/blob/master/analysis/year/yAxis.png)
 
 # Hits - year of publication 
-**October, 18< 2018**
+**October, 18, 2018**
 CiteN, YearN, DCn
 
 DCn: 
@@ -360,7 +360,7 @@ Y
  8045   479     2     2     2 
 ```
 ## Distributions
-**January 29, 2019 **  
+**January 29, 2019**  
 ### Hits 
 ```
 number<-read.table(file="yearN_DC=1.clu", sep=",", header=FALSE, skip=2)$V1
