@@ -55,7 +55,29 @@ Achieved convergence tolerance: 8.922e-06
 
 Vladimir Batagelj, Patrick Doreian, Anuška Ferligoj and Nataša Kejžar: Understanding Large Temporal Networks and Spatial Networks: Exploration, Pattern Searching, Visualization and Network Evolution. Wiley Series in Computational and Quantitative Social Science. Wiley, 2014. p 35-37.
 
-#Hits - year of publication 
+## y-axis ticks
+**January 28, 2019**
+ 
+In the above picture the y-axis has a single tick. To improve the picture we have to set our own ticks to the y-axis. The recipe is as follows
+
+```
+> wdir <- "C:/Users/batagelj/work/Python/WoS/SocNet/2018/WoS"
+> setwd(wdir)
+> Y <- read.csv("./yearN.clu",header=FALSE,skip=2)$V1
+> t <- table(Y)
+> years <- as.numeric(names(t))
+> year <- years[375:496]
+> freq <- t[375:496]
+> max(freq)
+[1] 70907
+> yt <- c(0,10000,30000,50000,70000); yl <- c("0","10k","30k","50k","70k")
+> plot(year,freq,cex=0.75,main="Publications per year",yaxt="n")
+> axis(side=2,at=yt, labels=yl)
+```
+
+![Publication year distribution](https://github.com/bavla/SocNet/blob/master/analysis/year/pubYear.png)
+
+# Hits - year of publication 
 **October, 18< 2018**
 CiteN, YearN, DCn
 
