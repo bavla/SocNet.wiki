@@ -360,7 +360,7 @@ Y
  8045   479     2     2     2 
 ```
 ## Distributions
-*January 29, 2019   
+**January 29, 2019 **  
 ### Hits 
 ```
 number<-read.table(file="yearN_DC=1.clu", sep=",", header=FALSE, skip=2)$V1
