@@ -75,7 +75,7 @@ In the above picture the y-axis has a single tick. To improve the picture we hav
 > axis(side=2,at=yt, labels=yl)
 ```
 
-![Publication year distribution](https://github.com/bavla/SocNet/blob/master/analysis/year/pubYear.png)
+![Publication year distribution](https://github.com/bavla/SocNet/blob/master/analysis/year/yAxis.png)
 
 # Hits - year of publication 
 **October, 18< 2018**
