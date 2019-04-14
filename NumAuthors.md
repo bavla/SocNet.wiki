@@ -2,10 +2,11 @@
 
 How is the number of authors changing through years? Are authors becoming more collaborative?
 
+At `SocNet/2018/Time/WAt` we have the network file WAsr.net and the partition file yearR.clu. Using Pajek I created the partition to number of authors numAuth.clu (first mode class of the outdegree partition of WAsr.net )
+
 ```
 gdir = 'c:/users/batagelj/work/python/graph/Nets'
 wdir = "C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/work"
-#ddir = 'C:/Users/batagelj/work/Python/WoS/SocNet/2018/WoS'
 ddir = 'C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/WAt'
 import sys, os, re, datetime, json
 sys.path = [gdir]+sys.path; os.chdir(wdir)
