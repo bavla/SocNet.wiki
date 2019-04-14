@@ -286,3 +286,14 @@ or convereted to percentages
 2018 0.000 0.122 0.230 0.239 0.180 0.103 0.056 0.029 0.016 0.023
 > 
 ```
+To visualize this we use the following R code:
+```
+s <- df[,1]; s[40] <- 1
+plot(rownames(df),s,xlab="year",ylab="numAuth",main="Number of authors",type="n")
+s <- 0
+for (k in 1:10) {
+  s <- s+df[,k]; 
+  points(rownames(df),s,type="l")
+}
+p <- 0; for (k in 1:10) {p <- p+df[40,k]; text(2018,p,as.character(k-1),cex=0.7)}
+```
