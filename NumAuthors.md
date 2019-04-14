@@ -32,6 +32,8 @@ Essentially we only need both partitions.
 
 ## Solution with Pajek and R
 
+The files `numAuth.clu` and `numAuth.clu` are on this github in the subdirectory `Socnet/Nets`.
+
 In Pajek we look to the info on partition `numAuth.clu`
 ```
 ==============================================================================
