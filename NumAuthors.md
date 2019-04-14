@@ -300,3 +300,13 @@ for (k in 1:10) {
 p <- 0; for (k in 1:10) {p <- p+df[40,k]; text(2018,p,as.character(k-1),cex=0.7)}
 ```
 [[https://github.com/bavla/SocNet/blob/master/pics/numAuth.png|alt=Number of authors]]
+
+Or
+```
+b <- c("black","red","blue","magenta","orange","green","black","black","black","black")
+s <- df[,2]; s[40] <- 0
+plot(rownames(df),s,xlab="year",ylab="numAuth",main="Number of authors",type="n")
+for (k in 1:10) points(rownames(df),df[,k],col=b[k],type="l")
+for (k in 1:10) text(1998,df[20,k],as.character(k-1),cex=0.7)
+```
+[[https://github.com/bavla/SocNet/blob/master/pics/numAuth2.png|alt=Number of authors]]
