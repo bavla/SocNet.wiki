@@ -25,6 +25,7 @@
   * [[Temporal WJ network|WJt]]
   * [[Temporal Citation network|CiteT]]
   * [[Temporal Citation among journals|JCiJt]]
+  * [[Number of authors|NumAuthors]]
 
   * [[Bounded citation network|Bound]]
   * [[Reduced networks|Reduce]]
