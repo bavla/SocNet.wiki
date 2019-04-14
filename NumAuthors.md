@@ -1,0 +1,23 @@
+# Number of authors
+
+How is the number of authors changing through years? Are authors becoming more collaborative?
+
+´´
+gdir = 'c:/users/batagelj/work/python/graph/Nets'
+wdir = "C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/work"
+#ddir = 'C:/Users/batagelj/work/Python/WoS/SocNet/2018/WoS'
+ddir = 'C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/WAt'
+import sys, os, re, datetime, json
+sys.path = [gdir]+sys.path; os.chdir(wdir)
+from TQ import *
+from Nets import Network as N
+# WAfile = ddir+'/WAr.net'
+WAfile = ddir+'/WAsr.net'
+WA = N.loadPajek(WAfile)
+yearFile = ddir+'/yearR.clu'
+G = N()
+for i in range(70792): G.addNode(i+1)
+G.loadPajekClu('year',yearFile)
+numAFile = ddir+'/numAuth.clu'
+G.loadPajekClu('numa',numAFile)
+´´
