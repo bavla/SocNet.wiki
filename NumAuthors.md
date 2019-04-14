@@ -27,4 +27,5 @@ G.loadPajekClu('numa',numAFile)
 There were some problems:
   * current version of `loadPajek` does not allow `[`  and `]` in node names - `[ANON]`.
   * if an UTF-8 file starts with `*vertices` insert a comment as the first line - `% UTF-8 file`.
+
 Essentially we only need both partitions.
