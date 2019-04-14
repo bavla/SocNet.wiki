@@ -2,7 +2,7 @@
 
 How is the number of authors changing through years? Are authors becoming more collaborative?
 
-´´
+```
 gdir = 'c:/users/batagelj/work/python/graph/Nets'
 wdir = "C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/work"
 #ddir = 'C:/Users/batagelj/work/Python/WoS/SocNet/2018/WoS'
@@ -20,4 +20,4 @@ for i in range(70792): G.addNode(i+1)
 G.loadPajekClu('year',yearFile)
 numAFile = ddir+'/numAuth.clu'
 G.loadPajekClu('numa',numAFile)
-´´
+```
