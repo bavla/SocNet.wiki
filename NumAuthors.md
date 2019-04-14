@@ -297,4 +297,4 @@ for (k in 1:10) {
 }
 p <- 0; for (k in 1:10) {p <- p+df[40,k]; text(2018,p,as.character(k-1),cex=0.7)}
 ```
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/bavla/SocNet/blob/master/pics/numAuth.png|alt=Number of authors]]
