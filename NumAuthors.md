@@ -359,4 +359,10 @@ for (k in 1:10) text(1998,df[20,k],as.character(k-1),cex=0.7)
 2017 0.07 13.91 25.49 24.85 15.75 10.03 4.72 2.29 1.01 1.88
 2018 0.00 12.22 22.99 23.95 17.99 10.31 5.61 2.94 1.64 2.33
 > df <- as.data.frame(f)
+> b <- c("black","red","blue","magenta","orange","green","black","black","black","black")
+> s <- df[,2]; s[40] <- 0
+> plot(rownames(df),s,xlab="year",ylab="numAuth",main="Number of authors",type="n")
+> for (k in 1:10) points(rownames(df),df[,k],col=b[k],type="l")
+> for (k in 1:10) text(1998,df[20,k],as.character(k-1),cex=0.7)
 ```
+[[https://github.com/bavla/SocNet/blob/master/pics/numAuth2.png|alt=Number of authors]]
