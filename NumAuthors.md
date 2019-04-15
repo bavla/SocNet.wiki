@@ -365,4 +365,9 @@ for (k in 1:10) text(1998,df[20,k],as.character(k-1),cex=0.7)
 > for (k in 1:10) points(rownames(df),df[,k],col=b[k],type="l")
 > for (k in 1:10) text(1998,df[20,k],as.character(k-1),cex=0.7)
 ```
-[[https://github.com/bavla/SocNet/blob/master/pics/numAuth2.png|alt=Number of authors]]
+[[https://github.com/bavla/SocNet/blob/master/pics/numAuth3.png|alt=Number of authors]]
+
+The number of single author papers droped from 70% to almost 10%. The number of papers authored by a pair of authors is relatively constant around 25%. The numbers of papers authored by 3 and more authors are increasing (3: from 6% to 25%, 4: from 2% to 17%, 5: from 0% to 10%, etc.).
+
+Besides the general trend to higher collaboration the reason could be also the expansion of NA to other disciplines (physics, computer science, neuro science, biology, chemistry, etc.) with different writing cultures.
+ 
