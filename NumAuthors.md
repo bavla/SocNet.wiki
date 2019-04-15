@@ -290,6 +290,7 @@ or convereted to percentages
 ```
 To visualize this we use the following R code:
 ```
+df <- as.data.frame(f)
 s <- df[,1]; s[40] <- 1
 plot(rownames(df),s,xlab="year",ylab="numAuth",main="Number of authors",type="n")
 s <- 0
@@ -357,5 +358,5 @@ for (k in 1:10) text(1998,df[20,k],as.character(k-1),cex=0.7)
 2016 0.06 14.67 25.69 24.66 16.94  8.94 4.62 1.95 0.88 1.59
 2017 0.07 13.91 25.49 24.85 15.75 10.03 4.72 2.29 1.01 1.88
 2018 0.00 12.22 22.99 23.95 17.99 10.31 5.61 2.94 1.64 2.33
-
+> df <- as.data.frame(f)
 ```
