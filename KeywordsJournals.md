@@ -99,6 +99,20 @@ Fuse vectors
 
 Vector - Info - we can see the labels (most important keywords for certain island)
 
-### LECT NOTES COMPUT SC [577]
-### PHYSICA A [212] 
+### Selected journals
+```
+LECT NOTES COMPUT SC - 577 
+SOC NETWORKS - 51 
+COMPUT HUM BEHAV
+PLOS ONE - 3339
+SOC SCI MED
+PHYSICA A - 212
+PHYS REV E
+SOC NETW ANAL MIN
+SCIENTOMETRICS
+AM J SOCIOL - 23 
+J MATH SOCIOL
+ANIM BEHAV - 1085
+ACAD MANAGE J
+```
 
