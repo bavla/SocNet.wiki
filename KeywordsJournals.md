@@ -33,7 +33,7 @@ Average Degree = 29.99356742
 ```
 ## Choosen journals 
 ### Social Networks [51]
-Partition - Create identity partition 
+Partition - Create identity partition [8943]
 Partition - Binarize Partition 
 ```
 ==============================================================================
@@ -98,4 +98,7 @@ Extracted vector
 Fuse vectors
 
 Vector - Info - we can see the labels (most important keywords for certain island)
+
+### LECT NOTES COMPUT SC [577]
+### PHYSICA A [212] 
 
