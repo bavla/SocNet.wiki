@@ -31,7 +31,7 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00213967
 Average Degree = 29.99356742
 ```
-## Choosen journals 
+## Chosen journals 
 ### Social Networks [51]
 Partition - Create identity partition [8943]
 Partition - Binarize Partition 
