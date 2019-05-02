@@ -11,6 +11,8 @@
   * [[Bounded citation network|Bound]]
   * [[Reduced networks|Reduce]]
   * [[Coauthorship networks|Coauthor]]
+  * [[Keywords for authors|CoauthKeys]]
+  * [[Keywords for journals|KeywordsJournals]]
   * [[Citations among authors|CiteA]]  
   * [[Jaccard|Jaccard]]
   * [[To do|ToDo]]
