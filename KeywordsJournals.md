@@ -1,15 +1,15 @@
-# Keywords for journals 
+# Keywords for journals    
 
-We are working with reduced networks    
-nJWr x nWKr = JK
+We are working with reduced networks       
+nJWr x nWKr = JK     
 
-WJsr: Rows=70792, Cols=8943
-WKr: Rows=70792, Cols=32409
-Normalized both with norm2.mcr (choose number of rows = 70792)   
-Transposed nWJsr - as 1st
-nWK - as 2nd
-Multiply
-JK
+WJsr: Rows=70792, Cols=8943      
+WKr: Rows=70792, Cols=32409      
+Normalized both with norm2.mcr (choose number of rows = 70792)       
+Transposed nWJsr - as 1st     
+nWK - as 2nd     
+Multiply    
+JK     
 ```
 ==============================================================================
 Info on 2-Mode Network 18. JK_Multiplying N17 * N16 [2-Mode] (41352)
@@ -33,8 +33,8 @@ Average Degree = 29.99356742
 ```
 ## Chosen journals 
 ### Social Networks [51]
-Partition - Create identity partition [8943]
-Partition - Binarize Partition 
+Partition - Create identity partition [8943]    
+Partition - Binarize Partition      
 ```
 ==============================================================================
 19. Binarized C18 [51] (41352)
@@ -52,10 +52,10 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum     41352  100.0000
 ```
-Constant partiton: 32409 with 1 (as JK 2-Mode Network: Rows=8943, Cols=32409)
-Binarize - 1st
-Constant - 2nd
-Fuse patitions
+Constant partiton: 32409 with 1 (as JK 2-Mode Network: Rows=8943, Cols=32409)    
+Binarize - 1st    
+Constant - 2nd    
+Fuse patitions     
 ```
 ==============================================================================
 25. Fusion of C24 and C20 (41352)
@@ -74,9 +74,9 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum     41352  100.0000
 ```
-Select JK network
-Operations - Extract 1-*
-this network should be used later
+Select JK network    
+Operations - Extract 1-*     
+this network should be used later     
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
@@ -85,21 +85,21 @@ this network should be used later
  ----------------------------------------------------------------
        Sum     32410  100.0000
 ```
-Compute WEIGHTED indegree vector. 
-We need to Extract the K part:
-Input WEIGHTED degree vector
-Partition
-Vecor+Partition - Extract SubVector (take out) 2
+Compute WEIGHTED indegree vector    
+We need to Extract the K part:    
+Input WEIGHTED degree vector    
+Partition    
+Vecor+Partition - Extract SubVector (take out) 2    
 
-To get labels we need to complete this with vector:
-Constant vector of 0 of set J (size of cluster that we search for)
-Constant vector
-Extracted vector
-Fuse vectors
+To get labels we need to complete this with vector:    
+Constant vector of 0 of set J (size of cluster that we search for)    
+Constant vector    
+Extracted vector    
+Fuse vectors   
 
-Vector - Info - we can see the labels (most important keywords for certain island)
+Vector - Info - we can see the labels (most important keywords for certain island)    
 
-### Selected journals
+### Selected journals   
 ```
 LECT NOTES COMPUT SC - 577 
 SOC NETWORKS - 51 
