@@ -500,6 +500,28 @@ KK_Main Island
 other represenet phrases - list most frquent    
 KK_Pairs   
 
+## Distribution of keywords in Works 
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/September 2018/Sept 14/Sn17new")
 
+#density 
+d <- read.csv("./WKr_Indegree.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+x <- as.numeric(names(t))
+plot(x,t,log="xy",pch=16,cex=0.75,main="SN17 cite input degrees / logs")
 
+#complementary 
+len <- length(t)
+z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+> plot(x,z,log="xy",pch=16,cex=0.75,xlab='deg',ylab='num', main="SN17 citation indegrees cumulative / logs")
+```
+File WK_Indeg1.pdf      
+
+Tried to fit to power-law, but we realized that the distributin does not fit it. 
+```
+source("http://tuvalu.santafe.edu/~aaronc/powerlaws/plfit.r")
+install.packages("poweRlaw")
+install.packages("R.mathlab")
+library(poweRlaw)
+```
 
