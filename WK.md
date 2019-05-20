@@ -524,4 +524,5 @@ install.packages("poweRlaw")
 install.packages("R.mathlab")
 library(poweRlaw)
 ```
-
+More information on power-law: https://github.com/bavla/SocNet/wiki/Cite 
+I tried to work in R Studio, the packages did not work well for the the version 3.5.1. Then I moved to R version 3.0.6.
