@@ -389,3 +389,25 @@ Sum (all values):                        48.1875
 --------------------------------------------------------
 Sum (all values):                       371.7399
 ```
+
+### Keywords for authors in paper on Keywords
+Trace: SNA Vlado Batagelj\Final\September 2018\WA new analysis     
+
+- Simple islands for selected authors - network Ct'_Simple islands_selected clusters (70 nodes) - its not what we need for this article, its for the one on Authors       
+- Ct'_Simple islands 1-74 (1037 nodes) - network and clustering - largest islands 1-74    
+
+I took:   
+- Ct'
+- Ct'_Simple islands    
+
+```
+\texttt{BARABASI\_A}  207    13434
+\texttt{BORGATTI\_S}   31   13957  
+\texttt{SNIJDERS\_T}  606    13920
+\texttt{CHRISTAKIS\_K} 1522   14038
+\texttt{SKVORETZ\_J}  3532     14156
+\texttt{WASSERMAN\_S} 105    14165
+\texttt{PATTISON\_P}  2814    14235
+\texttt{VALENTE\_T}  529      14233
+\texttt{DOREIAN\_P}  1911      14187
+```
