@@ -43,7 +43,7 @@ Binaraze partition
        Sum   1297133  100.0000
 ```
 ## Boundary problem  
-Vector - Indegree
+Partition - Indegree
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
@@ -56,6 +56,8 @@ Vector - Indegree
          6     11627    0.8964   1247468   96.1712 KULIK_J(1993)16:45
 ```
 Treshhold = 2 
+Vector - Indegree    
+Vector - Make Partition - by intervals    
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
