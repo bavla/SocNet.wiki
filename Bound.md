@@ -74,9 +74,9 @@ Vector - Make Partition - by intervals
  ----------------------------------------------------------------
        Sum   1297133  100.0000
 ```
-Partition of ANONYM    
-Partition of Indegree
-Partitions - Min
+Partition of ANONYM     
+Partition of Indegree      
+Partitions - Min      
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
