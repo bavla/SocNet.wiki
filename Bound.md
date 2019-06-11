@@ -57,7 +57,8 @@ Partition - Indegree
 ```
 Treshhold = 2    
 Vector - Indegree       
-Vector - Make Partition - by intervals       
+Vector - Make Partition - by intervals     
+(or Partition - Binarize Partition - [3-*])      
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
@@ -74,9 +75,9 @@ Vector - Make Partition - by intervals
  ----------------------------------------------------------------
        Sum   1297133  100.0000
 ```
-Partition of ANONYM     
+Partition DC     
 Partition of Indegree      
-Partitions - Min      
+Partitions - Max   
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
@@ -85,6 +86,7 @@ Partitions - Min
  ----------------------------------------------------------------
        Sum   1297133  100.0000
 ```
+Remove ANONYM   
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
