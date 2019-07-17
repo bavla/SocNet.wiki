@@ -1,4 +1,4 @@
-## Adding time to WA network
+## Adding time to WK network
 These commands are stored in the file MakeTimeWK.py.  
 Be sure that file is saved without BOM, and does not have [] (replace them).        
 Report
