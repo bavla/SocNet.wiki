@@ -1,6 +1,22 @@
 # How to
 
-`start.py`
+Open Python (3.6 or 3.7) - IDLE file.  
+```
+Python 3.7.0 (v3.7.0:1bf9cc5093, Jun 27 2018, 04:59:51) [MSC v.1914 64 bit (AMD64)] on win32
+Type "copyright", "credits" or "license()" for more information.
+>>> 
+```
+Then File -- Open -- choose `start.py`
+```
+==== RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Green IT\WK\start.py ====
+>>> 
+```
+Then File -- Open -- choose `MakeTimeWK.py` (or other)
+```
+== RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Green IT\WK\MakeTimeWK.py ==
+started:  Thu Jul 18 12:06:28 2019 
+```
+The codes are: 
 ```
 gdir = 'c:/users/batagelj/work/python/graph/Nets'
 wdir = "C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/work"
@@ -11,7 +27,6 @@ sys.path = [gdir]+sys.path; os.chdir(wdir)
 from TQ import *
 from Nets import Network as N
 ```
-
 ```
 net = ddir+"/WAcum.json"
 net
