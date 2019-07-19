@@ -548,3 +548,63 @@ Choose **TF** and **IDF**, multiply = **TF-IDF**
 --------------------------------------------------------
 Sum (all values):                        18.6443
 ```
+### TF-IDF for LNCS 
+```
+577. #LECT NOTES COMPUT SC
+```
+```==============================================================================
+48. Input Degree Partition of N21 (30434)
+==============================================================================
+Dimension: 30434
+The lowest value:     0
+The highest value: 3528
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     26905   88.4044     26905   88.4044 lymphatic
+         1      3528   11.5923     30433   99.9967 life
+      3528         1    0.0033     30434  100.0000 #LECT NOTES COMPUT SC
+ ----------------------------------------------------------------
+       Sum     30434  100.0000
+```
+TF-IDF 
+```
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        74                      0.1464   graph
+         2        26                      0.1407   base
+         3        73                      0.1218   user
+         4      2188                      0.1172   privacy
+         5       126                      0.1038   web
+         6       685                      0.1016   online
+         7        22                      0.0995   network
+         8        70                      0.0994   datum
+         9       122                      0.0934   information
+        10        23                      0.0902   model
+        11       128                      0.0888   analysis
+        12       133                      0.0867   algorithm
+        13      2298                      0.0777   detection
+        14       834                      0.0735   recommendation
+        15         9                      0.0713   community
+        16        17                      0.0710   social
+        17      1050                      0.0696   semantic
+        18      1116                      0.0690   learn
+        19      1670                      0.0679   mining
+        20        87                      0.0654   use
+        21       289                      0.0630   mobile
+        22       904                      0.0624   trust
+        23       125                      0.0623   collaborative
+        24       593                      0.0592   visualization
+        25        71                      0.0586   application
+        26        88                      0.0575   service
+        27       549                      0.0561   search
+        28        75                      0.0560   query
+        29      9125                      0.0554   twitter
+        30        62                      0.0553   design
+--------------------------------------------------------
+Sum (all values):                        19.5058
+```
