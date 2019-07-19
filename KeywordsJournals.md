@@ -709,3 +709,16 @@ Sum (all values):                        14.8126
 Sum (all values):                        13.7681
 ```
 
+### TF-IDF for American Journal of Sociology 
+```
+23. #AM J SOCIOL
+```
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     29690   97.5554     29690   97.5554 lymphatic
+         1       743    2.4413     30433   99.9967 life
+       743         1    0.0033     30434  100.0000 #AM J SOCIOL
+ ----------------------------------------------------------------
+       Sum     30434  100.0000
+```
