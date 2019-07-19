@@ -116,3 +116,103 @@ ANIM BEHAV - 1085
 ACAD MANAGE J
 ```
 
+# TF-IDF Index
+
+Networks `WKwr.net` and `WJswr.net`   
+
+`WKwr.net`:
+```
+==============================================================================
+Info on 2-Mode Network 2. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Obtained networks\Reduced nets\WKwr.net [2-Mode] (103201)
+==============================================================================
+Number of vertices (n): 103201
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1        1167655              0
+Number of lines with value#1             11              0
+----------------------------------------------------------
+Total number of lines               1167666              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=70792, Cols=32409
+Density [2-Mode] = 0.00050894
+Average Degree = 22.62896677
+```
+It turned out the file is not simplified, we changed: 
+```
+==============================================================================
+Setting all Line Values to 1
+==============================================================================
+ Time spent:  0:00:00
+
+==============================================================================
+Info on 2-Mode Network 3. All line values of N2 set to 1 (103201)
+==============================================================================
+Number of vertices (n): 103201
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines               1167666              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=70792, Cols=32409
+Density [2-Mode] = 0.00050894
+Average Degree = 22.62896677
+```
+All degree partition shows there is 1 not connected node: 
+```
+==============================================================================
+1. All Degree Partition of N3 (103201)
+==============================================================================
+Dimension: 103201
+The lowest value:      0
+The highest value: 51332
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0         1    0.0010         1    0.0010 HARARY_F(1981)3:29
+```
+
+`WJswr`:     
+```
+==============================================================================
+Info on 2-Mode Network 1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Obtained networks\Reduced nets\WJswr.net [2-Mode] (79735)
+==============================================================================
+Number of vertices (n): 79735
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 61741              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=70792, Cols=8943
+Density [2-Mode] = 0.00009752
+Average Degree = 1.54865492
+```
+All degree partition shows there are some not connected nodes: 
+```
+==============================================================================
+2. All Degree Partition of N1 (79735)
+==============================================================================
+Dimension: 79735
+The lowest value:     0
+The highest value: 2009
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      9426   11.8217      9426   11.8217 STRAUSS_A(1998):
+```
