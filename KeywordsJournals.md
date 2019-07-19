@@ -403,8 +403,8 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum     30434  100.0000
 ```
-Create vector -- Constant Vecor: 
-Dimetion 30434, constant 2842 
+Create vector -- Constant Vecor:    
+Dimetion 30433, constant 2842 
 
 Choose:    
 Weighted Indegree 
@@ -608,3 +608,104 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                        19.5058
 ```
+### TF-IDF for PHYSICA A
+```
+212. PHYSICA A
+```
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     28916   95.0122     28916   95.0122 life
+         1      1517    4.9846     30433   99.9967 support
+      1517         1    0.0033     30434  100.0000 PHYSICA A
+ ----------------------------------------------------------------
+       Sum     30434  100.0000
+```
+TF-IDF Physica A
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        61                      0.3674   complex
+         2       291                      0.2318   dynamics
+         3        23                      0.1761   model
+         4       130                      0.1659   spread
+         5      5804                      0.1208   rumor
+         6        51                      0.1126   evolution
+         7       240                      0.1114   world
+         8       143                      0.1099   epidemic
+         9        92                      0.1084   structure
+        10       146                      0.1071   free
+        11         9                      0.0978   community
+        12       312                      0.0966   small
+        13      2369                      0.0931   node
+        14      2298                      0.0913   detection
+        15        26                      0.0881   base
+        16       145                      0.0871   scale
+        17       527                      0.0849   diffusion
+        18      1293                      0.0844   opinion
+        19      1019                      0.0824   game
+        20        22                      0.0806   network
+        21      3285                      0.0754   propagation
+        22        74                      0.0741   graph
+        23        24                      0.0712   agent
+        24      5365                      0.0701   sir
+        25       133                      0.0700   algorithm
+        26      9469                      0.0655   spreader
+        27       647                      0.0641   evolutionary
+        28       147                      0.0640   emergence
+        29       122                      0.0612   information
+        30       618                      0.0602   distribution
+--------------------------------------------------------
+Sum (all values):                        14.8126
+```
+
+### TF-IDF for PLOS ONE 
+```
+3339. PLOS ONE
+```
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     27523   90.4350     27523   90.4350 lymphatic
+         1      2910    9.5617     30433   99.9967 life
+      2910         1    0.0033     30434  100.0000 PLOS ONE
+ ----------------------------------------------------------------
+       Sum     30434  100.0000
+```
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       291                      0.0841   dynamics
+         2        61                      0.0732   complex
+         3       317                      0.0670   behavior
+         4       504                      0.0667   population
+         5       130                      0.0547   spread
+         6        10                      0.0538   disease
+         7        51                      0.0510   evolution
+         8        14                      0.0490   health
+         9        82                      0.0488   human
+        10       140                      0.0482   pattern
+        11       329                      0.0472   risk
+        12        22                      0.0471   network
+        13       145                      0.0469   scale
+        14        23                      0.0468   model
+        15       922                      0.0461   cooperation
+        16       139                      0.0445   transmission
+        17        95                      0.0414   hiv
+        18       147                      0.0402   emergence
+        19       143                      0.0397   epidemic
+        20        92                      0.0390   structure
+        21         9                      0.0359   community
+        22       332                      0.0356   infection
+        23       919                      0.0348   size
+        24       785                      0.0342   sex
+        25       138                      0.0331   influenza
+        26       188                      0.0330   adult
+        27       142                      0.0311   infectious
+        28       406                      0.0308   individual
+        29       128                      0.0307   analysis
+        30      1019                      0.0304   game
+--------------------------------------------------------
+Sum (all values):                        13.7681
+```
+
