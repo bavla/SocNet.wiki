@@ -444,4 +444,18 @@ log of Devide 1) / 2)
 
 1) 8943 journals 
 
-2) 
+2) `JK` - Indegree partition    
+```
+==============================================================================
+17. Input Degree Partition of N6 (41352)
+==============================================================================
+Dimension: 41352
+The lowest value:     0
+The highest value: 7435
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      1976    4.7785      1976    4.7785 degraded
+```
