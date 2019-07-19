@@ -259,6 +259,29 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
          0      1976    4.7785      1976    4.7785 degraded
 ```
+We removed all the nodes with 0 values: 
+```
+==============================================================================
+Info on 2-Mode Network 14. JKcleaned (39376)
+==============================================================================
+Number of vertices (n): 39376
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0         486636
+Number of lines with value#1              0         133511
+----------------------------------------------------------
+Total number of lines                     0         620147
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=8943, Cols=30433
+Density [2-Mode] = 0.00227859
+Average Degree = 31.49873019
+
+```
 
 ## TF 
 
@@ -290,15 +313,14 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum      8943  100.0000
 ```
-Constant partiton: 32409 with 1 (as JK 2-Mode Network: Rows=8943, Cols=32409)
+Constant partiton: 30433 with 1 (as JK 2-Mode Network: Rows=8943, Cols=30433)
 Binarize - 1st
 Constant - 2nd
 Fuse patitions
-```
+```==============================================================================
+25. Fusion of C10 and C24 (39376)
 ==============================================================================
-12. Fusion of C10 and C11 (41352)
-==============================================================================
-Dimension: 41352
+Dimension: 39376
 The lowest value:  0
 The highest value: 2
 
@@ -306,20 +328,20 @@ Frequency distribution of cluster values:
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
-         0      8942   21.6241      8942   21.6241         1
-         1         1    0.0024      8943   21.6265        51
-         2     32409   78.3735     41352  100.0000      8944
+         0      8942   22.7093      8942   22.7093 ACTA TROP
+         1         1    0.0025      8943   22.7118 #SOC NETWORKS
+         2     30433   77.2882     39376  100.0000 life
  ----------------------------------------------------------------
-       Sum     41352  100.0000
+       Sum     39376  100.0000
 ```
 Select JK network
 Operations - Extract 1-*
 `SOC NETWORKS Keyw`
 ```
 ==============================================================================
-Info on 2-Mode Network 9. Extracting N6 according to C12 [1-*] (32410)
+Info on 2-Mode Network 15. SN_keyw (30434)
 ==============================================================================
-Number of vertices (n): 32410
+Number of vertices (n): 30434
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
@@ -332,19 +354,17 @@ Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 
-2-Mode Network: Rows=1, Cols=32409
-Density [2-Mode] = 0.08769169
-Average Degree = 0.17537797
+2-Mode Network: Rows=1, Cols=30433
+Density [2-Mode] = 0.09338547
+Average Degree = 0.18676480
 ```
 Weighted Input Degree
 Partition into 2 modes 
-Operations -- Vector + Partition - Extract 2 
-Operations -- Networks + Partition - Extract 2 
 ```
 ==============================================================================
-13. Extracting from C12 vertices determined by C12 [1-*] (32410)
+33. 2-Mode partition of N15 (30434)
 ==============================================================================
-Dimension: 32410
+Dimension: 30434
 The lowest value:  1
 The highest value: 2
 
@@ -352,21 +372,24 @@ Frequency distribution of cluster values:
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
-         1         1    0.0031         1    0.0031 #SOC NETWORKS
-         2     32409   99.9969     32410  100.0000 life
+         1         1    0.0033         1    0.0033 #SOC NETWORKS
+         2     30433   99.9967     30434  100.0000 life
  ----------------------------------------------------------------
-       Sum     32410  100.0000
+       Sum     30434  100.0000
 ```
-**Vector** to be used later 
+Operations -- Vector + Partition - Extract 2 
+Operations -- Networks + Partition - Extract 2 
+
+Get **Vector** to be used later 
 
 2) 
-`SOC NETWORKS Keyw`
+`SN_keyw`
 Create Indegree partition 
 ```
 ==============================================================================
-16. Input Degree Partition of N9 (32410)
+34. Input Degree Partition of N15 (30434)
 ==============================================================================
-Dimension: 32410
+Dimension: 30434
 The lowest value:     0
 The highest value: 2842
 
@@ -374,14 +397,14 @@ Frequency distribution of cluster values:
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
-         0     29567   91.2280     29567   91.2280 lymphatic
-         1      2842    8.7689     32409   99.9969 life
-      2842         1    0.0031     32410  100.0000 #SOC NETWORKS
+         0     27591   90.6585     27591   90.6585 lymphatic
+         1      2842    9.3382     30433   99.9967 life
+      2842         1    0.0033     30434  100.0000 #SOC NETWORKS
  ----------------------------------------------------------------
-       Sum     32410  100.0000
+       Sum     30434  100.0000
 ```
 Create vector -- Constant Vecor: 
-Dimetion 32409, constant 2842 
+Dimetion 30434, constant 2842 
 
 Choose:    
 Weighted Indegree 
@@ -389,9 +412,9 @@ Constant Vector
 Vectors - Divide = **TF index**  
 ```
 ==============================================================================
-6. Divide V4 by V5 (32409)
+12. TF (30433)
 ==============================================================================
-Dimension: 32409
+Dimension: 30433
 The lowest value:                         0.0000
 The highest value:                        0.3315
 
@@ -431,9 +454,6 @@ Highest values:
         30      2380                      0.0197   p
 --------------------------------------------------------
 Sum (all values):                         5.8600
-
-Arithmetic mean:                          0.0002
-Standard deviation:                       0.0027
 ```
 
 ## IDF 
@@ -442,23 +462,14 @@ Standard deviation:                       0.0027
 2) N of journals with keyword k in it 
 log of Devide 1) / 2) 
 
+`JKclean`
 
-1.) 8943 journals      
-2.) `JK` - Indegree partition      
+1.
 ```
-==============================================================================
-17. Input Degree Partition of N6 (41352)
-==============================================================================
-Dimension: 41352
-The lowest value:     0
-The highest value: 7435
-
-Frequency distribution of cluster values:
-
-   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
- ----------------------------------------------------------------
-         0      1976    4.7785      1976    4.7785 degraded
+2-Mode Network: Rows=8943, Cols=30433
 ```
+    
+2.) Indegree vector 
 ```
       Rank    Vertex                       Value   Id
 --------------------------------------------------------
@@ -472,4 +483,68 @@ Frequency distribution of cluster values:
          8       122                   2096.0000   information
          9       209                   2076.0000   study
         10        14                   2056.0000   health
+        11       297                   1991.0000   networking
+        12        26                   1960.0000   base
+        13      1092                   1870.0000   media
+        14         6                   1861.0000   support
+        15       302                   1779.0000   communication
+        16       685                   1767.0000   online
+        17       518                   1637.0000   management
+        18       608                   1577.0000   internet
+        19       347                   1542.0000   self
+        20       136                   1513.0000   impact
+        21       387                   1497.0000   research
+        22         1                   1479.0000   life
+        23        70                   1466.0000   datum
+        24       304                   1461.0000   technology
+        25       516                   1418.0000   perspective
+        26        31                   1411.0000   knowledge
+        27       329                   1397.0000   risk
+        28        88                   1369.0000   service
+        29       306                   1361.0000   theory
+        30        39                   1323.0000   performance
+--------------------------------------------------------
+Sum (all values):                    620147.0000
+```
+
+Constant 8943, dimention - 30433     
+Divide Constant by Indegree Vector    
+Vector - Transform - Ln = **ITF index**    
+
+Choose **TF** and **IDF**, multiply = **TF-IDF**
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        74                      0.1389   graph
+         2        23                      0.1375   model
+         3        92                      0.1350   structure
+         4       280                      0.1199   tie
+         5        60                      0.1015   centrality
+         6       396                      0.1002   random
+         7        50                      0.0965   structural
+         8       436                      0.0912   personal
+         9        22                      0.0899   network
+        10       395                      0.0809   exponential
+        11      2380                      0.0808   p
+        12       213                      0.0780   power
+        13      2061                      0.0768   equivalence
+        14       128                      0.0755   analysis
+        15      1160                      0.0740   friendship
+        16      1375                      0.0730   accuracy
+        17       330                      0.0729   exchange
+        18        70                      0.0713   datum
+        19       444                      0.0691   measure
+        20      2598                      0.0682   blockmodel
+        21        55                      0.0678   organization
+        22      9480                      0.0643   asterisk
+        23       291                      0.0629   dynamics
+        24       569                      0.0591   status
+        25      1373                      0.0584   informant
+        26      2305                      0.0573   mode
+        27      1279                      0.0569   generator
+        28      1481                      0.0535   core
+        29       752                      0.0526   markov
+        30       431                      0.0502   effect
+--------------------------------------------------------
+Sum (all values):                        18.6443
 ```
