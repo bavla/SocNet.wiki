@@ -442,6 +442,6 @@ Standard deviation:                       0.0027
 2) N of journals with keyword k in it 
 log of Devide 1) / 2) 
 
-3) 8943 journals 
+1) 8943 journals 
 
-4) 
+2) 
