@@ -442,9 +442,9 @@ Standard deviation:                       0.0027
 2) N of journals with keyword k in it 
 log of Devide 1) / 2) 
 
-1) 8943 journals 
 
-2) `JK` - Indegree partition    
+1.) 8943 journals 
+2.) `JK` - Indegree partition    
 ```
 ==============================================================================
 17. Input Degree Partition of N6 (41352)
