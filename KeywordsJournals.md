@@ -722,3 +722,90 @@ Sum (all values):                        13.7681
  ----------------------------------------------------------------
        Sum     30434  100.0000
 ```
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        23                      0.0739   model
+         2        92                      0.0659   structure
+         3      1160                      0.0588   friendship
+         4       291                      0.0554   dynamics
+         5       280                      0.0552   tie
+         6      1232                      0.0540   segregation
+         7      3430                      0.0534   interracial
+         8        55                      0.0497   organization
+         9       206                      0.0470   action
+        10       544                      0.0445   market
+        11      1760                      0.0435   racial
+        12       330                      0.0420   exchange
+        13        53                      0.0419   industry
+        14        22                      0.0380   network
+        15       117                      0.0374   state
+        16        56                      0.0366   collective
+        17       407                      0.0364   unit
+        18       392                      0.0357   logit
+        19       240                      0.0354   world
+        20       312                      0.0346   small
+        21       276                      0.0338   embeddedness
+        22      1201                      0.0336   race
+        23       213                      0.0335   power
+        24       527                      0.0333   diffusion
+        25      1231                      0.0320   job
+        26      1412                      0.0314   class
+        27       634                      0.0309   culture
+        28      1523                      0.0309   intergroup
+        29        50                      0.0308   structural
+        30       306                      0.0304   theory
+--------------------------------------------------------
+Sum (all values):                         7.7723
+```
+
+### TF-IDF for Animal Behavior 
+```
+1085. #ANIM BEHAV
+```
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     29370   96.5039     29370   96.5039 woman
+         1      1063    3.4928     30433   99.9967 life
+      1063         1    0.0033     30434  100.0000 #ANIM BEHAV
+ ----------------------------------------------------------------
+       Sum     30434  100.0000
+```
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       735                      0.1059   wild
+         2      2676                      0.1033   dominance
+         3      2456                      0.1012   dolphin
+         4       908                      0.0935   animal
+         5      1587                      0.0920   fission
+         6       503                      0.0883   association
+         7      2033                      0.0865   reproductive
+         8      2468                      0.0848   bottle
+         9      2467                      0.0824   nose
+        10      1683                      0.0806   female
+        11       291                      0.0774   dynamics
+        12        92                      0.0755   structure
+        13       317                      0.0742   behavior
+        14       140                      0.0720   pattern
+        15       124                      0.0717   group
+        16       919                      0.0707   size
+        17       925                      0.0692   primate
+        18       504                      0.0688   population
+        19        51                      0.0675   evolution
+        20      1591                      0.0666   fusion
+        21      6232                      0.0597   baboon
+        22      3085                      0.0597   macaque
+        23       406                      0.0563   individual
+        24      1234                      0.0562   behaviour
+        25       542                      0.0531   selection
+        26      1746                      0.0527   tit
+        27       729                      0.0524   male
+        28      2460                      0.0521   bottlenose
+        29      2465                      0.0517   tursiop
+        30      1589                      0.0501   reticula
+--------------------------------------------------------
+Sum (all values):                        12.0405
+```
+
