@@ -98,6 +98,42 @@ Extracted vector
 Fuse vectors   
 
 Vector - Info - we can see the labels (most important keywords for certain island)    
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      8965                     80.4616   network
+         2      8960                     48.9783   social
+         3      8966                     19.4413   model
+         4      9035                     16.7508   structure
+         5      9071                     16.3657   analysis
+         6      9017                     12.5557   graph
+         7      9003                     11.5428   centrality
+         8      9223                      9.6468   tie
+         9      9013                      8.5549   datum
+        10      8993                      8.3412   structural
+        11      9379                      6.7409   personal
+        12      9156                      6.7131   power
+        13      9387                      6.3861   measure
+        14      8952                      5.5022   community
+        15      8998                      5.4449   organization
+        16      9067                      5.3927   group
+        17      9339                      5.3734   random
+        18      9249                      5.1904   theory
+        19      9273                      5.1260   exchange
+        20      9245                      5.0863   communication
+        21     11004                      5.0530   equivalence
+        22     15272                      5.0385   correction
+        23      9234                      5.0248   dynamics
+        24      8949                      4.9305   support
+        25     10103                      4.6783   friendship
+        26      9318                      4.5928   relation
+        27      9374                      4.2890   effect
+        28      9034                      3.9814   role
+        29      9331                      3.9413   note
+        30      9030                      3.8269   use
+--------------------------------------------------------
+Sum (all values):                      1132.1667
+```
 
 ### Selected journals   
 ```
@@ -114,6 +150,196 @@ AM J SOCIOL - 23
 J MATH SOCIOL
 ANIM BEHAV - 1085
 ACAD MANAGE J
+```
+### LNCS 
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        17                    133.7777   social
+         2        22                    127.8566   network
+         3        26                     30.2293   base
+         4       128                     26.2529   analysis
+         5        74                     23.1342   graph
+         6        23                     22.3405   model
+         7       122                     19.9326   information
+         8       685                     19.4907   online
+         9        73                     18.2891   user
+        10       126                     18.0402   web
+        11         9                     17.5844   community
+        12        70                     16.6690   datum
+        13        87                     14.9789   use
+        14      2188                     14.9197   privacy
+        15       133                     11.8789   algorithm
+        16      1116                      9.7610   learn
+        17        79                      9.6820   influence
+        18        88                      9.5126   service
+        19       297                      9.4945   networking
+        20      2298                      9.0722   detection
+        21       904                      8.9043   trust
+        22       834                      8.7554   recommendation
+        23       289                      8.2151   mobile
+        24       549                      8.0529   search
+        25        64                      7.9805   approach
+        26      1092                      7.8424   media
+        27      1050                      7.7627   semantic
+        28      1670                      7.5789   mining
+        29      9125                      7.5489   twitter
+        30        71                      7.3363   application
+--------------------------------------------------------
+Sum (all values):                      1991.5000
+```
+
+### Physica A
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        22                     31.3976   network
+         2        17                     26.2949   social
+         3        61                     16.0265   complex
+         4        23                     14.2695   model
+         5       291                     10.9905   dynamics
+         6         9                      7.8218   community
+         7        92                      5.6892   structure
+         8       130                      5.6236   spread
+         9        26                      5.4035   base
+        10       240                      5.0177   world
+        11       122                      4.2681   information
+        12        51                      4.1653   evolution
+        13       145                      3.9429   scale
+        14       312                      3.8668   small
+        15       685                      3.8318   online
+        16      2298                      3.5402   detection
+        17       128                      3.4912   analysis
+        18       146                      3.3722   free
+        19        74                      3.2738   graph
+        20       143                      3.2399   epidemic
+        21       527                      3.2016   diffusion
+        22      1293                      3.0552   opinion
+        23       317                      3.0089   behavior
+        24        60                      2.7643   centrality
+        25      1019                      2.7129   game
+        26      5804                      2.6598   rumor
+        27       133                      2.6145   algorithm
+        28      2369                      2.3185   node
+        29       431                      2.2702   effect
+        30      3285                      2.2489   propagation
+--------------------------------------------------------
+Sum (all values):                       470.0000
+```
+
+### PLos One 
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        22                     33.6687   network
+         2        17                     28.8837   social
+         3       291                      7.7329   dynamics
+         4       317                      7.3550   behavior
+         5        61                      6.9541   complex
+         6        23                      6.2050   model
+         7         9                      6.0393   community
+         8       128                      5.0104   analysis
+         9        14                      4.5741   health
+        10       504                      4.0371   population
+        11       140                      3.7547   pattern
+        12        87                      3.7441   use
+        13        51                      3.7143   evolution
+        14        92                      3.6934   structure
+        15       122                      3.6774   information
+        16       145                      3.5965   scale
+        17        82                      3.5392   human
+        18       685                      3.5196   online
+        19        26                      3.2497   base
+        20       130                      3.2390   spread
+        21       329                      3.1964   risk
+        22       302                      3.1864   communication
+        23        10                      3.1044   disease
+        24       209                      2.7954   study
+        25       922                      2.7086   cooperation
+        26       240                      2.4118   world
+        27       147                      2.3582   emergence
+        28      9125                      2.2015   twitter
+        29        79                      2.0750   influence
+        30       136                      2.0716   impact
+--------------------------------------------------------
+Sum (all values):                       667.0000
+```
+
+### Americal Journal of Sociology 
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        22                      8.5444   network
+         2        17                      7.7785   social
+         3        23                      3.0574   model
+         4        92                      2.4432   structure
+         5       280                      1.8205   tie
+         6       544                      1.5329   market
+         7       291                      1.2604   dynamics
+         8        55                      1.1914   organization
+         9       213                      1.1189   power
+        10       306                      1.0609   theory
+        11      1160                      1.0159   friendship
+        12       427                      0.9794   family
+        13       330                      0.9614   exchange
+        14       206                      0.9296   action
+        15       317                      0.8719   behavior
+        16       477                      0.8073   weak
+        17        56                      0.8024   collective
+        18      1412                      0.8013   class
+        19       469                      0.7803   strength
+        20         9                      0.7695   community
+        21       240                      0.7671   world
+        22       128                      0.7567   analysis
+        23       634                      0.7160   culture
+        24       117                      0.7036   state
+        25        50                      0.6914   structural
+        26       527                      0.6909   diffusion
+        27        53                      0.6746   industry
+        28       276                      0.6480   embeddedness
+        29       312                      0.5805   small
+        30       407                      0.5781   unit
+--------------------------------------------------------
+Sum (all values):                       132.0000
+
+```
+
+### Animal Behav
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        17                      3.9838   social
+         2        22                      3.6231   network
+         3       317                      2.0308   behavior
+         4       124                      1.4271   group
+         5        92                      1.4138   structure
+         6       291                      1.3927   dynamics
+         7       503                      1.2574   association
+         8       140                      1.2350   pattern
+         9       128                      1.1695   analysis
+        10       504                      1.0874   population
+        11        51                      1.0206   evolution
+        12       908                      0.9795   animal
+        13      2676                      0.9346   dominance
+        14       919                      0.9012   size
+        15      1234                      0.8691   behaviour
+        16      1683                      0.8675   female
+        17       406                      0.8178   individual
+        18        55                      0.8022   organization
+        19       735                      0.7789   wild
+        20       542                      0.7159   selection
+        21      2033                      0.6431   reproductive
+        22       925                      0.6024   primate
+        23      2456                      0.5953   dolphin
+        24      1587                      0.5862   fission
+        25       393                      0.5387   interaction
+        26       139                      0.5360   transmission
+        27      1591                      0.5213   fusion
+        28       604                      0.4950   success
+        29      3085                      0.4761   macaque
+        30       729                      0.4729   male
+--------------------------------------------------------
+Sum (all values):                       107.0000
 ```
 
 # TF-IDF Index
