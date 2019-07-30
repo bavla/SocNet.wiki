@@ -527,7 +527,7 @@ library(poweRlaw)
 More information on power-law: https://github.com/bavla/SocNet/wiki/Cite      
 I tried to work in R Studio, the packages did not work well for the the version 3.5.1. Then I moved to R version 3.0.6.
 
-Final pics for the paper:    
+**Final pics for the paper:**    
 Logarithmic plot with distributions of the number of keywords per paper:    
 ```
 # Distributionof of keywords per works
