@@ -526,3 +526,53 @@ library(poweRlaw)
 ```
 More information on power-law: https://github.com/bavla/SocNet/wiki/Cite      
 I tried to work in R Studio, the packages did not work well for the the version 3.5.1. Then I moved to R version 3.0.6.
+
+Final pics for the paper:    
+Logarithmic plot with distributions of the number of keywords per paper:    
+```
+# Distributionof of keywords per works
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/September 2018/Sept 14/Sn17new")
+options(scipen=999)
+number<-read.table(file="WK_Outdegree1.clu", sep=",", header=FALSE, skip=1)
+t<-table(number)
+head(t)
+
+install.packages("data.table")
+library(data.table)
+DT1 <- data.table(t)
+head(DT1)
+DT1
+
+DT1[, total2 := sum(N)]
+DT1
+DT1[, percen := N/total2]
+
+#####
+DT1_ord <- DT1[, .(N1 = length(unique(number))), by = N]
+DT1_ord
+DT1_ord$total <- DT1_ord$N * DT1_ord$N1
+
+DT1_ord[, total2 := sum(total)]
+DT1_ord[, percen := total/total2]
+DT1_ord
+#######
+
+articles <- as.integer(names(t))
+typeof(articles)
+length(articles)
+x <- articles[2:length(DT1$number)]
+y <- as.vector(DT1$percen[2:length(DT1$percen)])
+
+length(DT1_ord$percen)
+length(DT1_ord$N1)
+
+plot (x,y,log="xy", pch=18, xlab="# of keywords", ylab="density")
+```
+Logarithmic plot with number of keywords used in all works
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/September 2018/Sept 14/Sn17new")
+d <- read.csv("./WKr_Indegree.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+x <- as.numeric(names(t))
+plot(x,t,log="xy",pch=16,cex=0.75,xlab='freq',ylab='# of keywords')
+```
