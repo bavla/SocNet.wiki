@@ -61,10 +61,10 @@ KeyError: 'ANIM BEHAV'
 ```
 ## WJ proportion
 sum indegree    
-L - how naby papers in J in each y     
+L - how many papers in J in each y     
 binarize - this j was active in this y   
 Y - how many j were used in each y    
-Av - single paper n single j    
+Av - single paper in single j    
 
 max value, mult 100      
 Lm - max n (largest) of papers on SN published in a single j per j    
