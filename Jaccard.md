@@ -4,9 +4,9 @@ CiteR
 Play macro BiCon.mcr    
 Number of nodes - 70792  
 
-C = n(WA)T * S * n(WA)
-Jaccard - 0.1 line cut   
-size stays the same, do not delete isolates
+C = n(WA)T * S * n(WA)     
+Jaccard - 0.1 line cut      
+size stays the same, do not delete isolates    
 
 ## 1st try 
 WJsr - norm2 (70792) 
