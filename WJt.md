@@ -34,6 +34,14 @@ for e in WJi.links(): S = TQ.sum(S,WJi.getLink(e,'tq'))
 ```
 Proportion of 1 and 2 (indegree of each journal to papers per year)
 ```
+P = TQ.proportion(wInDeg,S)
+
+Traceback (most recent call last):
+  File "<pyshell#99>", line 1, in <module>
+    P = TQ.proportion(wInDeg,S)
+  File "C:/Nets\TQ.py", line 251, in proportion
+    (sa,fa,va) = TQ.get(A); (sb,fb,vb) = TQ.get(B)
+ValueError: not enough values to unpack (expected 3, got 2)
 ```
 
 ## Done before 
