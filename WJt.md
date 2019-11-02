@@ -1,4 +1,18 @@
 # Adding time to WJ network
+## Done in November 2019 
+Open Python (3.6 or 3.7) - IDLE file.  
+```
+Python 3.7.0 (v3.7.0:1bf9cc5093, Jun 27 2018, 04:59:51) [MSC v.1914 64 bit (AMD64)] on win32
+Type "copyright", "credits" or "license()" for more information.
+>>> 
+```
+Then File -- Open -- choose `start.py` - Run module
+```
+==== RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Green IT\WK\start.py ====
+>>> 
+```
+
+## Done before 
 These commands are stored in the file MakeTimeWJ.py.    
 (!) We use WJsr file - the number of journals was shrunk, but number of works was not. 
 Be sure that file is saved without BOM, and does not have [] (replace them).     
