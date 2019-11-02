@@ -1,14 +1,15 @@
 # Adding time to WJ network
 ## Done in November 2019 
 Open Python (3.6 or 3.7) - IDLE file.  
+'Start.py' -- open, change directories.    
 ```
 Python 3.7.0 (v3.7.0:1bf9cc5093, Jun 27 2018, 04:59:51) [MSC v.1914 64 bit (AMD64)] on win32
 Type "copyright", "credits" or "license()" for more information.
 >>> 
-```
-Then File -- Open -- choose `start.py` - Run module
-```
-==== RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\Green IT\WK\start.py ====
+ RESTART: C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\Temporal analysis\start.py 
+>>> net = wdir+"/WJins.json"
+>>> net
+'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WJ/WJins.json'
 >>> 
 ```
 
