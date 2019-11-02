@@ -13,7 +13,7 @@ Type "copyright", "credits" or "license()" for more information.
 'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WJ/WJins.json'
 >>> 
 ```
-Number of SNA papers published in journal j (each journal) = Journal's indegree
+1) Number of SNA papers published in journal j (each journal) = Journal's indegree
 ```
 WJi = N.loadNetJSON(net)
 J = list(WJi.nodesMode(2))
@@ -24,7 +24,7 @@ wInDeg = [ [WJi._nodes[a][3]['lab'],WJi.TQnetInSum(a)] for a in J ]
 >>> 
 
 ```
-Number of SNA papers per year:
+2) Number of SNA papers per year:
 ```
 S = []     
 for e in WJi.links(): S = TQ.sum(S,WJi.getLink(e,'tq'))
