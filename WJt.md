@@ -124,7 +124,54 @@ For pictures, we make:
 	  
 >>> picture(Ind['#LECT NOTES COMPUT SC'],c="blue")
 ```
-The result is the probability that the random paper will be published in some journal, small amount of papers - large influence of journals. 
+The result is the probability that the random paper will be published in some journal, small amount of papers - large influence of journals.    
+Pictures: 
+```
+>>> picture(Ind['#SOC NETWORKS'],c="blue")	  
+>>> picture(Ind['#LECT NOTES COMPUT SC'],c="blue")	  
+>>> picture(Ind['#SOC NETW ANAL MIN'],c="blue")	  
+>>> picture(Ind['#NETW SCI'],c="blue")	  
+>>> picture(Ind['#J COMPLEX NETWORK'],c="blue")	  
+>>> TQ.TqSummary(Jprop('#AM J SOCIOL'))
+>>> picture(Ind['#AM J SOCIOL'],c="blue")
+>>> picture(Ind['#AM J SOCIOL'],c="blue")	  
+>>> picture(Ind['#AM SOCIOL REV'],c="blue")	  
+>>> TQ.TqSummary(Jprop('#SOC FORCES'))
+>>> picture(Ind['#SOC FORCES'],c="blue")	  
+>>> picture(Ind['#J PERS SOC PSYCHOL'],c="blue")	  
+>>> picture(Ind['#J PERS SOC PSYCHOL'],c="blue")  
+>>> picture(Ind['#ORGAN SCI'],c="blue")	  
+>>> picture(Ind['ACAD MANAGE J'],c="blue")	  
+>>> picture(Ind['#MANAGE SCI'],c="blue")	  
+>>> picture(Ind['#INFORM SCI'],c="blue")	  
+>>> picture(Ind['SCIENTOMETRICS'],c="blue")	  
+>>> picture(Ind['#LECT NOTES COMPUT SC'],c="blue"	  
+>>> picture(Ind['#COMPUT HUM BEHAV'],c="blue")  
+>>> picture(Ind['#PHYSICA A'],c="blue")
+>>> picture(Ind['PHYSICA A'],c="blue")	  
+>>> picture(Ind['PHYS REV E'],c="blue")	  
+>>> picture(Ind['#PHYS REV E'],c="blue")	  
+>>> picture(Ind['SCIENCE'],c="blue")
+>>> picture(Ind['SCIENCE'],c="blue")	  
+>>> picture(Ind['NATURE'],c="blue")	  
+>>> picture(Ind['#P NATL ACAD SCI USA'],c="blue")	  
+>>> picture(Ind['#PLOS ONE'],c="blue")
+>>> picture(Ind['PLOS ONE'],c="blue") 
+>>> picture(Ind['#SOC SCI MED'],c="blue")  
+>>> picture(Ind['#BRIT MED J'],c="blue")  
+>>> picture(Ind['#AM J PSYCHIAT'],c="blue")	  
+>>> picture(Ind['#AM J EPIDEMIOL'],c="blue")	  
+>>> picture(Ind['ADDICTION'],c="blue")	  
+>>> picture(Ind['GERONTOLOGIST'],c="blue")
+>>> picture(Ind['#ANIM BEHAV'],c="blue")	  
+>>> picture(Ind['#J MATH SOCIOL'],c="blue")
+>>> picture(Ind['#P NATL ACAD SCI USA'],c="blue")
+>>> picture(Ind['PLOS ONE'],c="blue")	  
+>>> picture(Ind['PROCD SOC BEHV'],c="blue")
+>>> picture(Ind['#PROCD SOC BEHV'],c="blue")	  
+>>> picture(Ind['#COMM COM INF SCI'],c="blue")
+>>> picture(Ind['COMM COM INF SCI'],c="blue") 
+```
 
 
 ## Done before 
