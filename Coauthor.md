@@ -1538,6 +1538,68 @@ White	709	0
 12806,13297,13417,13514,13687,13909,13978,14006,14096,14142,14151,14170,14219,13177,14209
 ```
 
+## New selection of clusters in Dec 2019 
 
+We decided to extract as the "interesting" the clusters to where the authors from Table on collaborativenness (Co) belong. 
+We work in folder ANR HSE\ANR Projects\SNA Vlado Batagelj\Final\September 2018\WA new analysis\Additional analysis\2019. 
+We made a list of those authors which appeared in largest islands and islands with largest line weights. Then we manually checked the numbers for the authors and their clusters (based on the Network of Simple islands [2,50] = 14,222 nodes)
+```
+47 authors: 
+VALENTE_T	529	14219	
+DUNBAR_R	1592	13297	
+CHRISTAK_N	1522	14024	
+DOREIAN_P	1911	14170	
+CARLEY_K	54	13514	
+BURT_R		86	12954	
+KAZIENKO_P	8378	14006	
+WELLMAN_B	388	13453	
+FALOUTSO_C	6849	13435	
+RAHMAN_M	1103	12921	
+MARTINEZ_M	4006	14115	
+RODRIGUE_J	5218	13114	
+SCHNEIDE_J	160	13772	
+LEYDESDO_L	1019	13993	
+RICE_E		4813	13065	
+BONACICH_P	1479	13177	
+RODRIGUE_M	5024	6539	
+NGUYEN_H	15155	0	
+CROFT_D 	1707	13660	
+MORRIS_M	2934    13469
+CONTRACT_N	5544    13927
+WHITE_H		709	0	
+SKVORETZ_J	3532	14142	
+PENTLAND_A	1577	14148	
+MOODY_J		1190	14096	
+SMITH_A		319	9516	
+MARSDEN_P	519	13965	
+BERKMAN_L	642	13461	
+SMITH_M		1172	7266	
+KRACKHAR_D	705	13978	
+JACKSON_M	36	14181	
+THELWALL_M	3337	14186	
+FRIEDKIN_N	3089	14069	
+SINGH_A		11100	14009	
+WASSERMA_S	105	14151	
+BRANDES_U	3302	12806	
+GONZALEZ_A	2894	6950	
+KLEINBER_J	874	13455	
+FARINE_D	23567	12815	
+BATAGELJ_V	1516	14209	
+BREIGER_R	697	0	
+WILLIAMS_A	4043    7617
+SCOTT_J		962     0 
+MASUDA_N	3819	6397
+FREEMAN_L       89	0
+LAZEGA_E        3095	13687
+FAUST_K		1719	14151
+```
+(5 authors do not belong to clusters)     
+
+The string for extraction is: 
+```
+14219,14209,14186,14181,14170,14151,14148,14142,14115,14096,14069,14024,14009,14006,13993,13978,13965,13927,13772,13687,13660,13514,13469,13461,13455,13453,13435,13297,13177,13114,13065,12954,12921,12815,12806,9516,7617,7266,6950,6539,6397
+```
+We ectracted the subnetwork(s) with 189 nodes 
+Saved as `Ct'_selected islands from Table1` (net + clu) (additional analysis - 2019)  
 
 [[Coauthorship+Keywords|CoauthKeys]]
