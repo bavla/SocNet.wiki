@@ -1050,6 +1050,10 @@ level 12 - 242 nodes
 ```  
 We saved the files for levels 10 and 12. 
 
+### December 2019 
+we decided to look at the level 11 - got 308 nodes. 
+saved as 'Co_LineCut11'
+
 ## Ct' 
 Non-simple islands    
 [2,50] = 13200  
