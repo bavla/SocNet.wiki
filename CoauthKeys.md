@@ -412,3 +412,181 @@ I took:
 \texttt{DOREIAN\_P}  1911      14187
 ```
 We saved files in May2019
+
+## December 2019 
+
+We looked at the keywords for selected general islands (Ct' netw):    
+Wasserman - 12563     
+Dunbar - 12370    
+Newman - 12648    
+
+Results 
+```
+205 WASSERMAN 	cluster 12563 
+58. Fusion of V57 and V56 (32451)
+==============================================================================
+Dimension: 32451
+The lowest value:                         0.0000
+The highest value:                       30.0225
+
+ Highest values: 
+ 
+       Rank    Vertex                       Value   Id
+ --------------------------------------------------------
+          1        64                     30.0225   network
+          2        59                     20.1127   social
+          3        65                      8.6241   model
+          4       170                      7.3574   analysis
+          5       116                      6.0054   graph
+          6       134                      5.5047   structure
+          7       112                      3.1894   datum
+          8        92                      3.0265   structural
+          9      6371                      3.0000   correction
+         10       372                      2.9594   exchange
+         11      2103                      2.7971   equivalence
+         12       438                      2.6809   random
+         13       348                      2.5432   theory
+         14       255                      2.5255   power
+         15       794                      2.5081   markov
+         16        93                      2.4107   evolution
+         17       166                      2.2839   group
+         18      1404                      2.2531   statistical
+         19       527                      2.1939   method
+         20       333                      2.1816   dynamics
+         21      1767                      1.8844   generalized
+         22       427                      1.8226   journal
+         23      2282                      1.8012   regression
+         24       437                      1.7816   exponential
+         25      2640                      1.7772   blockmodel
+         26       434                      1.7639   logit
+         27      1902                      1.7326   balance
+         28      2422                      1.7253   p
+         29       486                      1.6844   measure
+         30       175                      1.6639   algorithm
+         31       788                      1.6584   cluster
+         32       106                      1.6381   approach
+         33      1505                      1.6222   actor
+         34      2423                      1.5873   logistic
+         35       417                      1.5509   relation
+         36      1667                      1.5398   introduction
+         37      1920                      1.5356   bias
+         38      1041                      1.5144   dynamic
+         39      8613                      1.4467   blockmodeling
+         40      1202                      1.4391   friendship
+ --------------------------------------------------------
+Sum (all values):                       371.7399
+```
+```
+DUNBAR cluster 12370 
+
+==============================================================================
+62. Fusion of V61 and V60 (32425)
+==============================================================================
+Dimension: 32425
+The lowest value:                         0.0000
+The highest value:                        3.8037
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        33                      3.8037   social
+         2        38                      3.5974   network
+         3       935                      2.9675   size
+         4        98                      1.4113   human
+         5        67                      1.3099   evolution
+         6       588                      1.1697   brain
+         7       140                      1.1334   group
+         8       941                      0.8999   primate
+         9        22                      0.8423   support
+        10       532                      0.7868   perspective
+        11      2566                      0.7474   constraint
+        12      2376                      0.6928   neocortex
+        13       279                      0.6889   relationship
+        14       318                      0.6129   communication
+        15       563                      0.6010   hypothesis
+        16       663                      0.5676   evolutionary
+        17       333                      0.5519   behavior
+        18       938                      0.5212   cooperation
+        19        68                      0.5143   cognitive
+        20       269                      0.4904   difference
+        21      2128                      0.4731   kinship
+        22      1374                      0.4383   altruism
+        23      1782                      0.4343   bond
+        24        71                      0.4021   organization
+        25      1975                      0.3956   emotional
+        26      1699                      0.3849   female
+        27      2219                      0.3777   closeness
+        28       144                      0.3644   analysis
+        29       422                      0.3575   individual
+        30      6248                      0.3495   baboon
+        31       624                      0.3484   internet
+        32       307                      0.3470   dynamics
+        33       108                      0.3438   structure
+        34       452                      0.3427   personal
+        35      3784                      0.3325   volume
+        36       256                      0.3324   world
+        37        25                      0.3192   community
+        38      1176                      0.3188   friendship
+        39       322                      0.3134   theory
+        40      1359                      0.3013   society
+--------------------------------------------------------
+Sum (all values):                        80.0012
+```
+```
+122 NEWMAN 12648 
+
+==============================================================================
+66. Fusion of V65 and V64 (32422)
+==============================================================================
+Dimension: 32422
+The lowest value:                         0.0000
+The highest value:                       11.2679
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        35                     11.2679   network
+         2        30                      5.0483   social
+         3        74                      4.1315   complex
+         4       253                      3.8041   world
+         5       325                      3.5443   small
+         6        87                      2.6843   graph
+         7       105                      2.5105   structure
+         8       139                      2.4346   web
+         9       621                      2.3104   internet
+        10        36                      2.2362   model
+        11        22                      1.9588   community
+        12      1304                      1.8245   degree
+        13       409                      1.4609   random
+        14       304                      1.3867   dynamics
+        15       141                      1.2844   analysis
+        16        39                      1.1586   base
+        17      2881                      1.0984   sequence
+        18      2498                      1.0296   percolation
+        19       523                      0.9332   collaboration
+        20       698                      0.9187   online
+        21        73                      0.8979   centrality
+        22       568                      0.7353   science
+        23       759                      0.7020   cluster
+        24       391                      0.6880   scientific
+        25       146                      0.6708   algorithm
+        26       172                      0.6657   access
+        27       143                      0.6568   spread
+        28       150                      0.6480   control
+        29      2554                      0.6398   solution
+        30       158                      0.6380   scale
+        31        83                      0.6231   datum
+        32        86                      0.6027   user
+        33       319                      0.5970   theory
+        34       631                      0.5906   distribution
+        35       181                      0.5645   food
+        36       153                      0.5631   pattern
+        37       100                      0.5616   use
+        38       101                      0.5469   service
+        39       276                      0.5332   relationship
+        40        23                      0.5178   disease
+--------------------------------------------------------
+Sum (all values):                       141.1980
+```
