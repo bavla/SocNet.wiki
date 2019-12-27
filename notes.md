@@ -13,6 +13,7 @@
   * [[Coauthorship networks|Coauthor]]
   * [[Keywords for authors|CoauthKeys]]
   * [[Keywords for journals|KeywordsJournals]]
+  * [[Journals for authors|JournalsAuthors]]
   * [[Citations among authors|CiteA]]  
   * [[Jaccard|Jaccard]]
   * [[To do|ToDo]]
