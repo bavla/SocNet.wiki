@@ -1,8 +1,8 @@
 # Number of authors
 
-How is the number of authors changing through years? Are authors becoming more collaborative?
+How is the number of authors changing through the years? Are authors becoming more collaborative?
 
-At `SocNet/2018/Time/WAt` we have the network file `WAsr.net` and the partition file `yearR.clu`. Using Pajek I created the partition to number of authors `numAuth.clu` (first mode class of the outdegree partition of `WAsr.net`)
+At `SocNet/2018/Time/WAt` we have the network file `WAsr.net` and the partition file `yearR.clu`. Using Pajek I created the partition to a number of authors `numAuth.clu` (first mode class of the outdegree partition of `WAsr.net`)
 
 ## Python exercise - skip
 First I tried to get data into Python
@@ -367,7 +367,32 @@ for (k in 1:10) text(1998,df[20,k],as.character(k-1),cex=0.7)
 ```
 [[https://github.com/bavla/SocNet/blob/master/pics/numAuth3.png|alt=Number of authors]]
 
-The number of single author papers droped from 70% to almost 10%. The number of papers authored by a pair of authors is relatively constant around 25%. The numbers of papers authored by 3 and more authors are increasing (3: from 6% to 25%, 4: from 2% to 17%, 5: from 0% to 10%, etc.).
+The number of single-author papers dropped from 70% to almost 10%. The number of papers authored by a pair of authors is relatively constant around 25%. The numbers of papers authored by 3 and more authors are increasing (3: from 6% to 25%, 4: from 2% to 17%, 5: from 0% to 10%, etc.).
 
-Besides the general trend to higher collaboration the reason could be also the expansion of NA to other disciplines (physics, computer science, neuro science, biology, chemistry, etc.) with different writing cultures.
- 
+Besides the general trend to higher collaboration, the reason could be also the expansion of NA to other disciplines (physics, computer science, neuroscience, biology, chemistry, etc.) with different writing cultures.
+
+### Improved picture
+
+```
+> wdir <- "C:/Users/batagelj/Documents/papers/2019/SNA/auth/pics/fig2"
+> setwd(wdir)
+> source("https://raw.githubusercontent.com/bavla/Rnet/master/R/Pajek.R")
+> v1 <- clu2vector("yearR.clu")
+> v2 <- clu2vector("numAuth.clu")
+> ymin <- 1979; ymax <- 2018; nmax <- 9
+> nr <- ymax-ymin+1; nc <- nmax+1; F <- matrix(0,nrow=nr,ncol=nc)
+> rownames(F) <- ymin:ymax; colnames(F) <- 0:nmax
+> n <- length(v1)
+> for(i in 1:n){
++   k <- min(v2[i],nmax)+1; y <- min(max(ymin,v1[i]),ymax)-ymin+1
++   F[y,k] <- F[y,k] + 1
++ }
+> f <- round(F/rowSums(F),3)
+> df <- as.data.frame(f)
+> dump(c('df'),'NumAuth.Rdata')
+> b <- c("black","red","blue","magenta","orange","green","black","black","black","black")
+> s <- df[,2]; s[40] <- 0
+> plot(rownames(df),s,xlab="year",ylab="numAuth",main="Number of authors",type="n")
+> for (k in 1:10) points(rownames(df),df[,k],col=b[k],type="l")
+> for (k in 1:10) text(1978+3*k,df[3*k,k],as.character(k-1),cex=0.7)
+``` 
