@@ -496,26 +496,38 @@ CCo = N.TQmultiply(N2,N1,oneMode=True) #should be called CCn
 ```
 Loops (authors' contribution): 
 ```
->>> A = list(CCo.nodes())
->>> Do = [ CCo.getLink((v,v),'tq') for v in A ]
+A = list(CCo.nodes())
+Do = [ CCo.getLink((v,v),'tq') for v in A ]
 ```
 Indegree (number of works): 
 ```
->>> L = [ [a,CCo._nodes[a][3]['lab'],CCo.TQnetInSum(a)] for a in A ]
+L = [ [a,CCo._nodes[a][3]['lab'],CCo.TQnetInSum(a)] for a in A ]
 ```
 or 
 ```
 Au = list(WAtc.nodesMode(2))
 Ind = [ [a-70792,WAtc._nodes[a][3]['lab'],WAtc.TQnetInDeg(a)] for a in Au ]
 ```
-Pictures: 
-``
-ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
-
+The results are a little different: 
 ```
->>> def picture(i,c="red"):
+>>> L[121]
+[122, 'NEWMAN_M', [(1894, 1999, 0), (1999, 2000, 2.0), (2000, 2001, 6.0), (2001, 2002, 14.999999999999998), (2002, 2003, 24.99999999999999), (2003, 2004, 34.00000000000001), (2004, 2005, 49.00000000000003), (2005, 2006, 56.00000000000005), (2006, 2007, 69.0), (2007, 2008, 72.99999999999999), (2008, 2009, 74.0), (2009, 2010, 76.0), (2010, 2016, 78.99999999999999), (2016, 2019, 80.99999999999999)]]
+>>> Ind[121]
+[122, 'NEWMAN_M', [(1894, 1999, 0), (1999, 2000, 2), (2000, 2001, 6), (2001, 2002, 15), (2002, 2003, 25), (2003, 2004, 34), (2004, 2005, 49), (2005, 2006, 56), (2006, 2007, 69), (2007, 2008, 73), (2008, 2009, 74), (2009, 2010, 76), (2010, 2016, 79), (2016, 2019, 81)]]
+```
+Pictures: 
+```
+ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+```
+```
+def picture(i,c="red"):
     tq = L[i][2]; tit = L[i][1]
     N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+
+ai['LATKIN_C']
+tq = L[514][2]
+TQ.TqSummary(tq)
+TQmax = 130; Tmin = 1970; Tmax = 2019; w = 800; h = 500
 picture(ai['LATKIN_C'],c="red")
 ```
 ```
