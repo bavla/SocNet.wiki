@@ -486,6 +486,7 @@ N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
 ```
 
 ### Temporal cumulative productivity and contribution 
+Network construction: 
 ```
 net = wdir+"/WAcum.json"
 WAtc = N.loadNetJSON(net)
@@ -493,16 +494,20 @@ N1 = WAtc.TQnormal()
 N2 = WAtc.transpose()
 CCo = N.TQmultiply(N2,N1,oneMode=True) #should be called CCn
 ```
+Loops (authors' contribution): 
 ```
 >>> A = list(CCo.nodes())
 >>> Do = [ CCo.getLink((v,v),'tq') for v in A ]
 >>> L = [ [a,CCo._nodes[a][3]['lab'],CCo.TQnetInSum(a)] for a in A ]
 ```
+Indegree (number of works): 
 ```
 Au = list(WAtc.nodesMode(2))
 Ind = [ [a-70792,WAtc._nodes[a][3]['lab'],WAtc.TQnetInDeg(a)] for a in Au ]
-ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
 ```
+Pictures: 
+``
+ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
 ```
 >>> def picture(i,c="red"):
     tq = L[i][2]; tit = L[i][1]
