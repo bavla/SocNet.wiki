@@ -498,9 +498,12 @@ Loops (authors' contribution):
 ```
 >>> A = list(CCo.nodes())
 >>> Do = [ CCo.getLink((v,v),'tq') for v in A ]
->>> L = [ [a,CCo._nodes[a][3]['lab'],CCo.TQnetInSum(a)] for a in A ]
 ```
 Indegree (number of works): 
+```
+>>> L = [ [a,CCo._nodes[a][3]['lab'],CCo.TQnetInSum(a)] for a in A ]
+```
+or 
 ```
 Au = list(WAtc.nodesMode(2))
 Ind = [ [a-70792,WAtc._nodes[a][3]['lab'],WAtc.TQnetInDeg(a)] for a in Au ]
@@ -508,13 +511,16 @@ Ind = [ [a-70792,WAtc._nodes[a][3]['lab'],WAtc.TQnetInDeg(a)] for a in Au ]
 Pictures: 
 ``
 ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+
 ```
 >>> def picture(i,c="red"):
     tq = L[i][2]; tit = L[i][1]
     N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+picture(ai['LATKIN_C'],c="red")
 ```
 ```
 >>> def picture(i,c="red"):
     tq = Do[i]; tit = L[i][1]
     N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+picture(ai['LATKIN_C'],c="red")
 ```
