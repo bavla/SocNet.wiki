@@ -449,4 +449,67 @@ By Col (Proportion)
 >>> picture(ai['CARLEY_K'],c="red")	    
 ```
 
+## Jan 2020 additional
 
+### Redrawing pictures 
+Wang_Y and Zhang_Y 
+```
+net = wdir+"/WAins.json"
+WAi = N.loadNetJSON(net)
+A = list(WAi.nodesMode(2))
+wInDeg = [ [WAi._nodes[a][3]['lab'],WAi.TQnetInSum(a)] for a in A ]
+Tot = [ TQ.total(e[1]) for e in wInDeg ]
+L = [ i for (i,t) in enumerate(Tot) if t > 80 ]
+for i in L: print(i,Tot[i],WAi._nodes[70793+i][3]['lab'])
+```
+From here, I get the IDs of the authors of my interest: 
+```
+2038 410 WANG_Y
+1036 332 ZHANG_Y
+```
+Then:
+```
+wInDeg[2038]
+tq = wInDeg[2038][1]
+TQ.TqSummary(tq)
+TQmax = 80; Tmin = 2005; Tmax = 2019; w = 800; h = 500
+i = 2038; tq = wInDeg[i][1]; tit = wInDeg[i][0]
+N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
+```
+```
+wInDeg[1036]
+tq = wInDeg[1036][1]
+TQ.TqSummary(tq)
+TQmax = 80; Tmin = 2005; Tmax = 2019; w = 800; h = 500
+i = 1036; tq = wInDeg[i][1]; tit = wInDeg[i][0]
+N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
+```
+
+### Temporal cumulative productivity and contribution 
+```
+net = wdir+"/WAcum.json"
+WAtc = N.loadNetJSON(net)
+N1 = WAtc.TQnormal()
+N2 = WAtc.transpose()
+CCo = N.TQmultiply(N2,N1,oneMode=True) #should be called CCn
+```
+```
+>>> A = list(CCo.nodes())
+>>> Do = [ CCo.getLink((v,v),'tq') for v in A ]
+>>> L = [ [a,CCo._nodes[a][3]['lab'],CCo.TQnetInSum(a)] for a in A ]
+```
+```
+Au = list(WAtc.nodesMode(2))
+Ind = [ [a-70792,WAtc._nodes[a][3]['lab'],WAtc.TQnetInDeg(a)] for a in Au ]
+ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+```
+```
+>>> def picture(i,c="red"):
+    tq = L[i][2]; tit = L[i][1]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+```
+```
+>>> def picture(i,c="red"):
+    tq = Do[i]; tit = L[i][1]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+```
