@@ -519,20 +519,31 @@ Pictures:
 ```
 ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
 ```
+Picture for total N of works (Indegree) 
 ```
 def picture(i,c="red"):
     tq = L[i][2]; tit = L[i][1]
     N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
-
-ai['LATKIN_C']
+ai['LATKIN_C'] 
+514
 tq = L[514][2]
-TQ.TqSummary(tq)
+TQ.TqSummary(tq) # shows us summary according to Latkin, but if we write tq = L[i][2] and then make summary it will be larger 
 TQmax = 130; Tmin = 1970; Tmax = 2019; w = 800; h = 500
 picture(ai['LATKIN_C'],c="red")
 ```
+OR, using `Ind`:
+```
+>>> def picture(i,c="red"):
+    tq = Ind[i][2]; tit = L[i][1]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+```
+Picture for authors' contribution (loops): 
 ```
 >>> def picture(i,c="red"):
     tq = Do[i]; tit = L[i][1]
     N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+tq = Do[i]
+TQ.TqSummary(tq)
+TQmax = 100; Tmin = 1970; Tmax = 2019; w = 800; h = 500
 picture(ai['LATKIN_C'],c="red")
 ```
