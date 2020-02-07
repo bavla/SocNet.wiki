@@ -547,3 +547,94 @@ TQ.TqSummary(tq)
 TQmax = 100; Tmin = 1970; Tmax = 2019; w = 800; h = 500
 picture(ai['LATKIN_C'],c="red")
 ```
+## Pictures for the article 
+
+### WA indegree - Number of papers
+```
+>>> net = wdir+"/WAins.json"
+>>> A = list(WAi.nodesMode(2))
+>>> len(A)
+93011
+>>> wInDeg = [ [WAi._nodes[a][3]['lab'],WAi.TQnetInSum(a)] for a in A ]
+>>> Tot = [ TQ.total(e[1]) for e in wInDeg ]
+>>> L = [ i for (i,t) in enumerate(Tot) if t > 80 ]
+
+>>> ai = { WAi._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+>>> def picture(i,c="red"):
+    tq = wInDeg[i][1]; tit = wInDeg[i][0]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+>>> TQmax = 16; Tmin = 1970; Tmax = 2019; w = 800; h = 500
+>>> picture(ai['DOREIAN_P'],c="blue")
+>>> picture(ai['DOREIAN_P'],c="blue")
+>>> picture(ai['LATKIN_C'],c="blue")
+>>> picture(ai['DUNBAR_R'],c="blue")
+>>> picture(ai['NEWMAN_M'],c="blue")
+>>> picture(ai['CHRISTAK_N'],c="blue")
+>>> picture(ai['CARLEY_K'],c="blue")
+>>> picture(ai['BURT_R'],c="blue")
+```
+### Cn - Collaborativenness indices 
+```
+>>> net = wdir+"/WAcum.json"
+>>> WAtc = N.loadNetJSON(net)
+>>> N1 = WAtc.TQnormal()
+>>> N2 = WAtc.transpose()
+>>> CCo = N.TQmultiply(N2,N1,oneMode=True)
+>>> A = list(CCo.nodes())
+>>> Do = [ CCo.getLink((v,v),'tq') for v in A ]
+>>> L = [ [a,CCo._nodes[a][3]['lab'],CCo.TQnetInSum(a)] for a in A ]
+>>> for v in range(20): print (v,L[v][1],Do[v])
+
+>>> Au = list(WAtc.nodesMode(2))
+>>> Ind = [ [a-70792,WAtc._nodes[a][3]['lab'],WAtc.TQnetInDeg(a)] for a in Au ]
+>>> S = [TQ.proportion(Do[a-1],Ind[a-1][2]) for a in A]
+>>> Col = [TQ.sum(TQ.binary(s),TQ.minus(s)) for s in S]
+>>> def takeSecond(elem): return elem[1]
+>>> Tot = [(e[0], TQ.TqMax(e[2])) for e in L ] #maximum value
+>>> Tot.sort(key=takeSecond, reverse=True)
+>>> for i in range(20): print (i, Tot[i][1],CCo._nodes[Tot[i][0]][3]['lab'])
+>>> Tot = [(e[0],Ind[e[0]-1][2][-1][-1]) for e in L ]
+
+>>> ai = { CCo._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+>>> def picture(i,c="red"):
+    tq = Col[i]; tit = L[i][1]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+>>> TQmax = 1.05; Tmin = 1970; Tmax = 2019; w = 800; h = 500
+>>> picture(ai['DOREIAN_P'],c="blue")
+>>> picture(ai['LATKIN_C'],c="blue")
+>>> picture(ai['DUNBAR_R'],c="blue")
+>>> picture(ai['NEWMAN_M'],c="blue")
+>>> picture(ai['CHRISTAK_N'],c="blue")
+>>> picture(ai['CARLEY_K'],c="blue")
+>>> picture(ai['BORGATTI_S'],c="blue")
+>>> picture(ai['SNIJDERS_T'],c="blue")
+```
+### Ct' - Collaboration per year 
+```
+>>> net = wdir+"/WAins.json"
+>>> WAti = N.loadNetJSON(net)
+>>> CCtt = WAti.TQtwo2oneNorm(nType="Newman")
+>>> A = list(CCtt.nodes())
+>>> len(A)
+93011
+>>> L = [ [a,CCtt._nodes[a][3]['lab'],CCtt.TQnetInSum(a)] for a in A ]
+>>> Tot = [(e[0], TQ.total(e[2])) for e in L ]
+>>> Tot.sort(key=takeSecond, reverse=True)
+>>> for i in range(20): print (i, Tot[i][1],CCtt._nodes[Tot[i][0]][3]['lab'])
+>>> ai = { CCtt._nodes[a][3]['lab']:i for i,a in enumerate (A)}
+>>> def picture(i,c="red"):
+    tq = L[i][2]; tit = L[i][1]
+    N.TQshow(tq,cdir,TQmax,Tmin,Tmax,w,h,tit,fill=c)
+
+>>> TQmax = 10; Tmin = 1970; Tmax = 2019; w = 800; h = 500
+>>> picture(121,c="red")
+>>> picture(ai['DOREIAN_P'],c="red")
+>>> picture(ai['LATKIN_C'],c="red")
+>>> picture(ai['VALENTE_T'],c="red")
+>>> picture(ai['DUNBAR_R'],c="red")
+>>> picture(ai['CHRISTAK_N'],c="red")
+>>> picture(ai['CARLEY_K'],c="red")
+>>> picture(ai['BURT_R'],c="red")
+>>> picture(ai['BORGATTI_S'],c="red")
+>>> picture(ai['SNIJDERS_T'],c="red")
+```
