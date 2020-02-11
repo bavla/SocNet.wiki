@@ -1,5 +1,9 @@
 # Combined histogram
+Moscow, February 10-11, 2020
 
+## Computing TQs
+
+We compute TQs in Python and save them in JSON format
 ```
 >>> cdir = "C:/Users/batagelj/test/socnet/test/chart"
 >>> ddir = "C:/Users/batagelj/test/socnet/nets"
@@ -39,3 +43,48 @@
 >>> json.write(JS)
 >>> json.close()
 ```
+## Drawing combined barplot in R
+
+https://www.r-graph-gallery.com/218-basic-barplots-with-ggplot2.html
+
+https://www.r-graph-gallery.com/211-basic-grouped-or-stacked-barplot.html
+
+```
+biHist <- function(author,TQ,first,last,PDF=FALSE,w=6,h=4.2){
+  i <- 1; k <- 1
+  years <- first:last; n <- length(years); value <- rep(0,n) 
+  year <- first; v <- 0; TQ <- rbind(TQ,c(last+1,0,0))
+  while(i<=n){
+    while((year<TQ[i,1])&(year<=last)){
+      value[k] <- v; k <- k+1; year <- year+1}
+    if(year>last) break
+    v <- TQ[i,3]; i <- i+1
+  }
+  names <- as.character(years)
+  fs <- cumsum(value); fr <- fs-value; D <- rbind(value,fr)
+  if(PDF) pdf(paste(author,".pdf",sep=""),width=w,height=h)
+  par(mar=c(6,4,4,4))
+  barplot(height=D, col=c("blue","red"), names.arg=names, 
+    las=2, cex.axis=0.7, cex.names=0.7, space=0, border = NA 
+  )
+  text(5,0.9*max(fr),author)
+  if(PDF) dev.off() 
+}
+```
+## Drawing TQs in R on screen and to PDF file
+```
+> wdir <- "C:/Users/batagelj/test/socnet/test/"
+> setwd(wdir)
+> library(jsonlite)
+> TQs <- fromJSON("C:/Users/batagelj/test/socnet/test/TQs.json", flatten=TRUE)
+> source("https://raw.githubusercontent.com/bavla/Nets/master/source/hist.R")
+> biHist(TQs[[3]][[1]],TQs[[3]][[2]],1990,2018)
+> for(i in 1:4) biHist(TQs[[i]][[1]],TQs[[i]][[2]],1990,2018,TRUE)
+```
+
+## TO DO
+
+Call to R from Python
+
+https://www.r-bloggers.com/integrating-python-and-r-part-ii-executing-r-from-python-and-vice-versa/
+
