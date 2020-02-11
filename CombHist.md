@@ -1,6 +1,6 @@
 # Combined histogram
 
-´´´
+```
 >>> cdir = "C:/Users/batagelj/test/socnet/test/chart"
 >>> ddir = "C:/Users/batagelj/test/socnet/nets"
 >>> wdir = "C:/Users/batagelj/test/socnet/test"
@@ -38,4 +38,4 @@
 >>> json = open("TQs.json","w")
 >>> json.write(JS)
 >>> json.close()
-´´´
+```
