@@ -82,6 +82,12 @@ biHist <- function(author,TQ,first,last,PDF=FALSE,w=6,h=4.2){
 > for(i in 1:4) biHist(TQs[[i]][[1]],TQs[[i]][[2]],1990,2018,TRUE)
 ```
 
+https://github.com/bavla/SocNet/raw/master/pics/Dunbar.png
+
+https://github.com/bavla/SocNet/raw/master/pics/DUNBAR_R.pdf
+
+https://github.com/bavla/SocNet/raw/master/pics/NEWMAN_M.pdf
+
 ## TO DO
 
 Call to R from Python
