@@ -110,7 +110,8 @@ siHist <- function(author,TQ,first,last,instant=TRUE,PDF=FALSE,w=6,h=4.2,col="bl
 > wdir <- "C:/Users/batagelj/test/socnet/test/"
 > setwd(wdir)
 > library(jsonlite)
-> TQs <- fromJSON("https://raw.githubusercontent.com/bavla/Nets/master/data/time/TQs.json",flatten=TRUE)
+> JSON <- "https://raw.githubusercontent.com/bavla/Nets/master/data/time/TQs.json"
+> TQs <- fromJSON(JSON,flatten=TRUE)
 > source("https://raw.githubusercontent.com/bavla/Nets/master/source/hist.R")
 > biHist(TQs[[3]][[1]],TQs[[3]][[2]],1990,2018)
 > for(i in 1:4) biHist(TQs[[i]][[1]],TQs[[i]][[2]],1990,2018,TRUE)
