@@ -125,6 +125,8 @@ siHist <- function(author,TQ,first,last,instant=TRUE,PDF=FALSE,w=6,h=4.2,col="bl
 
 [[https://github.com/bavla/SocNet/raw/master/pics/Dunbar.png]]
 
+[[https://github.com/bavla/SocNet/raw/master/pics/Dunbar2.png]]
+
 https://github.com/bavla/SocNet/raw/master/pics/DUNBAR_R.pdf
 
 https://github.com/bavla/SocNet/raw/master/pics/NEWMAN_M.pdf
