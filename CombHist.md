@@ -117,6 +117,9 @@ siHist <- function(author,TQ,first,last,instant=TRUE,PDF=FALSE,w=6,h=4.2,col="bl
 > for(i in 1:4) biHist(TQs[[i]][[1]],TQs[[i]][[2]],1990,2018,TRUE)
 > siHist(TQs[[3]][[1]],TQs[[3]][[2]],1990,2018,TRUE)
 > siHist(TQs[[3]][[1]],TQs[[3]][[2]],1990,2018,FALSE)
+> biHist(TQs[[3]][[1]],TQs[[3]][[2]],1990,2018,col=c("blue","orange"))
+> biHist(TQs[[4]][[1]],TQs[[4]][[2]],1990,2018,col=c("red","cyan"))
+> biHist(TQs[[4]][[1]],TQs[[4]][[2]],1990,2018,col=c("sienna","olivedrab3"))
 ```
 
 [[https://github.com/bavla/SocNet/raw/master/pics/Dunbar.png]]
@@ -124,6 +127,8 @@ siHist <- function(author,TQ,first,last,instant=TRUE,PDF=FALSE,w=6,h=4.2,col="bl
 https://github.com/bavla/SocNet/raw/master/pics/DUNBAR_R.pdf
 
 https://github.com/bavla/SocNet/raw/master/pics/NEWMAN_M.pdf
+
+http://guianaplants.stir.ac.uk/seminar/materials/colorPaletteCheatsheet.pdf
 
 ## TO DO
 
