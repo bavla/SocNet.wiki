@@ -638,3 +638,55 @@ picture(ai['LATKIN_C'],c="red")
 >>> picture(ai['BORGATTI_S'],c="red")
 >>> picture(ai['SNIJDERS_T'],c="red")
 ```
+
+## Using Python for graphs 
+### Ct' collab net: input to collaboration per year
+```
+net = wdir+"/WAins.json"
+WAti = N.loadNetJSON(net)
+CCtt = WAti.TQtwo2oneNorm(nType="Newman")
+
+A = list(CCtt.nodes())
+L = [ [a,CCtt._nodes[a][3]['lab'],TQ.prodConst(CCtt.TQnetInSum(a), 0.5)] for a in A ]
+```
+Count total:
+```
+Tot = [(e[0], TQ.total(e[2])) for e in L ]
+Tot[121]	   
+(122, 19.016666666666666)
+def takeSecond(elem): return elem[1]
+Tot.sort(key=takeSecond, reverse=True)
+for i in range(20): print (i, Tot[i][1],CCtt._nodes[Tot[i][0]][3]['lab'])
+```
+Write the TQs: 
+```
+K = [514,528, 1591, 121, 1521, 1910, 53, 85, 30, 605]
+TQs1 = [[L[i][1], L[i][2]] for i in K]
+import json
+JS = json.dumps(TQs1)
+js = open("TQs1.json","w")
+js.write(JS)
+js.close()
+```
+
+### Ct collab net: loops 
+```
+CCt = WAti.TQtwo2oneNorm()
+Dt = [ CCt.getLink((v,v),'tq') for v in A ]
+TotD = [ TQ.total(e) for e in Dt ]
+# try this separate
+LD = [ [a,CCt._nodes[a][3]['lab'],TotD[i]] for i,a in enumerate(A) ]
+def takeThird(elem): return elem[2]
+LD.sort(key=takeThird, reverse=True)
+for i in range(20): print (i, LD[i][1], LD[i][2])
+```
+Write TQs:
+```
+Dt = [ [a,CCt._nodes[a][3]['lab'],CCt.getLink((a,a),'tq')] for a in A ]
+K = [514,528, 1591, 121, 1521, 1910, 53, 85, 30, 605]
+TQs2 = [[Dt[i][1], Dt[i][2]] for i in K]
+JS = json.dumps(TQs2)
+js = open("TQs2.json","w")
+js.write(JS)
+js.close()
+```
