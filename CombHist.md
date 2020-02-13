@@ -125,6 +125,7 @@ siHist <- function(H,first,last,instant=TRUE,PDF=FALSE,w=6,h=4.2,
 > biHist(TQs[[4]],1990,2018,col=c("red","cyan"))
 > biHist(TQs[[4]],1990,2018,col=c("sienna","olivedrab3"))
 > biHist(TQs[[4]],1990,2018,col=c("steelblue","khaki2"))
+> biHist(TQs[[4]],1990,2018,ylim=c(0,100))
 ```
 
 [[https://github.com/bavla/SocNet/raw/master/pics/Dunbar.png]]
