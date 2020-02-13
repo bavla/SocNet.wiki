@@ -64,8 +64,8 @@ byYear <- function(TQ,i,ymin,ymax){
   return(value)
 }
 
-biHist <- function(H,first,last,PDF=FALSE,w=6,h=4.2,
-  col=c("blue","red"),cex.axis=0.7,cex.names=0.7){
+biHist <- function(H,first,last,PDF=FALSE,w=6,h=4.2,ylim=NULL,main=NULL,
+  col=c("steelblue","khaki2"),cex.axis=0.7,cex.names=0.7,xpd=FALSE){
   author <- H[[1]]; TQ <- H[[2]]; i <- 1
   while(TQ[i,3]<=0) i <- i+1
   ymin <- min(first,TQ[i,1]); ymax <- max(last,TQ[nrow(TQ),2])   
@@ -79,14 +79,16 @@ biHist <- function(H,first,last,PDF=FALSE,w=6,h=4.2,
   if(PDF) pdf(paste(author,".pdf",sep=""),width=w,height=h)
   par(mar=c(6,4,4,4))
   barplot(height=D, col=col, names.arg=names, las=2, 
-    cex.axis=cex.axis, cex.names=cex.names, space=0, border = NA 
+    cex.axis=cex.axis, cex.names=cex.names, space=0, border = NA,
+    ylim=ylim, main=main, xpd=xpd 
   )
-  text(0,0.9*fs[index[length(index)]],author,pos=4)
+  ylab <- if(is.null(ylim)) fs[index[length(index)]] else ylim[2] 
+  text(0,0.9*ylab,author,pos=4)
   if(PDF) dev.off() 
 }
 
 siHist <- function(H,first,last,instant=TRUE,PDF=FALSE,w=6,h=4.2,
-  col="blue",cex.axis=0.7,cex.names=0.7){
+  col="blue",cex.axis=0.7,cex.names=0.7,ylim=NULL,main=NULL,xpd=FALSE){
   author <- H[[1]]; TQ <- H[[2]]; i <- 1
   while(TQ[i,3]<=0) i <- i+1
   ymin <- min(first,TQ[i,1]); ymax <- max(last,TQ[nrow(TQ),2])   
@@ -98,10 +100,12 @@ siHist <- function(H,first,last,instant=TRUE,PDF=FALSE,w=6,h=4.2,
   if(!instant) D <- cumsum(value)[index] 
   if(PDF) pdf(paste(author,".pdf",sep=""),width=w,height=h)
   par(mar=c(6,4,4,4))
-  barplot(height=D, col=col, names.arg=names, las=2,
-    cex.axis=cex.axis, cex.names=cex.names, space=0, border = NA 
+  barplot(height=D, col=col, names.arg=names, 
+    las=2, cex.axis=cex.axis, cex.names=cex.names, space=0, border = NA,
+    ylim=ylim, main=main, xpd=xpd 
   )
-  text(0,0.9*max(D),author,pos=4)
+  ylab <- if(is.null(ylim)) max(D) else ylim[2] 
+  text(0,0.9*ylab,author,pos=4)
   if(PDF) dev.off() 
 }
 ```
@@ -136,8 +140,9 @@ http://guianaplants.stir.ac.uk/seminar/materials/colorPaletteCheatsheet.pdf
 ## Overlapping histograms
 
 ```
-coHist <- function(H1,H2,first,last,PDF=FALSE,w=6,h=4.2,
-  col=c("purple4","royalblue1","tomato1"),cex.axis=0.7,cex.names=0.7){
+coHist <- function(H1,H2,first,last,PDF=FALSE,w=6,h=4.2,ylim=NULL,
+  main=NULL,col=c("purple4","royalblue1","tomato1"),cex.axis=0.7,
+  cex.names=0.7,xpd=FALSE){
   author1 <- H1[[1]]; TQ1 <- H1[[2]]; author2 <- H2[[1]]; TQ2 <- H2[[2]]
   i <- 1; while(TQ1[i,3]<=0) i <- i+1
   ymin <- min(first,TQ1[i,1]); ymax <- max(last,TQ1[nrow(TQ1),2])
@@ -154,9 +159,11 @@ coHist <- function(H1,H2,first,last,PDF=FALSE,w=6,h=4.2,
   if(PDF) pdf(paste(label,".pdf",sep=""),width=w,height=h)
   par(mar=c(6,4,4,4))
   barplot(height=D, col=col, names.arg=names, las=2,
-    cex.axis=cex.axis, cex.names=cex.names, space=0, border = NA 
+    cex.axis=cex.axis, cex.names=cex.names, space=0, border = NA,
+    ylim=ylim, main=main, xpd=xpd 
   )
-  text(0,0.9*max(value1[index],value2[index]),label,pos=4)
+  ylab <- if(is.null(ylim)) max(value1[index],value2[index]) else ylim[2] 
+  text(0,0.9*ylab,label,pos=4)
   if(PDF) dev.off() 
 }
 ```
