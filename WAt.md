@@ -647,7 +647,7 @@ WAti = N.loadNetJSON(net)
 CCtt = WAti.TQtwo2oneNorm(nType="Newman")
 
 A = list(CCtt.nodes())
-L = [ [a,CCtt._nodes[a][3]['lab'],TQ.prodConst(CCtt.TQnetInSum(a), 0.5)] for a in A ]
+L = [ [a,CCtt._nodes[a][3]['lab'],TQ.prodConst(CCtt.TQnetInSum(a), 0.5)] for a in A ] #divide by 2
 ```
 Count total:
 ```
@@ -672,21 +672,94 @@ js.close()
 ### Ct collab net: loops 
 ```
 CCt = WAti.TQtwo2oneNorm()
-Dt = [ CCt.getLink((v,v),'tq') for v in A ]
-TotD = [ TQ.total(e) for e in Dt ]
-# try this separate
-LD = [ [a,CCt._nodes[a][3]['lab'],TotD[i]] for i,a in enumerate(A) ]
-def takeThird(elem): return elem[2]
-LD.sort(key=takeThird, reverse=True)
-for i in range(20): print (i, LD[i][1], LD[i][2])
+Dt2 = [ [a,CCt._nodes[a][3]['lab'],CCt.getLink((a,a),'tq')] for a in A ]
+Tot2 = [(e[0], TQ.total(e[2])) for e in Dt2 ]
+
+def takeSecond(elem): return elem[1]
+Tot2.sort(key=takeSecond, reverse=True)
+for i in range(20): print (i, Tot2[i][1], CCt._nodes[Tot2[i][0]][3]['lab'])
 ```
 Write TQs:
 ```
-Dt = [ [a,CCt._nodes[a][3]['lab'],CCt.getLink((a,a),'tq')] for a in A ]
 K = [514,528, 1591, 121, 1521, 1910, 53, 85, 30, 605]
 TQs2 = [[Dt[i][1], Dt[i][2]] for i in K]
 JS = json.dumps(TQs2)
 js = open("TQs2.json","w")
 js.write(JS)
 js.close()
+```
+Check in R: 
+```
+JSON1 <- "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/TQs1.json"
+JSON2 <- "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/TQs2.json"
+TQs1 <- fromJSON(JSON1,flatten=TRUE) #with others 
+TQs2 <- fromJSON(JSON2,flatten=TRUE) #single 
+TQs1[[1]]
+TQs2[[1]]
+
+> TQs2[[1]]
+[[1]]
+[1] "LATKIN_C"
+
+[[2]]
+      [,1] [,2]       [,3]
+ [1,] 1994 1995 0.04000000
+ [2,] 1995 1996 0.04818594
+ [3,] 1996 1997 0.19111111
+ [4,] 1997 1998 0.06250000
+ [5,] 1998 1999 0.04000000
+ [6,] 1999 2000 0.12500000
+ [7,] 2000 2001 0.04000000
+ [8,] 2001 2003 0.25000000
+ [9,] 2003 2004 0.45138889
+[10,] 2004 2005 0.23784722
+[11,] 2005 2006 0.41276927
+[12,] 2006 2007 0.62333333
+[13,] 2007 2008 0.58250000
+[14,] 2008 2009 1.00825539
+[15,] 2009 2010 0.26212249
+[16,] 2010 2011 1.49811014
+[17,] 2011 2012 0.70927369
+[18,] 2012 2013 0.62673611
+[19,] 2013 2014 0.93374150
+[20,] 2014 2015 0.32138889
+[21,] 2015 2016 1.64425347
+[22,] 2016 2017 0.35747606
+[23,] 2017 2018 0.37188938
+[24,] 2018 2019 0.06250000
+
+> 
+> TQs1[[1]]
+[[1]]
+[1] "LATKIN_C"
+
+[[2]]
+      [,1] [,2]      [,3]
+ [1,] 1894 1994 0.0000000
+ [2,] 1994 1995 0.2000000
+ [3,] 1995 1996 0.3095238
+ [4,] 1996 1997 0.7333333
+ [5,] 1997 1998 0.2500000
+ [6,] 1998 1999 0.2000000
+ [7,] 1999 2000 0.5000000
+ [8,] 2000 2001 0.2000000
+ [9,] 2001 2002 0.8333333
+[10,] 2002 2003 0.5000000
+[11,] 2003 2004 1.2500000
+[12,] 2004 2005 0.7916667
+[13,] 2005 2006 1.2261905
+[14,] 2006 2007 1.7000000
+[15,] 2007 2008 1.4500000
+[16,] 2008 2009 2.4345238
+[17,] 2009 2010 1.2297980
+[18,] 2010 2011 1.9853535
+[19,] 2011 2012 3.0794012
+[20,] 2012 2013 1.7916667
+[21,] 2013 2014 3.3761905
+[22,] 2014 2015 1.3500000
+[23,] 2015 2016 2.1041667
+[24,] 2016 2017 1.3706349
+[25,] 2017 2018 1.8769231
+[26,] 2018 2019 0.2500000
+> 
 ```
