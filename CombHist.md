@@ -113,14 +113,14 @@ siHist <- function(H,first,last,instant=TRUE,PDF=FALSE,w=6,h=4.2,
 > JSON <- "https://raw.githubusercontent.com/bavla/Nets/master/data/time/TQs.json"
 > TQs <- fromJSON(JSON,flatten=TRUE)
 > source("https://raw.githubusercontent.com/bavla/Nets/master/source/hist.R")
-> biHist(TQs[[3]][[1]],TQs[[3]][[2]],1990,2018)
-> for(i in 1:4) biHist(TQs[[i]][[1]],TQs[[i]][[2]],1990,2018,TRUE)
-> siHist(TQs[[3]][[1]],TQs[[3]][[2]],1990,2018,TRUE)
-> siHist(TQs[[3]][[1]],TQs[[3]][[2]],1990,2018,FALSE)
-> biHist(TQs[[3]][[1]],TQs[[3]][[2]],1990,2018,col=c("blue","orange"))
-> biHist(TQs[[4]][[1]],TQs[[4]][[2]],1990,2018,col=c("red","cyan"))
-> biHist(TQs[[4]][[1]],TQs[[4]][[2]],1990,2018,col=c("sienna","olivedrab3"))
-> biHist(TQs[[4]][[1]],TQs[[4]][[2]],1990,2018,col=c("steelblue","khaki2"))
+> biHist(TQs[[3]],1990,2018)
+> for(i in 1:4) biHist(TQs[[i]],1990,2018,TRUE)
+> siHist(TQs[[3]],1990,2018,TRUE)
+> siHist(TQs[[3]],1990,2018,FALSE)
+> biHist(TQs[[3]],1990,2018,col=c("blue","orange"))
+> biHist(TQs[[4]],1990,2018,col=c("red","cyan"))
+> biHist(TQs[[4]],1990,2018,col=c("sienna","olivedrab3"))
+> biHist(TQs[[4]],1990,2018,col=c("steelblue","khaki2"))
 ```
 
 [[https://github.com/bavla/SocNet/raw/master/pics/Dunbar.png]]
