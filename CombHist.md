@@ -105,7 +105,7 @@ siHist <- function(H,first,last,instant=TRUE,PDF=FALSE,w=6,h=4.2,
   if(PDF) dev.off() 
 }
 ```
-## Drawing TQs in R on screen and to PDF file
+## Drawing TQs in R on the screen and to a PDF file
 ```
 > wdir <- "C:/Users/batagelj/test/socnet/test/"
 > setwd(wdir)
