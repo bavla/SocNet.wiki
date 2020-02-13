@@ -682,7 +682,7 @@ for i in range(20): print (i, Tot2[i][1], CCt._nodes[Tot2[i][0]][3]['lab'])
 Write TQs:
 ```
 K = [514,528, 1591, 121, 1521, 1910, 53, 85, 30, 605]
-TQs2 = [[Dt[i][1], Dt[i][2]] for i in K]
+TQs2 = [[Dt2[i][1], Dt2[i][2]] for i in K]
 JS = json.dumps(TQs2)
 js = open("TQs2.json","w")
 js.write(JS)
@@ -763,3 +763,33 @@ TQs2[[1]]
 [26,] 2018 2019 0.2500000
 > 
 ```
+But if we sum values for Ct' and Ct nets, we do not get the same values as in Table 1 in the paper.     
+That's why I propose to place at the same picture the values for Ct only: input to collaboration with others, and input to the own works. 
+```
+CCt.delLoops()
+L = [ [a,CCt._nodes[a][3]['lab'],TQ.prodConst(CCt.TQnetInSum(a),0.5)] for a in A ] # divide by 2
+TotL = [(e[0], TQ.total(e[2])) for e in L ]
+```
+Check
+```
+>>> Tot2[121] # loops of Ct 
+(122, 38.8213888888889)
+>>> TotL[121] # collaboration with others Ct   
+(122, 11.195277777777777)
+38.8213888888889 + 11.195277777777777 = 50.02
+```
+Write TQs: 
+```
+TQs3 = [[L[i][1], L[i][2]] for i in K]
+JS = json.dumps(TQs3)
+js = open("TQs3.json","w")
+js.write(JS)
+js.close()
+```
+```
+JSON3 <- "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/TQs3.json"
+TQs3 <- fromJSON(JSON3,flatten=TRUE) #Ct with others 
+TQs3[[1]]
+coHist(TQs2[[8]],TQs3[[8]], 1970,2018, PDF = FALSE, w = 6, cex.names=0.7)
+```
+![Burt](https://github.com/bavla/SocNet/blob/master/Rplot01_Burt.png)
