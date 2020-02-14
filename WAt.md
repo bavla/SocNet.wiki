@@ -793,3 +793,23 @@ TQs3[[1]]
 coHist(TQs2[[8]],TQs3[[8]], 1970,2018, PDF = FALSE, w = 6, cex.names=0.7)
 ```
 ![Burt](https://github.com/bavla/SocNet/blob/master/Rplot01_Burt.png)
+
+We decided to make a graph so that it will be sum (total imput) of the authors and the loops (what was contributed each year and what was author's own work) for network Ct. That's why we had to make a sum of TQs2 and TQs3. At first we wanted to do it in R, but then we realized it's not possible, as the time slots were different. Then we made it in Python in the following way. 
+```
+TQs2[1][1]
+TQs3[1][1]
+TQ.sum(TQs2[1][1], TQs3[1][1])
+TQs4 = [[TQs2[k][0], TQ.sum(TQs2[k][1], TQs3[k][1])] for k in range(len(K))]
+JS = json.dumps(TQs4)
+js = open("TQs4.json","w")
+js.write(JS)
+js.close()
+```
+and in R we made pictures: 
+```
+JSON4 <- "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/TQs4.json"
+TQs4 <- fromJSON(JSON4,flatten=TRUE) #Ct sum 
+
+coHist(TQs4[[1]],TQs2[[1]], 1970,2018, PDF = TRUE, w = 6, cex.names=0.7)
+for (i in 1:10) coHist(TQs4[[i]], TQs2[[i]], 1970,2018, PDF = TRUE, w = 6, cex.names=0.45)
+```
