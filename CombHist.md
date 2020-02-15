@@ -137,9 +137,7 @@ siHist <- function(H,first,last,instant=TRUE,lab=NULL,PDF=FALSE,
 > biHist(TQs[[4]],1990,2018,ylim=c(0,100))
 ```
 
-[[https://github.com/bavla/SocNet/raw/master/pics/Dunbar.png]]
-
-[[https://github.com/bavla/SocNet/raw/master/pics/Dunbar2.png]]
+[[https://github.com/bavla/SocNet/raw/master/pics/Dunbar.png]] [[https://github.com/bavla/SocNet/raw/master/pics/Dunbar2.png]]
 
 https://github.com/bavla/SocNet/raw/master/pics/DUNBAR_R.pdf
 
