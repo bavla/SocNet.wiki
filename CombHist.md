@@ -1,5 +1,7 @@
 # Combined histogram
-Moscow, February 10-11, 2020
+Moscow, 10-11, 15 February 2020
+
+[[Manual|https://github.com/bavla/Nets/wiki/hist]]
 
 ## Computing TQs
 
