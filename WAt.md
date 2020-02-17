@@ -830,10 +830,8 @@ Aui = list(WAti.nodesMode(2))
 Indi = [ [a-70792,WAti._nodes[a][3]['lab'],WAti.TQnetInDeg(a)] for a in Aui ]
 
 Self-sufficiency: 
-Si = [TQ.proportion(Doi[a-1],Indi[a-1][2]) for a in Ai]
+Si = [[a, TQ.proportion(Doi[a-1],Indi[a-1][2]) ] for a in Ai]
 Collaborativenness: 
-Coli = [TQ.sum(TQ.binary(s),TQ.minus(s)) for s in Si]
-Add names: 
 Coli = [[CCoi._nodes[a][3]['lab'], TQ.sum(TQ.binary(s),TQ.minus(s))] for a,s in Si]
 Write:
 TQsCi = [Coli[i] for i in K]
