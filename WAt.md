@@ -835,3 +835,11 @@ Collaborativenness:
 Coli = [TQ.sum(TQ.binary(s),TQ.minus(s)) for s in Si]
 Add names: 
 Coli = [[CCoi._nodes[a][3]['lab'], TQ.sum(TQ.binary(s),TQ.minus(s))] for a,s in Si]
+Write:
+TQsCi = [Coli[i] for i in K]
+>>> import json
+>>> JS = json.dumps(TQs)
+>>> json = open("TQs.json","w")
+>>> json.write(JS)
+>>> json.close()
+```
