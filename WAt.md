@@ -815,7 +815,7 @@ for (i in 1:10) coHist(TQs4[[i]], TQs2[[i]], 1970,2018, PDF = TRUE, w = 6, cex.n
 ```
 
 ## Temporal collaborativenness
-Instanteneous network `WAti`.
+Instanteneous network `WAti`
 ```
 WAti = N.loadNetJSON(net)
 N1i = WAti.TQnormal()
@@ -835,9 +835,30 @@ Collaborativenness:
 Coli = [[CCoi._nodes[a][3]['lab'], TQ.sum(TQ.binary(s),TQ.minus(s))] for a,s in Si]
 Write:
 TQsCi = [Coli[i] for i in K]
->>> import json
->>> JS = json.dumps(TQs)
->>> json = open("TQs.json","w")
->>> json.write(JS)
->>> json.close()
+import json
+JS = json.dumps(TQsCi)
+json = open("TQsCi.json","w")
+json.write(JS)
+json.close()
+```
+
+Cumulative network `WAc`
+```
+WAtc = N.loadNetJSON(net)
+N1c = WAtc.TQnormal()
+N2c = WAtc.transpose()
+CCoc = N.TQmultiply(N2c,N1c,oneMode=True)
+Ac = list(CCoc.nodes())
+Doc = [ CCoc.getLink((v,v),'tq') for v in Ac ]
+Auc = list(WAtc.nodesMode(2))
+Indc = [ [a-70792,WAtc._nodes[a][3]['lab'],WAtc.TQnetInDeg(a)] for a in Auc ]
+Sc = [[a, TQ.proportion(Doc[a-1],Indc[a-1][2]) ] for a in Ac]
+Colc = [[CCoc._nodes[a][3]['lab'], TQ.sum(TQ.binary(s),TQ.minus(s))] for a,s in Sc]
+
+TQsCc = [Colc[i] for i in K]
+import json
+JS = json.dumps(TQsCc)
+json = open("TQsCc.json","w")
+json.write(JS)
+json.close()
 ```
