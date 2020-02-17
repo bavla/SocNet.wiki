@@ -813,3 +813,25 @@ TQs4 <- fromJSON(JSON4,flatten=TRUE) #Ct sum
 coHist(TQs4[[1]],TQs2[[1]], 1970,2018, PDF = TRUE, w = 6, cex.names=0.7)
 for (i in 1:10) coHist(TQs4[[i]], TQs2[[i]], 1970,2018, PDF = TRUE, w = 6, cex.names=0.45)
 ```
+
+## Temporal collaborativenness
+Instanteneous network `WAti`.
+```
+WAti = N.loadNetJSON(net)
+N1i = WAti.TQnormal()
+N2i = WAti.transpose()
+CCoi = N.TQmultiply(N2i,N1i,oneMode=True)
+
+Ai = list(CCoi.nodes())
+Doi = [ CCoi.getLink((v,v),'tq') for v in Ai ]
+
+Indgree: 
+Aui = list(WAti.nodesMode(2))
+Indi = [ [a-70792,WAti._nodes[a][3]['lab'],WAti.TQnetInDeg(a)] for a in Aui ]
+
+Self-sufficiency: 
+Si = [TQ.proportion(Doi[a-1],Indi[a-1][2]) for a in Ai]
+Collaborativenness: 
+Coli = [TQ.sum(TQ.binary(s),TQ.minus(s)) for s in Si]
+Add names: 
+Coli = [[CCoi._nodes[a][3]['lab'], TQ.sum(TQ.binary(s),TQ.minus(s))] for a,s in Si]
