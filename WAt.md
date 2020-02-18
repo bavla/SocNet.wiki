@@ -817,6 +817,7 @@ for (i in 1:10) coHist(TQs4[[i]], TQs2[[i]], 1970,2018, PDF = TRUE, w = 6, cex.n
 ## Temporal collaborativenness
 Instanteneous network `WAti`
 ```
+net = wdir+"/WAins.json"
 WAti = N.loadNetJSON(net)
 N1i = WAti.TQnormal()
 N2i = WAti.transpose()
@@ -844,6 +845,7 @@ json.close()
 
 Cumulative network `WAc`
 ```
+net = wdir+"/WAcum.json"
 WAtc = N.loadNetJSON(net)
 N1c = WAtc.TQnormal()
 N2c = WAtc.transpose()
@@ -855,6 +857,7 @@ Indc = [ [a-70792,WAtc._nodes[a][3]['lab'],WAtc.TQnetInDeg(a)] for a in Auc ]
 Sc = [[a, TQ.proportion(Doc[a-1],Indc[a-1][2]) ] for a in Ac]
 Colc = [[CCoc._nodes[a][3]['lab'], TQ.sum(TQ.binary(s),TQ.minus(s))] for a,s in Sc]
 
+K = [514,528, 1591, 121, 1521, 1910, 53, 85, 30, 605]
 TQsCc = [Colc[i] for i in K]
 import json
 JS = json.dumps(TQsCc)
