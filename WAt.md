@@ -815,6 +815,7 @@ for (i in 1:10) coHist(TQs4[[i]], TQs2[[i]], 1970,2018, PDF = TRUE, w = 6, cex.n
 ```
 
 ## Temporal collaborativenness
+### Analysis 
 Instanteneous network `WAti`
 ```
 net = wdir+"/WAins.json"
@@ -865,4 +866,19 @@ JS = json.dumps(TQsCc)
 json = open("TQsCc.json","w")
 json.write(JS)
 json.close()
+```
+### Pictures in R
+```
+JSON1 <- "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/TQsCi.json"
+JSON2 <- "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/TQsCc.json"
+TQsCi <- fromJSON(JSON1,flatten=TRUE) #Co net - collaborativenness from WAti inst
+TQsCc <- fromJSON(JSON2,flatten=TRUE) #Co net - collaborativenness from WAtc cum 
+TQsCi[1]
+TQsCc[1]
+
+col = c("steelblue","khaki2","pink2")
+
+N <- c("Carl Latkin","Thomas Valente","Robin Dunbar", "Mark Newman", "Nicholas Christakis", "Patrick Doreian", "Kathleen Carley", "Robert Burt", "Stephen Borgatti", "Tom Snijders")
+for (i in 1:10) coHist(TQsCi[[i]], TQsCc[[i]], 1980,2018,col = col, ylim = c(0,1), ylab = 0.94, lab=N[i], cex.lab=1, w=6,h=4.2, cex.axis=0.45,cex.names=0.45, PDF = TRUE)
+```
 ```
