@@ -835,6 +835,7 @@ Si = [[a, TQ.proportion(Doi[a-1],Indi[a-1][2]) ] for a in Ai]
 Collaborativenness: 
 Coli = [[CCoi._nodes[a][3]['lab'], TQ.sum(TQ.binary(s),TQ.minus(s))] for a,s in Si]
 Write:
+K = [514,528, 1591, 121, 1521, 1910, 53, 85, 30, 605]
 TQsCi = [Coli[i] for i in K]
 import json
 JS = json.dumps(TQsCi)
