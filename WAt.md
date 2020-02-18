@@ -669,7 +669,8 @@ js.write(JS)
 js.close()
 ```
 
-### Ct collab net: loops 
+### Ct collab net
+We decided to use this network to produce authors' contribution to their own works (loops) and work with others.   
 ```
 CCt = WAti.TQtwo2oneNorm()
 Dt2 = [ [a,CCt._nodes[a][3]['lab'],CCt.getLink((a,a),'tq')] for a in A ]
@@ -770,6 +771,7 @@ CCt.delLoops()
 L = [ [a,CCt._nodes[a][3]['lab'],TQ.prodConst(CCt.TQnetInSum(a),0.5)] for a in A ] # divide by 2
 TotL = [(e[0], TQ.total(e[2])) for e in L ]
 ```
+(here we also need to delete loops and devide by 2)
 Check
 ```
 >>> Tot2[121] # loops of Ct 
@@ -812,6 +814,12 @@ TQs4 <- fromJSON(JSON4,flatten=TRUE) #Ct sum
 
 coHist(TQs4[[1]],TQs2[[1]], 1970,2018, PDF = TRUE, w = 6, cex.names=0.7)
 for (i in 1:10) coHist(TQs4[[i]], TQs2[[i]], 1970,2018, PDF = TRUE, w = 6, cex.names=0.45)
+
+OR, developed vesrion: 
+
+N <- c("Carl Latkin","Thomas Valente","Robin Dunbar", "Mark Newman", "Nicholas Christakis", "Patrick Doreian", "Kathleen Carley", "Robert Burt", "Stephen Borgatti", "Tom Snijders")
+col=c("purple4","pink2","tomato1")
+for (i in 1:10) coHist(TQs4[[i]], TQs2[[i]], 1970,2018, PDF = TRUE, w = 6, cex.names=0.45, ylim = c(0,8), lab=N[i], col = col)
 ```
 
 ## Temporal collaborativenness
@@ -881,4 +889,61 @@ col = c("steelblue","khaki2","pink2")
 N <- c("Carl Latkin","Thomas Valente","Robin Dunbar", "Mark Newman", "Nicholas Christakis", "Patrick Doreian", "Kathleen Carley", "Robert Burt", "Stephen Borgatti", "Tom Snijders")
 for (i in 1:10) coHist(TQsCi[[i]], TQsCc[[i]], 1980,2018,col = col, ylim = c(0,1), ylab = 0.94, lab=N[i], cex.lab=1, w=6,h=4.2, cex.axis=0.45,cex.names=0.45, PDF = TRUE)
 ```
+**Check for Doreian: **
+
+Inst: 
+```
+>>> Coli[1910]
+['DOREIAN_P', [(1970, 1971, 0.0), (1974, 1975, 0.0), (1980, 1983, 0.0), (1984, 1985, 0.5), (1985, 1986, 0.125), (1986, 1989, 0.0), (1989, 1990, 0.25), (1990, 1991, 0.5833333333333334), (1992, 1993, 0.6111111111111112), (1994, 1995, 0.41666666666666674), (1995, 1996, 0.6666666666666667), (1996, 1997, 0.5625), (2000, 2001, 0.6666666666666667), (2001, 2002, 0.25), (2002, 2003, 0.0), (2003, 2004, 0.5), (2004, 2006, 0.6666666666666667), (2006, 2007, 0.0), (2007, 2008, 0.9791666666666666), (2008, 2009, 0.16666666666666663), (2009, 2011, 0.5), (2011, 2012, 0.75), (2012, 2013, 0.6041666666666667), (2013, 2014, 0.7222222222222223), (2014, 2015, 0.625), (2015, 2016, 0.25), (2016, 2017, 0.5), (2017, 2018, 0.5833333333333334), (2018, 2019, 0.6666666666666667)]]
+```
+Cumulative: 
+```
+>>> Colc[1910]
+['DOREIAN_P', [(1970, 1984, 0.0), (1984, 1985, 0.0714285714285714), (1985, 1986, 0.09090909090909094), (1986, 1987, 0.0714285714285714), (1987, 1988, 0.0625), (1988, 1989, 0.04761904761904767), (1989, 1990, 0.06521739130434778), (1990, 1992, 0.10666666666666658), (1992, 1994, 0.1607142857142857), (1994, 1995, 0.19270833333333326), (1995, 1996, 0.20707070707070696), (1996, 2000, 0.24549549549549543), (2000, 2001, 0.2565789473684209), (2001, 2002, 0.25625), (2002, 2003, 0.25), (2003, 2004, 0.25595238095238093), (2004, 2005, 0.27462121212121215), (2005, 2006, 0.2833333333333333), (2006, 2007, 0.2712765957446809), (2007, 2008, 0.2860243055555557), (2008, 2009, 0.2768429487179488), (2009, 2010, 0.28105345911949686), (2010, 2011, 0.28901515151515156), (2011, 2012, 0.29724702380952384), (2012, 2013, 0.31770833333333337), (2013, 2014, 0.3369708994708994), (2014, 2015, 0.3458333333333333), (2015, 2016, 0.3429726368159204), (2016, 2017, 0.3475241545893719), (2017, 2018, 0.35416666666666663), (2018, 2019, 0.3585069444444443)]]
+```
+
+## Productivity - Picture 
+### For 10 authors
+```
+JSON <- "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/TQs.json"
+TQs <- fromJSON(JSON,flatten=TRUE)
+
+N <- c("Carl Latkin","Thomas Valente","Robin Dunbar", "Mark Newman", "Nicholas Christakis", "Patrick Doreian", "Kathleen Carley", "Robert Burt", "Stephen Borgatti", "Tom Snijders")
+for (i in 1:10) biHist(TQs[[i]],1970,2018,col=c("steelblue","khaki2"), w = 6, h = 4.2, PDF = TRUE, cex.names=0.45, ylim = c (0,120), lab=N[i])
+```
+### For Chineese authors
+```
+>>> net = wdir+"/WAins.json"
+>>> net
+'C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/WAins.json'
+>>> WAi = N.loadNetJSON(net)
+
+>>> A = list(WAi.nodesMode(2))
+>>> len(A)
+93011
+>>> wInDeg = [ [WAi._nodes[a][3]['lab'],WAi.TQnetInSum(a)] for a in A ]
+
+>>> Tot = [ TQ.total(e[1]) for e in wInDeg ]
+>>> L = [ i for (i,t) in enumerate(Tot) if t > 300 ]
+>>> TQsCh = [wInDeg[2038], wInDeg[1036]]
+>>> import json
+>>> JS = json.dumps(TQsCh)
+>>> json = open("TQsCh.json","w")
+>>> json.write(JS)
+507
+>>> json.close()
+```
+In R: 
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA")
+getwd()
+library(jsonlite)
+
+JSONCh <- "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/TQsCh.json"
+TQsCh <- fromJSON(JSONCh,flatten=TRUE) # wInDeg productivity 
+TQsCh[1]
+
+N <- c("Wang Y","Zhang Y")
+siHist(TQsCh[[1]], 2005,2018, instant=TRUE,lab=N[1],PDF=TRUE,w=6,h=4.2,ylim=c(0,80),
+       col="purple4",cex.axis=0.7,cex.names=0.7,xpd=FALSE,xlab=0,ylab=NULL,cex.lab=1)
 ```
