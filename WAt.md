@@ -949,7 +949,7 @@ siHist(TQsCh[[1]], 2005,2018, instant=TRUE,lab=N[1],PDF=TRUE,w=6,h=4.2,ylim=c(0,
 ```
 ## Check for Doreian
 
-There are some features in Doreian's plot. For example, decreasing values in the years 1986, 1987, 1988. Because of this, I decided to check the calculations:
+There are some features in Doreian's plot. For example, decreasing values in the years 1986, 1987, 1988. Because of this, I decided to check the calculations: instantaneous
 ```
 >>> Doi[1910]	       Indi[1910]		Coli[1910]
 [		       [1911, 'DOREIAN_P',      [['DOREIAN_P', [
