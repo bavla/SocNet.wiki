@@ -40,7 +40,7 @@ Problem - character [  in
 ```
 in "c:/users/batagelj/work/python/graph/graph\GraphNew.py", line 551, in loadPajek
 
-Implement reading BOM Unicode files. Currently the files should be saved without BOM.
+Implement reading BOM Unicode files. Currently, the files should be saved without BOM.
 
 # Analysis
 Read JSON 
@@ -1028,3 +1028,4 @@ and cumulative
 (2017, 2018, 45.8541),	 (2017, 2018, 71),	(2017, 2018, 0.3541),
 (2018, 2019, 46.1875)]	 (2018, 2019, 72)	(2018, 2019, 0.3585)
 ```
+It turns out that everything is OK. The main lesson learned is that for a year t in which the author wrote only single author works Ki(t) = 0 - we do not get a bar in the instantaneous plot. For example for Doreian, such years are (see Figure 6): 1970, 1974, 1980-82, 1986-88, 2006. These years (can) make a decrease of the height of the corresponding cumulative bar. In the year 2007 Doreian coauthored with 47 coauthors the paper Snijders et al (2007) _Discussion on the paper by Handcock, Raftery and Tantrum_. Journal of the Royal Statistical Society: Series A — Statistics in Society, 170(2), 322–354. doi:10.1111/j.1467-985X.2007.00471.x - for this year his collaborativness is Ki(2007) = 0.9791.
