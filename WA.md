@@ -691,8 +691,21 @@ Make partition Partitions - Excract 2nd (2-mode partition) from 1st (Outdegree) 
        Sum   1297133  100.0000
 ```
 
-# WAr
+# WAr and Lotka's law
 
+https://en.wikipedia.org/wiki/Lotka%27s_law
+https://xlinux.nist.gov/dads/HTML/lotkaslaw.html
+http://eprints.rclis.org/32817/1/Lotka%E2%80%99s%20Law.pdf
+https://near.co/pdf/tech-blog/power-law-overview.pdf
+
+Lotka's law is a special case of Power law.
+
+To get the data we compute in Pajek the indegree for authors from the network WAr. They are saved to the file
+nWorks.clu (  ).
+
+https://github.com/bavla/SocNet/wiki/Cite
+
+The analysis is done in R:
 ```
 > wdir <- "C:/Users/batagelj/Documents/papers/2019/SNA/auth/R"
 > setwd(wdir)
