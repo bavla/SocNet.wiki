@@ -691,4 +691,105 @@ Make partition Partitions - Excract 2nd (2-mode partition) from 1st (Outdegree) 
        Sum   1297133  100.0000
 ```
 
+# WAr
 
+```
+> wdir <- "C:/Users/batagelj/Documents/papers/2019/SNA/auth/R"
+> setwd(wdir)
+> w <- read.csv("nWorks.clu",skip=1,head=FALSE)[,1]
+> W <- table(w)
+> x <- as.numeric(names(W))
+> plot(x,W,log="xy",pch=16,cex=0.8,xlab='works',ylab='authors',main="SN17 authors per works")
+> n <- length(W)
+> z <- W[n:1]; y <- cumsum(z); z <- y[n:1]
+> plot(x,z,log="xy",pch=16,cex=0.6,xlab='works',ylab='authors',main="SN17 authors per works cumulative")
+> x1 <- x[x < 165]
+> k <- length(x1)
+> z1 <- z[1:k]
+> plot(x1,z1,log="xy",cex=0.8,pch=16)
+> X <- log(x1); Y <- log(z1) 
+> (r <- lm(Y ~ X))
+
+Call:
+lm(formula = Y ~ X)
+
+Coefficients:
+(Intercept)            X  
+      11.45        -1.56  
+
+> r$coefficients
+(Intercept)           X 
+  11.447871   -1.559899 
+> (alpha <- r$coefficients[2]-1)
+        X 
+-2.559899 
+> aa <- r$coefficients[1]; bb <- r$coefficients[2]
+> X1 <- log(x); Y1 <- log(z)
+> plot(X1,Y1,cex=0.8,pch=16)
+> abline(aa,bb,col="red",lw=2)
+> library("poweRlaw")
+Warning message:
+package ‘poweRlaw’ was built under R version 3.4.4 
+> aw = displ$new(w)
+> plot(aw,pch=16,cex=0.6,xlab='works',ylab='authors',main="SN17 authors per works cumulative")
+> (est = estimate_xmin(aw))
+$gof
+[1] 0.004669799
+
+$xmin
+[1] 6
+
+$pars
+[1] 2.526788
+
+$ntail
+[1] 5800
+
+$distance
+[1] "ks"
+
+attr(,"class")
+[1] "estimate_xmin"
+> aw$setXmin(est)
+> lines(aw,col="red",lw=2)
+```
+
+
+
+```
+> source("http://tuvalu.santafe.edu/~aaronc/powerlaws/plfit.r")
+Loading required package: stats4
+Loading required package: splines
+R.matlab v3.6.1 (2016-10-19) successfully loaded. See ?R.matlab for help.
+
+Attaching package: ‘R.matlab’
+
+The following objects are masked from ‘package:base’:
+
+    getOption, isOpen
+
+Warning messages:
+1: package ‘VGAM’ was built under R version 3.4.4 
+2: package ‘R.matlab’ was built under R version 3.4.3 
+> r <- plfit(w)
+> r
+$xmin
+[1] 6
+
+$alpha
+[1] 2.53
+
+$D
+[1] 0.00528631
+
+> t <- table(w)
+> x <- as.numeric(names(t))
+> plot(x,t,log="xy",pch=16,cex=0.8,xlab='works',ylab='authors',main="SN17 authors per works")
+> (b <- log10(t[r$xmin]))+r$alpha*log10(r$xmin))
+Error: unexpected ')' in "(b <- log10(t[r$xmin]))+r$alpha*log10(r$xmin))"
+> (b <- log10(t[r$xmin])+r$alpha*log10(r$xmin))
+       6 
+5.081663 
+> abline(b,-r$alpha,col="red",lw=2)
+> 
+```
