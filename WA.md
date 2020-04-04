@@ -716,6 +716,7 @@ The analysis is done in R:
 > plot(x,W,log="xy",pch=16,cex=0.8,xlab='works',ylab='authors',main="SN17 authors per works")
 ```
 
+Distribution: ![Made a Plot in R](https://github.com/bavla/SocNet/blob/master/analysis/Rplot_Indegree.png)
 
 ```
 > n <- length(W)
