@@ -701,7 +701,7 @@ https://near.co/pdf/tech-blog/power-law-overview.pdf
 Lotka's law is a special case of Power law.
 
 To get the data we compute in Pajek the indegree for authors from the network WAr. They are saved to the file
-nWorks.clu (  ).
+`nWorks.clu` ( https://raw.githubusercontent.com/bavla/SocNet/master/analysis/WAr/nWorks.clu ).
 
 https://github.com/bavla/SocNet/wiki/Cite
 
@@ -709,10 +709,14 @@ The analysis is done in R:
 ```
 > wdir <- "C:/Users/batagelj/Documents/papers/2019/SNA/auth/R"
 > setwd(wdir)
-> w <- read.csv("nWorks.clu",skip=1,head=FALSE)[,1]
+> w <- read.csv("https://raw.githubusercontent.com/bavla/SocNet/master/analysis/WAr/nWorks.clu",skip=1,head=FALSE)[,1]
 > W <- table(w)
 > x <- as.numeric(names(W))
 > plot(x,W,log="xy",pch=16,cex=0.8,xlab='works',ylab='authors',main="SN17 authors per works")
+```
+
+
+```
 > n <- length(W)
 > z <- W[n:1]; y <- cumsum(z); z <- y[n:1]
 > plot(x,z,log="xy",pch=16,cex=0.6,xlab='works',ylab='authors',main="SN17 authors per works cumulative")
