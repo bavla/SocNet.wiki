@@ -809,7 +809,8 @@ https://cran.r-project.org/web/packages/poweRlaw/index.html
 ```
 > library("poweRlaw")
 > aw = displ$new(w)
-> plot(aw,pch=16,cex=0.6,xlab='works',ylab='authors',main="SN17 authors per works cumulative")
+> plot(aw,pch=16,cex=0.6,xlab='works',ylab='authors',
+  main="SN17 authors per works cumulative")
 > (est = estimate_xmin(aw))
 $gof
 [1] 0.004669799
