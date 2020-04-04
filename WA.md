@@ -709,7 +709,8 @@ The analysis is done in R:
 ```
 > wdir <- "C:/Users/batagelj/Documents/papers/2019/SNA/auth/R"
 > setwd(wdir)
-> w <- read.csv("https://raw.githubusercontent.com/bavla/SocNet/master/analysis/WAr/nWorks.clu",skip=1,head=FALSE)[,1]
+> data <- "https://raw.githubusercontent.com/bavla/SocNet/master/analysis/WAr/nWorks.clu"
+> w <- read.csv(data,skip=1,head=FALSE)[,1]
 > W <- table(w)
 > x <- as.numeric(names(W))
 > plot(x,W,log="xy",pch=16,cex=0.8,xlab='works',ylab='authors',main="SN17 authors per works")
