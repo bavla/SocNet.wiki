@@ -740,16 +740,25 @@ w
 > plot(x,W,log="xy",pch=16,cex=0.8,xlab='works',ylab='authors',main="SN17 authors per works")
 ```
 
-Distribution: ![SN17 authors per works](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic1.png)
+ ![SN17 authors per works](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic1.png)
 
+The picture of the frequency distribution is scale-free like. To check the scale-free nature of the distribution we often look to the picture of the corresponding complementary cumulative distribution
 ```
 > n <- length(W)
 > z <- W[n:1]; y <- cumsum(z); z <- y[n:1]
 > plot(x,z,log="xy",pch=16,cex=0.6,xlab='works',ylab='authors',main="SN17 authors per works cumulative")
+```
+ ![SN17 authors per works cumulative](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic2.png)
+
+```
 > x1 <- x[x < 165]
 > k <- length(x1)
 > z1 <- z[1:k]
 > plot(x1,z1,log="xy",cex=0.8,pch=16)
+```
+ ![SN17 authors per works segment](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic3.png)
+
+```
 > X <- log(x1); Y <- log(z1) 
 > (r <- lm(Y ~ X))
 
@@ -770,6 +779,10 @@ Coefficients:
 > X1 <- log(x); Y1 <- log(z)
 > plot(X1,Y1,cex=0.8,pch=16)
 > abline(aa,bb,col="red",lw=2)
+```
+ ![SN17 authors per works segment fitted](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic4.png)
+
+```
 > library("poweRlaw")
 Warning message:
 package ‘poweRlaw’ was built under R version 3.4.4 
@@ -796,43 +809,25 @@ attr(,"class")
 > aw$setXmin(est)
 > lines(aw,col="red",lw=2)
 ```
+ ![SN17 authors per works poweRlaw](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic5.png)
 
 
 
 ```
 > source("http://tuvalu.santafe.edu/~aaronc/powerlaws/plfit.r")
-Loading required package: stats4
-Loading required package: splines
-R.matlab v3.6.1 (2016-10-19) successfully loaded. See ?R.matlab for help.
-
-Attaching package: ‘R.matlab’
-
-The following objects are masked from ‘package:base’:
-
-    getOption, isOpen
-
-Warning messages:
-1: package ‘VGAM’ was built under R version 3.4.4 
-2: package ‘R.matlab’ was built under R version 3.4.3 
 > r <- plfit(w)
 > r
 $xmin
 [1] 6
-
 $alpha
 [1] 2.53
-
 $D
 [1] 0.00528631
-
 > t <- table(w)
 > x <- as.numeric(names(t))
 > plot(x,t,log="xy",pch=16,cex=0.8,xlab='works',ylab='authors',main="SN17 authors per works")
-> (b <- log10(t[r$xmin]))+r$alpha*log10(r$xmin))
-Error: unexpected ')' in "(b <- log10(t[r$xmin]))+r$alpha*log10(r$xmin))"
-> (b <- log10(t[r$xmin])+r$alpha*log10(r$xmin))
-       6 
-5.081663 
+> b <- log10(t[r$xmin])+r$alpha*log10(r$xmin)
 > abline(b,-r$alpha,col="red",lw=2)
 > 
 ```
+ ![SN17 authors per works plfit](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic6.png)
