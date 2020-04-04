@@ -742,14 +742,20 @@ w
 
  ![SN17 authors per works](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic1.png)
 
-The picture of the frequency distribution is scale-free like. To check the scale-free nature of the distribution we often look to the picture of the corresponding complementary cumulative distribution
+The picture of the frequency distribution is scale-free like. To check the scale-free nature of the distribution we often look to the picture of the corresponding complementary cumulative distribution. For a power law frequency distribution 
+p(n) = C n<sup>-α</sup> its complementary cumulative distribution is also power law P'(n) = C' n<sup>-α+1</sup> - it is again a line in double-logarithmic plot.
 ```
 > n <- length(W)
 > z <- W[n:1]; y <- cumsum(z); z <- y[n:1]
-> plot(x,z,log="xy",pch=16,cex=0.6,xlab='works',ylab='authors',main="SN17 authors per works cumulative")
+> plot(x,z,log="xy",pch=16,cex=0.6,xlab='works',ylab='authors',
+  main="SN17 authors per works cumulative")
 ```
  ![SN17 authors per works cumulative](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic2.png)
 
+
+On the interval [1, 165] the cumulative distribution follows a line (power law). The tail is ??? - one of the reasons are multi-authors (Chinese, Koreans).
+
+Let's determine the value of the exponent α . One possibility is to apply the linear regression to logarithmic data on the interval [1,165]:
 ```
 > x1 <- x[x < 165]
 > k <- length(x1)
@@ -782,28 +788,27 @@ Coefficients:
 ```
  ![SN17 authors per works segment fitted](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic4.png)
 
+On the selected interval we get α = 2.56 with a visually good fit.
+
+An advanced solution is provided with R packages `plfit` and `poweRlaw`:
+http://tuvalu.santafe.edu/~aaronc/powerlaws/
+https://cran.r-project.org/web/packages/poweRlaw/index.html
+
 ```
 > library("poweRlaw")
-Warning message:
-package ‘poweRlaw’ was built under R version 3.4.4 
 > aw = displ$new(w)
 > plot(aw,pch=16,cex=0.6,xlab='works',ylab='authors',main="SN17 authors per works cumulative")
 > (est = estimate_xmin(aw))
 $gof
 [1] 0.004669799
-
 $xmin
 [1] 6
-
 $pars
 [1] 2.526788
-
 $ntail
 [1] 5800
-
 $distance
 [1] "ks"
-
 attr(,"class")
 [1] "estimate_xmin"
 > aw$setXmin(est)
@@ -811,8 +816,9 @@ attr(,"class")
 ```
  ![SN17 authors per works poweRlaw](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic5.png)
 
+We get α = 2.527 and xmin = 6.
 
-
+The `poweRlaw` package uses the `plfit` procedure. We could apply it also directly - with the same result:
 ```
 > source("http://tuvalu.santafe.edu/~aaronc/powerlaws/plfit.r")
 > r <- plfit(w)
@@ -831,3 +837,5 @@ $D
 > 
 ```
  ![SN17 authors per works plfit](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic6.png)
+
+We get α = 2.53 and xmin = 6.
