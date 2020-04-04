@@ -712,11 +712,35 @@ The analysis is done in R:
 > data <- "https://raw.githubusercontent.com/bavla/SocNet/master/analysis/WAr/nWorks.clu"
 > w <- read.csv(data,skip=1,head=FALSE)[,1]
 > W <- table(w)
+> W
+w
+    1     2     3     4     5     6     7     8     9    10    11    12    13    14 
+61854 14236  6088  3111  1923  1297   855   646   486   361   282   230   165   151 
+   15    16    17    18    19    20    21    22    23    24    25    26    27    28 
+  124   123    88    73    75    47    64    58    38    35    31    38    28    28 
+   29    30    31    32    33    34    35    36    37    38    39    40    41    42 
+   20    24    19    18     9    17    20    17    16    17    11    10     6     8 
+   43    44    45    46    47    48    49    50    51    52    53    54    55    56 
+   10     7     7     9     4     4     1     7     5     8     8     9     3     3 
+   57    58    59    60    61    62    63    64    65    66    67    68    69    71 
+    4     6     4     5     2     4     4     3     4     2     4     3     1     6 
+   72    73    74    75    77    78    79    80    81    83    84    85    86    87 
+    3     3     2     3     3     3     2     2     6     1     4     1     1     2 
+   88    89    90    91    92    93    94    95    96    97    98    99   100   102 
+    2     1     4     2     2     1     1     1     3     4     1     3     1     2 
+  103   106   107   108   109   110   111   113   115   121   124   125   130   132 
+    2     1     1     1     3     2     2     2     2     1     1     1     1     1 
+  133   137   138   139   142   143   148   149   155   162   165   166   167   168 
+    1     1     1     1     1     1     1     3     1     1     2     3     2     1 
+  171   180   183   185   189   207   210   211   212   221   227   252   285   287 
+    1     1     1     1     1     1     1     1     1     2     1     1     1     1 
+  304   305   310   317   321   332   339   410 
+    1     1     1     1     1     1     1     1 
 > x <- as.numeric(names(W))
 > plot(x,W,log="xy",pch=16,cex=0.8,xlab='works',ylab='authors',main="SN17 authors per works")
 ```
 
-Distribution: ![Made a Plot in R](https://github.com/bavla/SocNet/blob/master/analysis/Rplot_Indegree.png)
+Distribution: ![SN17 authors per works](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic1.png)
 
 ```
 > n <- length(W)
