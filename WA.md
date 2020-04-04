@@ -742,6 +742,8 @@ w
 
  ![SN17 authors per works](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic1.png)
 
+https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic1.pdf
+
 The picture of the frequency distribution is scale-free like. To check the scale-free nature of the distribution we often look to the picture of the corresponding complementary cumulative distribution. For a power law frequency distribution 
 p(n) = C n<sup>-α</sup> its complementary cumulative distribution is also power law P'(n) = C' n<sup>-α+1</sup> - it is again a line in double-logarithmic plot.
 ```
@@ -752,6 +754,7 @@ p(n) = C n<sup>-α</sup> its complementary cumulative distribution is also power
 ```
  ![SN17 authors per works cumulative](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic2.png)
 
+https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic2.pdf
 
 On the interval [1, 165] the cumulative distribution follows a line (power law). The tail is ??? - one of the reasons are multi-authors (Chinese, Koreans).
 
@@ -763,6 +766,8 @@ Let's determine the value of the exponent α . One possibility is to apply the l
 > plot(x1,z1,log="xy",cex=0.8,pch=16)
 ```
  ![SN17 authors per works segment](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic3.png)
+
+https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic3.pdf
 
 ```
 > X <- log(x1); Y <- log(z1) 
@@ -787,6 +792,8 @@ Coefficients:
 > abline(aa,bb,col="red",lw=2)
 ```
  ![SN17 authors per works segment fitted](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic4.png)
+
+https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic4.pdf
 
 On the selected interval we get α = 2.56 with a visually good fit.
 
@@ -816,6 +823,8 @@ attr(,"class")
 ```
  ![SN17 authors per works poweRlaw](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic5.png)
 
+https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic5.pdf
+
 We get α = 2.527 and xmin = 6.
 
 The `poweRlaw` package uses the `plfit` procedure. We could apply it also directly - with the same result:
@@ -837,5 +846,7 @@ $D
 > 
 ```
  ![SN17 authors per works plfit](https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic6.png)
+
+https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic6.pdf
 
 We get α = 2.53 and xmin = 6.
