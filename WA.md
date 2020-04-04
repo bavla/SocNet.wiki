@@ -746,6 +746,11 @@ https://github.com/bavla/SocNet/blob/master/analysis/WAr/pic1.pdf
 
 The picture of the frequency distribution is scale-free like. To check the scale-free nature of the distribution we often look to the picture of the corresponding complementary cumulative distribution. For a power law frequency distribution 
 p(n) = C n<sup>-α</sup> its complementary cumulative distribution is also power law P'(n) = C' n<sup>-α+1</sup> - it is again a line in double-logarithmic plot.
+
+https://en.wikipedia.org/wiki/Power_law#Plotting_power-law_distributions
+https://en.wikipedia.org/wiki/Cumulative_distribution_function#Complementary_cumulative_distribution_function_(tail_distribution)
+
+
 ```
 > n <- length(W)
 > z <- W[n:1]; y <- cumsum(z); z <- y[n:1]
