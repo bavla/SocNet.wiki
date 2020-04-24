@@ -1,3 +1,22 @@
+# Paper 
+Which type of analysis is done for the paper (24.04.2020)
+
+`CiteA` (renamed as `ACA`) network:       
+* Indegree distribution (Figure 1)      
+* Authors with the largest indegree (number of incoming citations) (Table 1)
+* Line cut (Figure 4)         
+
+`CiteAn` (renamed as `ACAn`) network:      
+* Outdegree distribution (Figure 2)     
+* Authors citing others (Table 2) 
+* General islands (Figure 5, 6)     
+
+`CiteAnT` (renamed as `TACAn`) network:    
+* indegree and outdegree distributions for 10 authors (Figure 3)    
+
+`ACoj(2)` network:    
+* Line cut -> Islands (Figure 7)   
+
 # Citations among authors
 Chapter 2, p.44   
 Acite=t(WAr) * nCiteR * WAr    
