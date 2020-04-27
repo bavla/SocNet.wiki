@@ -1,5 +1,5 @@
-[[Previous analysis]][[CitA_previous]]       
-[[Analysis for the paper to NS]][[CitA_new]]       
+[[Previous analysis|CitA_previous]]       
+[[Analysis for the paper to NS|CitA_new]]       
 
 # Paper 
 ## New plan for the analysis (Vlado) 
