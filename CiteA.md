@@ -172,6 +172,42 @@ plot(x,z,log="xy",pch=16,cex=0.75,xlab='Degree',ylab='Number', main="CiA network
 ```
 [CiA weighted indegree cumulative](https://github.com/bavla/SocNet/blob/master/pics/CiA_wi_cum.pdf)
 
+To compare: CiA weighted outdegree - is the same:
+```
+==============================================================================
+20. Weighted Output Degree of N8 (163803)
+==============================================================================
+Dimension: 163803
+The lowest value:                         0.0000
+The highest value:                    13996.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     70914                  13996.0000   NEWMAN_M
+         2     70999                   9131.0000   BARABASI_A
+         3     70793                   7762.0000   #GRANOVET_M
+         4     70878                   7371.0000   BURT_R
+         5     71217                   6819.0000   WATTS_D
+         6     70897                   6656.0000   WASSERMA_S
+         7     72511                   5982.0000   FAUST_K
+         8     70823                   5791.0000   BORGATTI_S
+         9     71198                   5649.0000   ALBERT_R
+        10     70881                   5077.0000   FREEMAN_L
+        11     72314                   4562.0000   CHRISTAK_N
+        12     72267                   3802.0000   FOWLER_J
+        13     72296                   3747.0000   STROGATZ_S
+        14     72629                   3581.0000   ELLISON_N
+        15     71398                   3513.0000   SNIJDERS_T
+        16     71666                   3431.0000   KLEINBER_J
+        17     72228                   2950.0000   BOYD_D
+        18     71240                   2887.0000   BRASS_D
+        19     71801                   2840.0000   GIRVAN_M
+        20     73606                   2778.0000   PATTISON_P
+--------------------------------------------------------
+Sum (all values):                   2065354.0000
+```
 ### Network CiA'
 CiA' = Cite * n(WA)
 WAsrw - norm2.mcr - choose number of rows: 
