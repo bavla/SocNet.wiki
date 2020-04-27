@@ -164,6 +164,13 @@ x1 <- x[2:658]
 plot(x1,t1,log="xy",xlab='x',ylab='y', main="CiA weighted indegree", pch=16,cex=0.75)
 ```
 [CiA weighted indegree](https://github.com/bavla/SocNet/blob/master/pics/CiA_wi.pdf)
+```
+len <- length(t)
+len
+z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+plot(x,z,log="xy",pch=16,cex=0.75,xlab='Degree',ylab='Number', main="CiA network indegree cumulative / logs")
+```
+[CiA weighted indegree cumulative](https://github.com/bavla/SocNet/blob/master/pics/CiA_wi_cum.pdf)
 
 ### Network CiA'
 CiA' = Cite * n(WA)
