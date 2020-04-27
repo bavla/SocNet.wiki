@@ -149,7 +149,7 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                   2065354.0000
 ```
-Saved vector as `CiA_weighted indegree.vec`   
+Saved vector as `CiA_weighted indegree.vec` ([file](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA_weighted%20indegree.vec))  
 Distribution: 
 ```
 d <- read.csv("./CiA_weighted indegree.vec",header=FALSE,skip=1)$V1
@@ -272,7 +272,7 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                    796398.0000
 ```
-Saved vector as `CiA'_weighted indegree.vec`    
+Saved vector as `CiA'_weighted indegree.vec` ([file](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60_weighted%20indegree.vec))    
 
 ### Network CiA"
 CiA" = n(Cite) * n(WA)    
@@ -377,7 +377,7 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                    108664.0000
 ```
-Saved vector as `CiA"_weighted indegree.vec`    
+Saved vector as `CiA"_weighted indegree.vec` ([file](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60%60_weighted%20indegree.vec))    
 
 ### Network ACi
 ACi =  WA^T * Cite
