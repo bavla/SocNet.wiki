@@ -29,9 +29,10 @@ The most cited authors from CiA and CiA":
 * largest indegrees in CiA, CiA"  (Table 1)
 
 The most citing authors from ACi and ACi"
-* weighted indegree on authors
+* weighted outdegree on authors
 * draw the distributions (Figure 2)
-* largest windegrees in ACi, ACi"  (Table 2)
+* largest outdegrees in ACi, ACi"  (Table 2)
+
 Maybe it would be interesting to consider the average citations
 * outdeg(ACi,a) /indeg(WA,a)
 
@@ -149,6 +150,20 @@ Highest values:
 Sum (all values):                   2065354.0000
 ```
 Saved vector as `CiA_weighted indegree.vec`   
+Distribution: 
+```
+d <- read.csv("./CiA_weighted indegree.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+head(t)
+x <- as.numeric(names(t))
+head(x)
+length(t)
+length(x)
+t1 <- t[2:658]
+x1 <- x[2:658]
+plot(x1,t1,log="xy",xlab='x',ylab='y', main="CiA weighted indegree", pch=16,cex=0.75)
+```
+![CiA weighted indegree distribution](https://github.com/bavla/SocNet/blob/master/pics/CiA_wi.pdf)
 
 ### Network CiA'
 CiA' = Cite * n(WA)
@@ -364,3 +379,77 @@ Sum (all values):                    108664.0000
 ```
 Saved vector as `CiA"_weighted indegree.vec`    
 
+### Network ACi
+ACi =  WA^T * Cite
+`WAsrw` - transpose 2-mode     
+Transposed WAsrw    
+Cite     
+Multiply:
+```
+==============================================================================
+Info on 2-Mode Network 14. ACi (163803)
+==============================================================================
+Number of vertices (n): 163803
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0         863449
+Number of lines with value#1              0         134978
+----------------------------------------------------------
+Total number of lines                     0         998427
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=93011, Cols=70792
+Density [2-Mode] = 0.00015163
+Average Degree = 12.19058259
+```
+Weighted outdegree
+```
+==============================================================================
+19. Weighted Output Degree of ACi (163803)
+==============================================================================
+Dimension: 163803
+The lowest value:                         0.0000
+The highest value:                    15595.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     93044                  15595.0000   #WASSERMA_S(1994):
+         2     93032                  11204.0000   #GRANOVET_M(1973)78:1360
+         3     93114                   9065.0000   WATTS_D(1998)393:440
+         4     93063                   8122.0000   BARABASI_A(1999)286:509
+         5     93040                   7377.0000   FREEMAN_L(1979)1:215
+         6     93096                   7056.0000   MCPHERSO_M(2001)27:415
+         7    101400                   6674.0000   #BOYD_D(2007)13:210
+         8     93038                   5712.0000   BURT_R(1992):
+         9     93048                   5036.0000   NEWMAN_M(2003)45:167
+        10     93303                   4970.0000   GIRVAN_M(2002)99:7821
+        11     93306                   3882.0000   NEWMAN_M(2004)69:026113
+        12     93104                   3851.0000   ALBERT_R(2002)74:47
+        13    101354                   3559.0000   FORTUNAT_S(2010)486:75
+        14     93286                   3446.0000   SCOTT_J(2000):
+        15     93430                   3434.0000   CHRISTAK_N(2007)357:370
+        16     93036                   3073.0000   BORGATTI_S(2002):
+        17     93205                   2881.0000   GRANOVET_M(1985)91:481
+        18    101351                   2653.0000   BLONDEL_V(2008):P10008
+        19     93886                   2583.0000   HANNEMAN_R(2005):
+        20     94983                   2577.0000   NEWMAN_M(2006)103:8577
+        21     93039                   2569.0000   FREEMAN_L(1977)40:35
+        22     93264                   2558.0000   BLEI_D(2003)3:993
+        23     93351                   2351.0000   BERKMAN_L(1979)109:186
+        24    101816                   2321.0000   NEWMAN_M(2010):
+        25    101914                   2281.0000   CHRISTAK_N(2008)358:2249
+        26     93110                   2269.0000   NEWMAN_M(2001)98:404
+        27     93308                   2219.0000   PALLA_G(2005)435:814
+        28      2039                   2173.0000   WANG_Y
+        29       867                   2147.0000   WANG_X
+        30    101934                   2147.0000   KAPLAN_A(2010)53:59
+--------------------------------------------------------
+Sum (all values):                   2446876.0000
+```
+These are not the citing authors, but works (most cited by the authors?) 
