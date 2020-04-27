@@ -163,7 +163,7 @@ t1 <- t[2:658]
 x1 <- x[2:658]
 plot(x1,t1,log="xy",xlab='x',ylab='y', main="CiA weighted indegree", pch=16,cex=0.75)
 ```
-![CiA weighted indegree distribution](https://github.com/bavla/SocNet/blob/master/pics/CiA_wi.pdf)
+[CiA weighted indegree](https://github.com/bavla/SocNet/blob/master/pics/CiA_wi.pdf)
 
 ### Network CiA'
 CiA' = Cite * n(WA)
