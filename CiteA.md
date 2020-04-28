@@ -550,16 +550,16 @@ Average Degree = 12.19058259
 ```
 
 ## Network ACiA
-ACiA = WA^T * Cite * WA + normalization
+ACiA = WA^T * Cite * WA + normalization    
 
-### Network ACiA
-ACiA = WA^T * Cite * WA     
-`WAsrw` and `CiteRw` networks   
-Transpose `WAsrw`
-`Cite` - 1-mode to 2-mode 
-Multiply (the same as ACi net)     
-`WAsrw`    
-Multiply 
+### Network ACiA   
+ACiA = WA^T * Cite * WA      
+`WAsrw` and `CiteRw` networks      
+Transpose `WAsrw`    
+`Cite` - 1-mode to 2-mode    
+Multiply (the same as ACi net)       
+`WAsrw`        
+Multiply     
 ```
 ==============================================================================
 16. ACiA (93011)
