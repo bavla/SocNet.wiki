@@ -618,7 +618,156 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                   2446876.0000
 ```
-These are not the citing authors, but works (most cited by the authors?) 
+These are not the citing authors, but works (most cited by the authors). 
+**UPD:** Exracted the subvector according to the 2-mode partition, top-50 authors:       
+[Vec File](https://raw.githubusercontent.com/bavla/SocNet/master/analysis/CiteA/ACi_w_outdegree.vec)
+```
+==============================================================================
+23. Extracting from V19 vertices determined by C7 [1] (93011)
+==============================================================================
+Dimension: 93011
+The lowest value:                         0.0000
+The highest value:                     2173.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      2039                   2173.0000   WANG_Y
+         2       867                   2147.0000   WANG_X
+         3      1037                   2098.0000   ZHANG_Y
+         4       215                   2053.0000   LI_Y
+         5      3557                   1871.0000   ZHANG_J
+         6      4692                   1731.0000   LIU_Y
+         7      4204                   1697.0000   CHEN_Y
+         8      3077                   1677.0000   LI_J
+         9      5840                   1644.0000   LI_X
+        10       882                   1568.0000   WANG_H
+        11      3900                   1548.0000   LIU_J
+        12       982                   1494.0000   LEE_S
+        13       803                   1482.0000   LEE_J
+        14      2719                   1460.0000   KIM_J
+        15       771                   1426.0000   WANG_J
+        16      3814                   1377.0000   ZHANG_Z
+        17     14209                   1376.0000   ZHANG_X
+        18      3817                   1315.0000   WANG_L
+        19      3531                   1302.0000   ROBINS_G
+        20      1055                   1222.0000   CHEN_H
+        21       529                   1203.0000   VALENTE_T
+        22      1592                   1170.0000   DUNBAR_R
+        23        31                   1120.0000   BORGATTI_S
+        24      1175                   1108.0000   WANG_C
+        25      6272                   1093.0000   WANG_S
+        26       515                   1078.0000   LATKIN_C
+        27      3816                   1065.0000   LIU_L
+        28      3556                   1065.0000   WANG_Z
+        29      1965                   1062.0000   WU_J
+        30      4266                   1059.0000   WU_Y
+        31       122                   1058.0000   NEWMAN_M
+        32      1522                   1048.0000   CHRISTAK_N
+        33      3391                   1034.0000   CHEN_X
+        34      3584                   1020.0000   LIU_X
+        35      2749                   1019.0000   KIM_H
+        36      9183                   1018.0000   LI_H
+        37     11174                   1010.0000   LI_M
+        38      2814                    997.0000   PATTISON_P
+        39      3574                    995.0000   ZHANG_C
+        40      4895                    979.0000   LIU_C
+        41      5844                    972.0000   YANG_J
+        42        86                    971.0000   BURT_R
+        43      1677                    945.0000   CHEN_W
+        44      2939                    941.0000   KIM_Y
+        45      1707                    920.0000   CROFT_D
+        46      5600                    916.0000   LI_Z
+        47     24611                    909.0000   MA_J
+        48      1017                    905.0000   WANG_W
+        49      9845                    905.0000   YANG_Y
+        50      4725                    898.0000   CHEN_S
+--------------------------------------------------------
+Sum (all values):                   1223438.0000
+``` 
+[Density distribution plot](https://github.com/bavla/SocNet/blob/master/pics/ACi_woutdeg.pdf)
+```
+d <- read.csv("./ACi_w_outdegree.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+head(t)
+t
+x <- as.numeric(names(t))
+head(x)
+length(t)
+length(x)
+t1 <- t[2:536]
+x1 <- x[2:536]
+plot(x1,t1,log="xy",xlab='authors',ylab='citations', main="ACi weighted outdegree", pch=16,cex=0.75)
+```
+[Cumulative distribution plot](https://github.com/bavla/SocNet/blob/master/pics/ACi_woutdeg_cum.pdf)
+```
+len <- length(t)
+len
+z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+plot(x,z,log="xy",pch=16,cex=0.75,xlab='authors',ylab='citations', main="ACi weighted outdegree cumulative / logs")
+```
+Partition
+```
+Dimension: 93011
+The lowest value:     1
+The highest value: 2174
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1     21060   22.6425     21060   22.6425 CHARMAZ_K
+         2     10638   11.4374     31698   34.0798 BRUMMETT_B
+         3      8004    8.6054     39702   42.6853 MOHAMMED_S
+         4      6211    6.6777     45913   49.3630 CUTRONA_C
+         5      5081    5.4628     50994   54.8258 KROL_B
+         6      4229    4.5468     55223   59.3725 NADKARNI_S
+         7      3651    3.9253     58874   63.2979 HUNTER_M
+         8      3063    3.2932     61937   66.5910 KEEFE_F
+         9      2612    2.8083     64549   69.3993 ADDISS_D
+        10      2383    2.5621     66932   71.9614 PERSON_B
+        11      1989    2.1385     68921   74.0998 SIEGEL_K
+        12      1720    1.8492     70641   75.9491 MORENO_J
+        13      1529    1.6439     72170   77.5930 HARRINGT_J
+        14      1323    1.4224     73493   79.0154 GERSICK_C
+        15      1312    1.4106     74805   80.4260 LOEB_S
+        16      1131    1.2160     75936   81.6420 DUERR_H
+        17       992    1.0665     76928   82.7085 ABRAHAMS_E
+        18       925    0.9945     77853   83.7030 MEYER_J
+        19       819    0.8805     78672   84.5835 DEMISSIE_M
+        20       782    0.8408     79454   85.4243 ELLISON_C
+        21       677    0.7279     80131   86.1522 LAI_X
+        22       648    0.6967     80779   86.8489 AXELROD_R
+        23       571    0.6139     81350   87.4628 ROGERS_E
+        24       527    0.5666     81877   88.0294 RASHID_A
+        25       530    0.5698     82407   88.5992 KUMARI_A
+        26       479    0.5150     82886   89.1142 EICHNER_M
+        27       424    0.4559     83310   89.5701 PLOTNIKO_R
+        28       414    0.4451     83724   90.0152 LLOYD_J
+        29       371    0.3989     84095   90.4140 NEWCOMB_P
+        30       331    0.3559     84426   90.7699 MOORE_R
+        31       352    0.3784     84778   91.1484 BARNEY_J
+        32       284    0.3053     85062   91.4537 MOSS_A
+        33       304    0.3268     85366   91.7805 HOFFMAN_D
+        34       270    0.2903     85636   92.0708 WALKER_G
+        35       265    0.2849     85901   92.3557 DEVLAS_S
+        36       210    0.2258     86111   92.5815 GREEN_S
+        37       189    0.2032     86300   92.7847 GUTIERRE_A
+        38       232    0.2494     86532   93.0342 COHEN_P
+        39       204    0.2193     86736   93.2535 WILKINSO_J
+        40       205    0.2204     86941   93.4739 MARTIN_P
+        41       195    0.2097     87136   93.6835 YOUNG_M
+        42       168    0.1806     87304   93.8642 GARCIA_E
+        43       163    0.1752     87467   94.0394 STEWART_D
+        44       174    0.1871     87641   94.2265 JOHNSTON_L
+        45       174    0.1871     87815   94.4136 MILLER_D
+        46       148    0.1591     87963   94.5727 BAGCHI_A
+        47       154    0.1656     88117   94.7383 BRYANT_J
+        48       121    0.1301     88238   94.8683 ROWLES_C
+        49       107    0.1150     88345   94.9834 ROSENKOP_L
+        50       100    0.1075     88445   95.0909 BROWN_K
+```
 
 ### Network ACi'
 ACi' =  n(WA)^T * Cite
@@ -667,6 +816,109 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00015163
 Average Degree = 12.19058259
 ```
+Weighted outdegree, top-50:    
+[Vec file](https://raw.githubusercontent.com/bavla/SocNet/master/analysis/CiteA/ACi%60%60_w_outdegree.vec)
+```
+Dimension: 93011
+The lowest value:                         0.0000
+The highest value:                       96.6165
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      2039                     96.6165   WANG_Y
+         2      4204                     83.0175   CHEN_Y
+         3      1037                     82.1036   ZHANG_Y
+         4       867                     82.0619   WANG_X
+         5      4692                     77.3925   LIU_Y
+         6       215                     72.6187   LI_Y
+         7      3557                     70.4071   ZHANG_J
+         8      3077                     70.0914   LI_J
+         9       803                     66.6163   LEE_J
+        10       882                     66.3016   WANG_H
+        11      5840                     63.3217   LI_X
+        12       982                     62.6663   LEE_S
+        13       771                     59.7321   WANG_J
+        14      2719                     58.4607   KIM_J
+        15      1055                     54.6556   CHEN_H
+        16      3900                     53.2793   LIU_J
+        17      3817                     53.0315   WANG_L
+        18      2749                     51.0877   KIM_H
+        19        86                     50.2338   BURT_R
+        20     14209                     50.1591   ZHANG_X
+        21       122                     48.6833   NEWMAN_M
+        22      7864                     45.6012   JUNG_J
+        23      1175                     45.2818   WANG_C
+        24      6272                     44.7457   WANG_S
+        25      3814                     44.5720   ZHANG_Z
+        26      3580                     43.9405   CHEN_C
+        27      3391                     43.5331   CHEN_X
+        28      1965                     43.4845   WU_J
+        29      1911                     43.3542   DOREIAN_P
+        30      3584                     41.3865   LIU_X
+        31      9183                     39.0385   LI_H
+        32      1592                     39.0230   DUNBAR_R
+        33      2939                     38.5004   KIM_Y
+        34       774                     38.3431   CHEN_J
+        35        87                     38.2421   CHEN_L
+        36      3556                     38.0552   WANG_Z
+        37      5844                     38.0441   YANG_J
+        38       434                     37.8655   KIM_S
+        39        95                     37.4873   PARK_H
+        40      2008                     36.9476   LIU_H
+        41      5600                     36.1611   LI_Z
+        42      5282                     35.4302   ZHANG_L
+        43      1017                     35.3918   WANG_W
+        44      4075                     35.2143   ZHANG_H
+        45      1677                     34.1991   CHEN_W
+        46      9845                     34.0563   YANG_Y
+        47      6906                     33.5067   LI_C
+        48      3574                     33.4119   ZHANG_C
+        49      4266                     33.2576   WU_Y
+        50      1019                     32.5833   LEYDESDO_L
+--------------------------------------------------------
+Sum (all values):                     54319.0000
+```
+[Density distribution](https://github.com/bavla/SocNet/blob/master/pics/ACi%60%60_woutdegree.pdf)
+```
+d <- read.csv("./ACi``_w_outdegree.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+head(t)
+tail(t)
+
+length (t)
+
+x <- as.numeric(names(t))
+head(x)
+x11 <- round(x, digits = 3)
+head(x11)
+tail(x11)
+length(x11)
+y <- as.vector(t)
+head(y)
+length(y)
+x1 <- x11[2:2944]
+y1 <- y[2:2944]
+head(x1)
+head(y1)
+tail(x1)
+tail(y1)
+plot(x1,y1,log="xy",xlab='authors',ylab='citations', main="ACi`` weighted outdegree", pch=16,cex=0.75)
+yt <- c(1,2, 5,10,20,50,100); yl <- c("1","2","5", "10", "20", "50", "100")
+plot(x1,y1,log="xy",xlab='authors',ylab='citations', main="ACi`` weighted outdegree", pch=16,cex=0.75)
+axis(side=2,at=yt, labels=yl)
+```
+I dont understand why the y axe has 1000 dimension...     
+
+[Cumulative](https://github.com/bavla/SocNet/blob/master/pics/ACi%60%60_woutdeg_cum.pdf)
+```
+len <- length(t)
+len
+z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+plot(x,z,log="xy",pch=16,cex=0.75,xlab='authors',ylab='citations', main="ACi`` weighted outdegree cumulative / logs")
+```
+
 
 ## Network ACiA
 ACiA = WA^T * Cite * WA + normalization    
