@@ -37,7 +37,8 @@ Maybe it would be interesting to consider the average citations
 * outdeg(ACi,a) /indeg(WA,a)
 
 Citations among authors from ACiA and ACiA" 
-* islands       
+* islands   
+
 Temporal networks - next time. Combine in and out distribution in single figure.
 
 # Analysis 
