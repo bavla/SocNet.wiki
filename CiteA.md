@@ -46,7 +46,7 @@ Temporal networks - next time. Combine in and out distribution in single figure.
 Citation of works to authors     
 Cleaned networks `WAsrw` and `CiteRw`    
 
-### Network CiA
+### Network CiA (without normalization) 
 CiA = Cite * WA
 `CiteRw` - transform - 1-mode to 2-mode     
 Transformed `CiteRw`     
@@ -422,11 +422,14 @@ Sum (all values):                    108664.0000
 ```
 Saved vector as `CiA"_weighted indegree.vec` ([file](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60%60_weighted%20indegree.vec))    
 
-### Network ACi
+## Network ACi
+ACi =  WA^T * Cite + normalization 
+
+### Network ACi (without normalization) 
 ACi =  WA^T * Cite
 `WAsrw` - transpose 2-mode     
 Transposed WAsrw    
-Cite     
+Cite - 1-mode to 2-mode      
 Multiply:
 ```
 ==============================================================================
@@ -496,3 +499,128 @@ Highest values:
 Sum (all values):                   2446876.0000
 ```
 These are not the citing authors, but works (most cited by the authors?) 
+
+### Network ACi'
+ACi' =  n(WA)^T * Cite
+```
+==============================================================================
+Info on 2-Mode Network 18. ACi' (163803)
+==============================================================================
+Number of vertices (n): 163803
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0          49919
+Number of lines with value#1              0         948508
+----------------------------------------------------------
+Total number of lines                     0         998427
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=93011, Cols=70792
+Density [2-Mode] = 0.00015163
+Average Degree = 12.19058259
+```
+
+### Network ACi"
+ACi" =  n(WA)^T * n(Cite)
+```
+==============================================================================
+Info on 2-Mode Network 21. ACi" (163803)
+==============================================================================
+Number of vertices (n): 163803
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0           1485
+Number of lines with value#1              0         996942
+----------------------------------------------------------
+Total number of lines                     0         998427
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=93011, Cols=70792
+Density [2-Mode] = 0.00015163
+Average Degree = 12.19058259
+```
+
+## Network ACiA
+ACiA = WA^T * Cite * WA + normalization
+
+### Network ACiA
+ACiA = WA^T * Cite * WA     
+`WAsrw` and `CiteRw` networks   
+Transpose `WAsrw`
+`Cite` - 1-mode to 2-mode 
+Multiply (the same as ACi net)     
+`WAsrw`    
+Multiply 
+```
+==============================================================================
+16. ACiA (93011)
+==============================================================================
+Number of vertices (n): 93011
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1        1877883              0
+Number of lines with value#1         475236              0
+----------------------------------------------------------
+Total number of lines               2353119              0
+----------------------------------------------------------
+Number of loops                       11685              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00027200
+Average Degree = 50.59872488
+```
+### Network ACiA'
+ACiA' = n(WA)^T * Cite * n(WA) = ACi' * n(WA)   
+```
+==============================================================================
+19. ACiA' (93011)
+==============================================================================
+Number of vertices (n): 93011
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1          16860              0
+Number of lines with value#1        2336259              0
+----------------------------------------------------------
+Total number of lines               2353119              0
+----------------------------------------------------------
+Number of loops                       11685              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00027200
+Average Degree = 50.59872488
+```
+
+### Network ACiA"
+ACiA" =  n(WA)^T * n(Cite) * n(WA) = ACi" * n(WA)
+``` 
+==============================================================================
+22. ACiA" (93011)
+==============================================================================
+Number of vertices (n): 93011
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1            703              0
+Number of lines with value#1        2352416              0
+----------------------------------------------------------
+Total number of lines               2353119              0
+----------------------------------------------------------
+Number of loops                       11685              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00027200
+Average Degree = 50.59872488
+```
