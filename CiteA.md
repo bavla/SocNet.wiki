@@ -44,15 +44,15 @@ Temporal networks - next time. Combine in and out distribution in single figure.
 # Analysis 
 
 ## Network CiA
-Citation of works to authors     
-Cleaned networks `WAsrw` and `CiteRw`    
+Citation of works to authors      
+Cleaned networks `WAsrw` and `CiteRw`        
 
 ### Network CiA (without normalization) 
-CiA = Cite * WA
-`CiteRw` - transform - 1-mode to 2-mode     
-Transformed `CiteRw`     
-`WAsrw`  
-Multiply   
+CiA = Cite * WA     
+`CiteRw` - transform - 1-mode to 2-mode       
+Transformed `CiteRw`       
+`WAsrw`     
+Multiply      
 ```
 ==============================================================================
 Info on 2-Mode Network 8. CiA (163803)
