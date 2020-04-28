@@ -209,6 +209,90 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                   2065354.0000
 ```
+**UPD:** I realized what is the problem: I have to extract the vector according to the partition:
+```
+2. 2-Mode partition of N8 (163803)
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1     70792   43.2178     70792   43.2178 BAUMEIST_R(1995)117:497
+         2     93011   56.7822    163803  100.0000 #GRANOVET_M
+ ----------------------------------------------------------------
+       Sum    163803  100.0000
+```
+Ectracted the vector `CiA_indegree_A.vec` [(File)](https://raw.githubusercontent.com/bavla/SocNet/master/analysis/CiteA/CiA_indegree_A.vec)      
+Distributions in R:     
+[(Density plot)](https://github.com/bavla/SocNet/blob/master/pics/CiA_windeg_A.pdf)     
+```
+# density 
+d <- read.csv("./CiA_indegree_A.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+head(t)
+t
+x <- as.numeric(names(t))
+head(x)
+length(t)
+length(x)
+t1 <- t[2:655]
+x1 <- x[2:655]
+plot(x1,t1,log="xy",xlab='authors',ylab='citations', main="CiA weighted indegree", pch=16,cex=0.75)
+```
+[(Cumulative plot) ](https://github.com/bavla/SocNet/blob/master/pics/CiA_windeg_cum.pdf)
+```
+# cumulative 
+len <- length(t)
+len
+z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+plot(x,z,log="xy",pch=16,cex=0.75,xlab='authors',ylab='citations', main="CiA network weighted indegree cumulative / logs")
+```
+The partition according to the weighted indegree: 
+```
+Dimension: 93011
+The lowest value:      1
+The highest value: 13997
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1     51150   54.9935     51150   54.9935        11
+         2     11333   12.1846     62483   67.1781         2
+         3      5483    5.8950     67966   73.0731        20
+         4      3640    3.9135     71606   76.9866        55
+         5      2670    2.8706     74276   79.8572        13
+         6      2015    2.1664     76291   82.0236       125
+         7      1570    1.6880     77861   83.7116        75
+         8      1300    1.3977     79161   85.1093        56
+         9      1071    1.1515     80232   86.2608        99
+        10       886    0.9526     81118   87.2133        22
+        11       706    0.7591     81824   87.9724       108
+        12       640    0.6881     82464   88.6605       158
+        13       584    0.6279     83048   89.2884        59
+        14       531    0.5709     83579   89.8593       148
+        15       443    0.4763     84022   90.3356       315
+        16       409    0.4397     84431   90.7753       153
+        17       350    0.3763     84781   91.1516       180
+        18       378    0.4064     85159   91.5580        85
+        19       304    0.3268     85463   91.8848        30
+        20       279    0.3000     85742   92.1848        70
+        21       275    0.2957     86017   92.4805         7
+        22       276    0.2967     86293   92.7772        78
+        23       253    0.2720     86546   93.0492       276
+        24       172    0.1849     86718   93.2341       908
+        25       215    0.2312     86933   93.4653        63
+        26       227    0.2441     87160   93.7093       464
+        27       172    0.1849     87332   93.8943         9
+        28       168    0.1806     87500   94.0749       124
+        29       161    0.1731     87661   94.2480       225
+        30       149    0.1602     87810   94.4082       250
+        31       121    0.1301     87931   94.5383       353
+        32       137    0.1473     88068   94.6856       358
+        33       115    0.1236     88183   94.8092       282
+        34       134    0.1441     88317   94.9533        88
+        35        99    0.1064     88416   95.0597       691
+```
+Note: number of citations = partition number - 1 (51150 - 0 citations, 11333 - 1, etc. - checked in R).    
+
 ### Network CiA'      
 CiA' = Cite * n(WA)      
 WAsrw - norm2.mcr - choose number of rows:     
@@ -316,7 +400,7 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                    796398.0000
 ```
-Saved vector as `CiA'_weighted indegree.vec` ([file](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60_weighted%20indegree.vec))    
+**OLD: ** Saved vector as `CiA'_weighted indegree.vec` ([file](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60_weighted%20indegree.vec))    
 
 ### Network CiA"
 CiA" = n(Cite) * n(WA)    
@@ -421,7 +505,42 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                    108664.0000
 ```
-Saved vector as `CiA"_weighted indegree.vec` ([file](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60%60_weighted%20indegree.vec))    
+**OLD:** Saved vector as `CiA"_weighted indegree.vec` ([file](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60%60_weighted%20indegree.vec))    
+
+**UPD:** Saved vector according to 2-mode partition [(File) ](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60%60_indegree_A.vec)       
+[(Density plot)](https://github.com/bavla/SocNet/blob/master/pics/CiA%60%60_windeg.pdf)        
+I wanted y scale to be till 1000, but it did not work :( Max on the scale is 500.       
+```
+install.packages("round")
+library(round)
+d <- read.csv("./CiA``_indegree_A.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+head(t)
+length (t)
+names(t)
+x <- as.numeric(names(t))
+head(x)
+x11 <- round(x, digits = 3)
+head(x11)
+length(x11)
+y <- as.vector(t)
+head(y)
+length(y)
+x1 <- x11[2:18431]
+y1 <- y[2:18431]
+head(x1)
+head(y1)
+yt <- c(1,2, 5,10,20,50,100,200,500,1000); yl <- c("1","2","5", "10", "20", "50", "100", "200", "500", "1000")
+plot(x1,y1,log="xy",xlab='authors',ylab='citations', main="CiA weighted indegree", pch=16,cex=0.75)
+axis(side=2,at=yt, labels=yl)
+```
+[Cumulative plot](https://github.com/bavla/SocNet/blob/master/pics/CiA%60%60_windeg_cum.pdf)
+```
+len <- length(t)
+len
+z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+plot(x,z,log="xy",pch=16,cex=0.75,xlab='authors',ylab='citations', main="CiA`` network weighted indegree cumulative / logs")
+```
 
 ## Network ACi
 ACi =  WA^T * Cite + normalization 
