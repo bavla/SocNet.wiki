@@ -426,12 +426,12 @@ Saved vector as `CiA"_weighted indegree.vec` ([file](https://github.com/bavla/So
 ## Network ACi
 ACi =  WA^T * Cite + normalization 
 
-### Network ACi (without normalization) 
-ACi =  WA^T * Cite
-`WAsrw` - transpose 2-mode     
-Transposed WAsrw    
-Cite - 1-mode to 2-mode      
-Multiply:
+### Network ACi (without normalization)    
+ACi =  WA^T * Cite     
+`WAsrw` - transpose 2-mode       
+Transposed WAsrw      
+Cite - 1-mode to 2-mode        
+Multiply:    
 ```
 ==============================================================================
 Info on 2-Mode Network 14. ACi (163803)
