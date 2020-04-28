@@ -209,9 +209,9 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                   2065354.0000
 ```
-### Network CiA'
-CiA' = Cite * n(WA)
-WAsrw - norm2.mcr - choose number of rows: 
+### Network CiA'      
+CiA' = Cite * n(WA)      
+WAsrw - norm2.mcr - choose number of rows:     
 ```   
 2-Mode Network: Rows=70792, Cols=93011
 ```
