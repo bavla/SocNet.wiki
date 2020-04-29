@@ -509,7 +509,8 @@ Sum (all values):                    108664.0000
 
 **UPD:** Saved vector according to 2-mode partition [(File) ](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60%60_indegree_A.vec)       
 [(Density plot)](https://github.com/bavla/SocNet/blob/master/pics/CiA%60%60_windeg.pdf)        
-I wanted y scale to be till 1000, but it did not work :( Max on the scale is 500.       
+Comment: Dasa wanted y scale to be till 1000, but it did not work :( Max on the scale is 500.     
+**OLD CODE** 
 ```
 install.packages("round")
 library(round)
@@ -534,6 +535,17 @@ yt <- c(1,2, 5,10,20,50,100,200,500,1000); yl <- c("1","2","5", "10", "20", "50"
 plot(x1,y1,log="xy",xlab='authors',ylab='citations', main="CiA weighted indegree", pch=16,cex=0.75)
 axis(side=2,at=yt, labels=yl)
 ```
+**NEW CODE - VLADO: **        
+[NEW PLOT](https://github.com/bavla/SocNet/blob/master/pics/CiA%60%60_windegree_new.pdf)
+```
+d <- read.csv("./CiA``_indegree_A.vec",header=FALSE,skip=1)$V1
+t <- table(round(d))
+head(t)
+tail(t)
+x <- as.numeric(names(t))
+plot(x,t,log="xy",xlab='n',ylab='f',main="CiA`` weighted indegree",pch=16,cex=0.75)
+```
+
 [Cumulative plot](https://github.com/bavla/SocNet/blob/master/pics/CiA%60%60_windeg_cum.pdf)
 ```
 len <- length(t)
@@ -880,6 +892,7 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                     54319.0000
 ```
+**OLD **       
 [Density distribution](https://github.com/bavla/SocNet/blob/master/pics/ACi%60%60_woutdegree.pdf)
 ```
 d <- read.csv("./ACi``_w_outdegree.vec",header=FALSE,skip=1)$V1
@@ -909,8 +922,17 @@ yt <- c(1,2, 5,10,20,50,100); yl <- c("1","2","5", "10", "20", "50", "100")
 plot(x1,y1,log="xy",xlab='authors',ylab='citations', main="ACi`` weighted outdegree", pch=16,cex=0.75)
 axis(side=2,at=yt, labels=yl)
 ```
-I dont understand why the y axe has 1000 dimension...     
+Dasa comment: I dont understand why the y axe has 1000 dimension...      
 
+**NEW CODE - VLADO: **
+[NEW PLOT](https://github.com/bavla/SocNet/blob/master/pics/ACi%60%60_woutdegree_new.pdf)
+```
+d <- read.csv("./ACi``_w_outdegree.vec",header=FALSE,skip=1)$V1
+t <- table(round(d))
+x <- as.numeric(names(t))
+plot(x,t,log="xy",xlab='n',ylab='f',main="ACi`` weighted outdegree",pch=16,cex=0.75)
+plot(x1,t1,log="xy",xlab='n',ylab='f',main="ACi`` weighted outdegree",pch=16,cex=0.75)
+```
 [Cumulative](https://github.com/bavla/SocNet/blob/master/pics/ACi%60%60_woutdeg_cum.pdf)
 ```
 len <- length(t)
