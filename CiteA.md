@@ -941,7 +941,88 @@ z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
 plot(x,z,log="xy",pch=16,cex=0.75,xlab='authors',ylab='citations', main="ACi`` weighted outdegree cumulative / logs")
 ```
 
+## The average citations
+outdeg(ACi,a) /indeg(WA,a)       
+`ACi`:     
+vector - outdegree    
+2-mode network - Partition into 2 modes    
+Operations - Vector + Partition - Extract subvector [1]   
+`ACi_outdegree_A.vec`  
+`WA`:      
+vector - indegree    
+2-mode network - Partition into 2 modes    
+Operations - Vector + Partition - Extract subvector [2]   
+`WA_indegree_A.vec`     
+Choose both vectors - ACi as first, WA as second:    
+Vectors - Divide first by second      
+`ACi_out_by_WA_in.vec`     
+`WA` - Partition into 2 modes - Extract subnetwork [2]    
+Get Info:    
+```
+33. ACi_out / WA_in (93011)
+==============================================================================
+Dimension: 93011
+The lowest value:                         0.0000
+The highest value:                      165.0000
 
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     89020                    165.0000   HANEL_M
+         2     35198                    109.0000   VIANA_M
+         3     35197                    109.0000   ANTIQUEI_L
+         4     24946                    105.0000   ZANIN_M
+         5     23028                    105.0000   CRIADO_R
+         6     72407                     96.0000   STOEMMER_N
+         7     51485                     92.0000   DESILVA_S
+         8     19318                     92.0000   PRAGER_S
+         9      7643                     81.0000   GREVE_H
+        10     92798                     74.0000   QADIR_J
+        11     72696                     73.0000   HEIDL_R
+        12     87061                     72.0000   PFLEGER_R
+        13     40610                     71.0000   HALBERT_C
+        14     75607                     68.0000   BOASSO_A
+        15     61770                     66.0000   MANNUCCI_P
+        16     62673                     65.0000   PATIL_P
+        17     92588                     65.0000   TAMILMAN_K
+        18     65810                     64.0000   JONCZYK_C
+        19      6970                     63.5000   BOAS_P
+        20     60921                     62.0000   ROCKENBA_T
+        21     76971                     62.0000   SIYARI_P
+        22     66094                     62.0000   MARZOLLA_M
+        23     25632                     61.0000   PENNI_J
+        24     11874                     61.0000   CONWAY_S
+        25     30004                     60.0000   YONKER_L
+        26     46572                     60.0000   SCIRICA_C
+        27     45742                     60.0000   MCADAM_A
+        28     42167                     60.0000   AALBERS_H
+        29     41331                     60.0000   DECUYPER_A
+        30     78187                     60.0000   KINANE_T
+        31     69143                     59.0000   BASOGLU_K
+        32     63825                     57.0000   RICKARD_N
+        33     25881                     57.0000   SEABROOK_E
+        34     34425                     57.0000   KERN_M
+        35     51801                     56.0000   NONINO_F
+        36     41329                     56.0000   MALI_F
+        37     61481                     55.0000   WENNINGE_H
+        38     59213                     55.0000   ELING_N
+        39     13289                     55.0000   AHA_D
+        40     83869                     55.0000   VIGNA_C
+        41     83868                     55.0000   STOUGH_T
+        42     83867                     55.0000   DECOUCK_M
+        43     83866                     55.0000   DEFEYTER_T
+        44     35336                     55.0000   HUAULT_I
+        45      5131                     53.5000   EDELMAN_A
+        46      7012                     53.0000   SCHENKEL_A
+        47     82181                     53.0000   ROMANCE_M
+        48     88536                     52.0000   SAHAGUN_A
+        49     88535                     52.0000   PENA-Y-L_M
+        50      5157                     51.0000   ANTHIAS_F
+--------------------------------------------------------
+Sum (all values):                    394443.8145
+```
+  
 ## Network ACiA
 ACiA = WA^T * Cite * WA + normalization    
 
