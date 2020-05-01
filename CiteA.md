@@ -74,7 +74,169 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00013837
 Average Degree = 11.12413082
 ```
-Weighted indegree 
+**Indegree:**
+```
+==============================================================================
+29. Input Degree of N6 (163803)
+==============================================================================
+Dimension: 163803
+The lowest value:                         0.0000
+The highest value:                     7166.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     70914                   7166.0000   NEWMAN_M
+         2     70793                   6257.0000   #GRANOVET_M
+         3     70897                   5873.0000   WASSERMA_S
+         4     72511                   5653.0000   FAUST_K
+         5     70999                   5572.0000   BARABASI_A
+         6     71217                   4966.0000   WATTS_D
+         7     70878                   4560.0000   BURT_R
+         8     70881                   4131.0000   FREEMAN_L
+         9     71198                   4047.0000   ALBERT_R
+        10     70823                   4028.0000   BORGATTI_S
+        11     72296                   3322.0000   STROGATZ_S
+        12     72629                   2984.0000   ELLISON_N
+        13     71666                   2836.0000   KLEINBER_J
+        14     72228                   2743.0000   BOYD_D
+        15     72314                   2737.0000   CHRISTAK_N
+        16     89473                   2615.0000   SMITH-LO_L
+        17     71172                   2593.0000   MCPHERSO_M
+        18     75311                   2454.0000   COOK_J
+        19     72267                   2306.0000   FOWLER_J
+        20     71801                   2297.0000   GIRVAN_M
+        21     71398                   1927.0000   SNIJDERS_T
+        22     76359                   1922.0000   EVERETT_M
+        23     71392                   1874.0000   JEONG_H
+        24     71240                   1836.0000   BRASS_D
+        25     71311                   1815.0000   MARSDEN_P
+        26     71497                   1748.0000   KRACKHAR_D
+        27     71180                   1734.0000   WELLMAN_B
+        28     71792                   1725.0000   LESKOVEC_J
+        29     73584                   1702.0000   FORTUNAT_S
+        30     71754                   1512.0000   SCOTT_J
+        31     70832                   1480.0000   ROGERS_E
+        32     71321                   1465.0000   VALENTE_T
+        33     70824                   1371.0000   CROSS_R
+        34     70834                   1340.0000   UZZI_B
+        35     76500                   1323.0000   VICSEK_T
+        36     71434                   1314.0000   BERKMAN_L
+        37     73606                   1305.0000   PATTISON_P
+        38     73582                   1232.0000   CLAUSET_A
+        39     72271                   1195.0000   BONACICH_P
+        40     71787                   1189.0000   TSAI_W
+        41     77641                   1183.0000   FALOUTSO_C
+        42     71661                   1141.0000   ADAMIC_L
+        43     74323                   1124.0000   ROBINS_G
+        44     71802                   1105.0000   LAMBIOTT_R
+        45     72831                   1081.0000   WANG_Y
+        46     71778                   1068.0000   MEHRA_A
+        47     71000                   1060.0000   BARTHELE_M
+        48     71061                   1046.0000   LIN_N
+        49     71511                   1039.0000   KILDUFF_M
+        50     76490                   1035.0000   LAZER_D
+        51     75146                   1024.0000   LABIANCA_G
+        52     71595                   1022.0000   LEE_J
+        53     71638                   1018.0000   POWELL_W
+        54     71982                    988.0000   MOODY_J
+        55     79098                    973.0000   VESPIGNA_A
+        56     73897                    962.0000   ARAL_S
+        57     71022                    952.0000   PORTES_A
+        58     71391                    943.0000   HANDCOCK_M
+        59     72710                    922.0000   MOORE_C
+        60     72804                    919.0000   BRIN_S
+--------------------------------------------------------
+Sum (all values):                   1822166.0000
+```
+Vector `CiA_indegree_A`     
+Plots - frequency and cumulative    
+From vector to partition (cluster 1 = 0, 2 = 1).     
+```
+  Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1     51150   54.9935     51150   54.9935 CUTRONA_C
+         2     11395   12.2512     62545   67.2447 PERSON_B
+         3      5587    6.0068     68132   73.2516 KROL_B
+         4      3672    3.9479     71804   77.1995 CASEY_C
+         5      2718    2.9222     74522   80.1217 EBRAHIM_S
+         6      2081    2.2374     76603   82.3591 ROSENTHA_A
+         7      1564    1.6815     78167   84.0406 WAGNER_G
+         8      1308    1.4063     79475   85.4469 DAVENI_R
+         9      1084    1.1655     80559   86.6123 SHAW_M
+        10       883    0.9494     81442   87.5617 LOEB_S
+        11       695    0.7472     82137   88.3089 BAGCHI_A
+        12       649    0.6978     82786   89.0067 REMIEN_R
+        13       583    0.6268     83369   89.6335 DONALDSO_L
+        14       496    0.5333     83865   90.1668 JOHNSTON_D
+        15       443    0.4763     84308   90.6430 CLARK_W
+        16       428    0.4602     84736   91.1032 MOSS_A
+        17       373    0.4010     85109   91.5042 MUNDRA_K
+        18       331    0.3559     85440   91.8601 ALEXANDE_C
+        19       306    0.3290     85746   92.1891 HARRINGT_J
+        20       268    0.2881     86014   92.4772 MEYER_J
+        21       270    0.2903     86284   92.7675 BRUMMETT_B
+        22       289    0.3107     86573   93.0782 SMITH_R
+        23       246    0.2645     86819   93.3427 PARSONS_J
+        24       197    0.2118     87016   93.5545 WHITE_R
+        25       211    0.2269     87227   93.7814 GERSICK_C
+        26       198    0.2129     87425   93.9943 CHATTERS_L
+        27       164    0.1763     87589   94.1706 GHOSH_S
+        28       162    0.1742     87751   94.3448 BROWN_K
+        29       149    0.1602     87900   94.5050 ELLIOTT_S
+        30       148    0.1591     88048   94.6641 DONATO_K
+        31       141    0.1516     88189   94.8157 CLARKSON_P
+        32       126    0.1355     88315   94.9511 MACCARTH_B
+        33       112    0.1204     88427   95.0716 NEWCOMB_P
+```     
+Without 0: 
+```
+Dimension: 41861
+The lowest value:     2
+The highest value: 7167
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         2     11395   27.2210     11395   27.2210 PERSON_B
+         3      5587   13.3466     16982   40.5676 KROL_B
+         4      3672    8.7719     20654   49.3395 CASEY_C
+         5      2718    6.4929     23372   55.8324 EBRAHIM_S
+         6      2081    4.9712     25453   60.8036 ROSENTHA_A
+         7      1564    3.7362     27017   64.5398 WAGNER_G
+         8      1308    3.1246     28325   67.6644 DAVENI_R
+         9      1084    2.5895     29409   70.2539 SHAW_M
+        10       883    2.1094     30292   72.3633 LOEB_S
+        11       695    1.6603     30987   74.0236 BAGCHI_A
+        12       649    1.5504     31636   75.5739 REMIEN_R
+        13       583    1.3927     32219   76.9666 DONALDSO_L
+        14       496    1.1849     32715   78.1515 JOHNSTON_D
+        15       443    1.0583     33158   79.2098 CLARK_W
+        16       428    1.0224     33586   80.2322 MOSS_A
+        17       373    0.8910     33959   81.1232 MUNDRA_K
+        18       331    0.7907     34290   81.9140 ALEXANDE_C
+        19       306    0.7310     34596   82.6449 HARRINGT_J
+        20       268    0.6402     34864   83.2852 MEYER_J
+        21       270    0.6450     35134   83.9301 BRUMMETT_B
+        22       289    0.6904     35423   84.6205 SMITH_R
+        23       246    0.5877     35669   85.2082 PARSONS_J
+        24       197    0.4706     35866   85.6788 WHITE_R
+        25       211    0.5040     36077   86.1828 GERSICK_C
+        26       198    0.4730     36275   86.6558 CHATTERS_L
+        27       164    0.3918     36439   87.0476 GHOSH_S
+        28       162    0.3870     36601   87.4346 BROWN_K
+        29       149    0.3559     36750   87.7905 ELLIOTT_S
+        30       148    0.3536     36898   88.1441 DONATO_K
+        31       141    0.3368     37039   88.4809 CLARKSON_P
+        32       126    0.3010     37165   88.7819 MACCARTH_B
+        33       112    0.2676     37277   89.0495 NEWCOMB_P
+        34       130    0.3106     37407   89.3600 YU_B
+        35        89    0.2126     37496   89.5726 STANTON_B
+        36       120    0.2867     37616   89.8593 SCHROEDE_J
+```
+**Weighted indegree **
 ```
 ==============================================================================
 10. Weighted Input Degree of N8 CiA (163803)
@@ -291,8 +453,51 @@ Frequency distribution of cluster values:
         34       134    0.1441     88317   94.9533        88
         35        99    0.1064     88416   95.0597       691
 ```
-Note: number of citations = partition number - 1 (51150 - 0 citations, 11333 - 1, etc. - checked in R).    
-
+Note: number of citations = partition number - 1 (51150 - 0 citations, 11333 - 1, etc. - checked in R).  
+Without 0: 
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         2     11333   27.0729     11333   27.0729 PERSON_B
+         3      5483   13.0981     16816   40.1710 KROL_B
+         4      3640    8.6954     20456   48.8665 CASEY_C
+         5      2670    6.3783     23126   55.2447 EBRAHIM_S
+         6      2015    4.8135     25141   60.0583 ROSENTHA_A
+         7      1570    3.7505     26711   63.8088 THOMPSON_A
+         8      1300    3.1055     28011   66.9143 DAVENI_R
+         9      1071    2.5585     29082   69.4728 SHAW_M
+        10       886    2.1165     29968   71.5893 LOEB_S
+        11       706    1.6865     30674   73.2758 BAGCHI_A
+        12       640    1.5289     31314   74.8047 REMIEN_R
+        13       584    1.3951     31898   76.1998 DONALDSO_L
+        14       531    1.2685     32429   77.4683 JOHNSTON_D
+        15       443    1.0583     32872   78.5266 CLARK_W
+        16       409    0.9770     33281   79.5036 MOSS_A
+        17       350    0.8361     33631   80.3397 MUNDRA_K
+        18       378    0.9030     34009   81.2427 ALEXANDE_C
+        19       304    0.7262     34313   81.9689 HARRINGT_J
+        20       279    0.6665     34592   82.6354 MEYER_J
+        21       275    0.6569     34867   83.2923 BRUMMETT_B
+        22       276    0.6593     35143   83.9516 WALSH_J
+        23       253    0.6044     35396   84.5560 PAXTON_P
+        24       172    0.4109     35568   84.9669 VERHAEGH_P
+        25       215    0.5136     35783   85.4805 GERSICK_C
+        26       227    0.5423     36010   86.0228 LIN_L
+        27       172    0.4109     36182   86.4337 CHATTERS_L
+        28       168    0.4013     36350   86.8350 RAO_A
+        29       161    0.3846     36511   87.2196 BROWN_K
+        30       149    0.3559     36660   87.5755 ELLIOTT_S
+        31       121    0.2891     36781   87.8646 DONATO_K
+        32       137    0.3273     36918   88.1919 JOHNSON_H
+        33       115    0.2747     37033   88.4666 VEENSTRA_G
+        34       134    0.3201     37167   88.7867 CLARKSON_P
+        35        99    0.2365     37266   89.0232 EWING_B
+        36       123    0.2938     37389   89.3170 NEWCOMB_P
+        37        89    0.2126     37478   89.5296 GARCIA_E
+        38        79    0.1887     37557   89.7184 MOORE_R
+        39        99    0.2365     37656   89.9549 HITT_M
+        40        84    0.2007     37740   90.1555 EPPINGER_S
+```
 ### Network CiA'      
 CiA' = Cite * n(WA)      
 WAsrw - norm2.mcr - choose number of rows:     
@@ -505,6 +710,9 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                    108664.0000
 ```
+Partition: 
+
+
 **OLD:** Saved vector as `CiA"_weighted indegree.vec` ([file](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60%60_weighted%20indegree.vec))    
 
 **UPD:** Saved vector according to 2-mode partition [(File) ](https://github.com/bavla/SocNet/blob/master/analysis/CiteA/CiA%60%60_indegree_A.vec)       
@@ -633,6 +841,7 @@ Sum (all values):                   2446876.0000
 These are not the citing authors, but works (most cited by the authors). 
 **UPD:** Exracted the subvector according to the 2-mode partition, top-50 authors:       
 [Vec File](https://raw.githubusercontent.com/bavla/SocNet/master/analysis/CiteA/ACi_w_outdegree.vec)
+**Weighted outdegree**
 ```
 ==============================================================================
 23. Extracting from V19 vertices determined by C7 [1] (93011)
@@ -739,46 +948,176 @@ Frequency distribution of cluster values:
          8      3063    3.2932     61937   66.5910 KEEFE_F
          9      2612    2.8083     64549   69.3993 ADDISS_D
         10      2383    2.5621     66932   71.9614 PERSON_B
-        11      1989    2.1385     68921   74.0998 SIEGEL_K
-        12      1720    1.8492     70641   75.9491 MORENO_J
-        13      1529    1.6439     72170   77.5930 HARRINGT_J
-        14      1323    1.4224     73493   79.0154 GERSICK_C
-        15      1312    1.4106     74805   80.4260 LOEB_S
-        16      1131    1.2160     75936   81.6420 DUERR_H
-        17       992    1.0665     76928   82.7085 ABRAHAMS_E
-        18       925    0.9945     77853   83.7030 MEYER_J
-        19       819    0.8805     78672   84.5835 DEMISSIE_M
-        20       782    0.8408     79454   85.4243 ELLISON_C
-        21       677    0.7279     80131   86.1522 LAI_X
-        22       648    0.6967     80779   86.8489 AXELROD_R
-        23       571    0.6139     81350   87.4628 ROGERS_E
-        24       527    0.5666     81877   88.0294 RASHID_A
-        25       530    0.5698     82407   88.5992 KUMARI_A
-        26       479    0.5150     82886   89.1142 EICHNER_M
-        27       424    0.4559     83310   89.5701 PLOTNIKO_R
-        28       414    0.4451     83724   90.0152 LLOYD_J
-        29       371    0.3989     84095   90.4140 NEWCOMB_P
-        30       331    0.3559     84426   90.7699 MOORE_R
-        31       352    0.3784     84778   91.1484 BARNEY_J
-        32       284    0.3053     85062   91.4537 MOSS_A
-        33       304    0.3268     85366   91.7805 HOFFMAN_D
-        34       270    0.2903     85636   92.0708 WALKER_G
-        35       265    0.2849     85901   92.3557 DEVLAS_S
-        36       210    0.2258     86111   92.5815 GREEN_S
-        37       189    0.2032     86300   92.7847 GUTIERRE_A
-        38       232    0.2494     86532   93.0342 COHEN_P
-        39       204    0.2193     86736   93.2535 WILKINSO_J
-        40       205    0.2204     86941   93.4739 MARTIN_P
-        41       195    0.2097     87136   93.6835 YOUNG_M
-        42       168    0.1806     87304   93.8642 GARCIA_E
-        43       163    0.1752     87467   94.0394 STEWART_D
-        44       174    0.1871     87641   94.2265 JOHNSTON_L
-        45       174    0.1871     87815   94.4136 MILLER_D
-        46       148    0.1591     87963   94.5727 BAGCHI_A
-        47       154    0.1656     88117   94.7383 BRYANT_J
-        48       121    0.1301     88238   94.8683 ROWLES_C
-        49       107    0.1150     88345   94.9834 ROSENKOP_L
-        50       100    0.1075     88445   95.0909 BROWN_K
+```
+Without 0 cluster: 
+```
+The lowest value:     2
+The highest value: 2174
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         2     10638   14.7851     10638   14.7851 BRUMMETT_B
+         3      8004   11.1242     18642   25.9093 MOHAMMED_S
+         4      6211    8.6323     24853   34.5416 CUTRONA_C
+         5      5081    7.0618     29934   41.6033 KROL_B
+         6      4229    5.8776     34163   47.4809 NADKARNI_S
+         7      3651    5.0743     37814   52.5552 HUNTER_M
+         8      3063    4.2571     40877   56.8123 KEEFE_F
+         9      2612    3.6302     43489   60.4425 ADDISS_D
+        10      2383    3.3120     45872   63.7545 PERSON_B
+        11      1989    2.7644     47861   66.5189 SIEGEL_K
+        12      1720    2.3905     49581   68.9094 MORENO_J
+        13      1529    2.1251     51110   71.0345 HARRINGT_J
+        14      1323    1.8388     52433   72.8732 GERSICK_C
+        15      1312    1.8235     53745   74.6967 LOEB_S
+        16      1131    1.5719     54876   76.2686 DUERR_H
+        17       992    1.3787     55868   77.6473 ABRAHAMS_E
+        18       925    1.2856     56793   78.9329 MEYER_J
+        19       819    1.1383     57612   80.0712 DEMISSIE_M
+        20       782    1.0869     58394   81.1580 ELLISON_C
+        21       677    0.9409     59071   82.0989 LAI_X
+        22       648    0.9006     59719   82.9995 AXELROD_R
+        23       571    0.7936     60290   83.7931 ROGERS_E
+        24       527    0.7324     60817   84.5256 RASHID_A
+        25       530    0.7366     61347   85.2622 KUMARI_A
+        26       479    0.6657     61826   85.9279 EICHNER_M
+        27       424    0.5893     62250   86.5172 PLOTNIKO_R
+        28       414    0.5754     62664   87.0926 LLOYD_J
+        29       371    0.5156     63035   87.6082 NEWCOMB_P
+        30       331    0.4600     63366   88.0683 MOORE_R
+        31       352    0.4892     63718   88.5575 BARNEY_J
+        32       284    0.3947     64002   88.9522 MOSS_A
+        33       304    0.4225     64306   89.3747 HOFFMAN_D
+        34       270    0.3753     64576   89.7500 WALKER_G
+        35       265    0.3683     64841   90.1183 DEVLAS_S
+```
+**Outdegree**
+```
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      2039                   1265.0000   WANG_Y
+         2       215                   1194.0000   LI_Y
+         3       867                   1185.0000   WANG_X
+         4      4692                   1109.0000   LIU_Y
+         5      3557                   1107.0000   ZHANG_J
+         6      1037                   1089.0000   ZHANG_Y
+         7      2719                   1054.0000   KIM_J
+         8      3077                   1030.0000   LI_J
+         9      4204                   1023.0000   CHEN_Y
+        10      5840                   1020.0000   LI_X
+        11       882                    966.0000   WANG_H
+        12       982                    955.0000   LEE_S
+        13       803                    914.0000   LEE_J
+        14       771                    885.0000   WANG_J
+        15      3900                    873.0000   LIU_J
+        16     14209                    820.0000   ZHANG_X
+        17      3814                    803.0000   ZHANG_Z
+        18      3817                    774.0000   WANG_L
+        19      1055                    744.0000   CHEN_H
+        20      4266                    734.0000   WU_Y
+        21      3556                    712.0000   WANG_Z
+        22      3584                    708.0000   LIU_X
+        23      2749                    696.0000   KIM_H
+        24      6272                    694.0000   WANG_S
+        25      9183                    694.0000   LI_H
+        26      1175                    684.0000   WANG_C
+        27      4725                    679.0000   CHEN_S
+        28      3391                    667.0000   CHEN_X
+        29      3816                    665.0000   LIU_L
+        30      1677                    642.0000   CHEN_W
+        31      3574                    627.0000   ZHANG_C
+        32      2939                    626.0000   KIM_Y
+        33      1965                    621.0000   WU_J
+        34      9845                    618.0000   YANG_Y
+        35       434                    615.0000   KIM_S
+        36     11174                    615.0000   LI_M
+        37      4895                    614.0000   LIU_C
+        38      5844                    611.0000   YANG_J
+        39      1017                    602.0000   WANG_W
+        40      3580                    586.0000   CHEN_C
+        41      5600                    586.0000   LI_Z
+        42      6906                    585.0000   LI_C
+        43       774                    582.0000   CHEN_J
+        44      4075                    579.0000   ZHANG_H
+        45      5282                    578.0000   ZHANG_L
+        46     24611                    570.0000   MA_J
+        47      5026                    557.0000   YANG_S
+        48        87                    554.0000   CHEN_L
+        49       529                    531.0000   VALENTE_T
+        50      1025                    516.0000   LIU_Z
+        51        95                    507.0000   PARK_H
+        52      3531                    505.0000   ROBINS_G
+        53      2008                    499.0000   LIU_H
+        54      1288                    499.0000   PARK_J
+        55      1727                    498.0000   SMITH_J
+        56      2297                    494.0000   LI_S
+        57     10170                    492.0000   LIN_Y
+        58      2032                    490.0000   LEE_C
+        59      9175                    487.0000   HUANG_H
+        60        31                    484.0000   BORGATTI_S
+--------------------------------------------------------
+Sum (all values):                    998427.0000
+```
+Partition: 
+```
+Dimension: 93011
+The lowest value:     1
+The highest value: 1266
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1     21060   22.6425     21060   22.6425 CHARMAZ_K
+         2     10789   11.5997     31849   34.2422 BRUMMETT_B
+         3      8114    8.7237     39963   42.9659 MOHAMMED_S
+         4      6394    6.8745     46357   49.8403 CUTRONA_C
+         5      5169    5.5574     51526   55.3977 KROL_B
+         6      4419    4.7511     55945   60.1488 NADKARNI_S
+         7      3657    3.9318     59602   64.0806 HUNTER_M
+         8      3125    3.3598     62727   67.4404 HELGESON_V
+         9      2697    2.8997     65424   70.3401 ADDISS_D
+        10      2450    2.6341     67874   72.9742 PERSON_B
+```
+Without 0 cluster: 
+```
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         2     10789   14.9949     10789   14.9949 BRUMMETT_B
+         3      8114   11.2771     18903   26.2720 MOHAMMED_S
+         4      6394    8.8866     25297   35.1586 CUTRONA_C
+         5      5169    7.1841     30466   42.3427 KROL_B
+         6      4419    6.1417     34885   48.4844 NADKARNI_S
+         7      3657    5.0826     38542   53.5670 HUNTER_M
+         8      3125    4.3432     41667   57.9102 HELGESON_V
+         9      2697    3.7484     44364   61.6586 ADDISS_D
+        10      2450    3.4051     46814   65.0637 PERSON_B
+        11      2002    2.7824     48816   67.8462 SIEGEL_K
+        12      1817    2.5253     50633   70.3715 EISENHAR_K
+        13      1542    2.1431     52175   72.5146 HARRINGT_J
+        14      1389    1.9305     53564   74.4451 GERSICK_C
+        15      1298    1.8040     54862   76.2491 LOEB_S
+        16      1182    1.6428     56044   77.8919 MCLAUGHL_M
+        17      1036    1.4399     57080   79.3318 ABRAHAMS_E
+        18       937    1.3023     58017   80.6340 GOTTLIEB_B
+        19       880    1.2231     58897   81.8571 DEMISSIE_M
+        20       811    1.1272     59708   82.9843 ROGERS_E
+        21       664    0.9229     60372   83.9071 RASHID_A
+        22       657    0.9131     61029   84.8202 RAO_A
+        23       597    0.8297     61626   85.6500 EICHNER_M
+        24       562    0.7811     62188   86.4310 EPPINGER_S
+        25       538    0.7477     62726   87.1788 KUMARI_A
+        26       476    0.6616     63202   87.8403 SCHILLIN_M
+        27       408    0.5671     63610   88.4074 NEWCOMB_P
+        28       436    0.6060     64046   89.0134 DIJST_M
+        29       347    0.4823     64393   89.4956 SHAPIRO_M
+        30       368    0.5115     64761   90.0071 KING_R
 ```
 
 ### Network ACi'
