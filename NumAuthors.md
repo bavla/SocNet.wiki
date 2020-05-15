@@ -433,3 +433,4 @@ text(1981,dva[3]-4.5,"2",cex=1.2)
 text(1981,trp[3]-6.5,"3-5",cex=1.2)
 text(1981,nad[3]+3,"6-",cex=1.2)
 ``` 
+[[https://github.com/bavla/SocNet/blob/master/pics/figure1C.png|alt=Number of authors / lowess]]
