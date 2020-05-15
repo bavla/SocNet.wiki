@@ -1,5 +1,3 @@
-[[Previous analysis|CitA_previous]]           
-
 # Paper 
 
 ## Analysis in previous version of the article
@@ -40,6 +38,10 @@ Citations among authors from ACiA and ACiA"
 * islands   
 
 Temporal networks - next time. Combine in and out distribution in single figure.
+
+[[Previous analysis|CitA_previous]]           
+[[Analysis CiA, ACi|CiA_ACi]]      
+[[Analysis ACiA|ACiA]]     
 
 # Analysis 
 
