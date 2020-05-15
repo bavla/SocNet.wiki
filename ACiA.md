@@ -97,6 +97,7 @@ Average Degree = 50.59872488
 Sum (all values):                     48861.0000
 ```
 Saved as ``ACiA_loops``
+Should we count self-citations measures (as = loops / weighted outdegree)? 
 
 ### Islands - General 
 [5, 200]   
@@ -136,7 +137,7 @@ Frequency distribution of cluster values:
 Saved islands in different files.    
 Make sense: clusters 1 (Newman, Animal SNA, Dunbar, Christakis and Fowler), 2 (Latkin). There are some known names also in some clusters (Batagelj, Ferligoj, Doreian et al.).     
 
-Removed loops: the partition on islands is the same  
+Removed loops: the partition on islands is the same.   
 
 ## Largest line weights
 ``ACiA`` - removed loops    
@@ -213,6 +214,7 @@ Found the ID numbers of nodes and the IDs of their clusters
  32 "FARINE_D"    23567   107 
 ```
 Only 3 islands: 107 (162 nodes), 108 (51 nodes), 104 (37 nodes) -- they are the largest islands. 
+Should I use simple islands for this approach? 
 
 ## ACiA'' network 
 ### Loops 
@@ -241,6 +243,7 @@ Highest values:
 Sum (all values):                      1148.0449
 ```
 Saved as ``ACiA''_loops``    
+Should we count self-citations measures (as = loops / weighted outdegree)? 
 
 ### Islands -- general 
 Removed loops    
@@ -296,7 +299,7 @@ Frequency distribution of cluster values:
         36        10    0.0108     91375   98.2411 NETTLE_D
         37        10    0.0108     91385   98.2518 FOWLER_J
 ```
-Island of 200 nodes looks interesting. Saved also 2-4, 5-10, 11-31, 32-53. Interesting to find some authors as Latour, Giddens, or O. Koltsova (Russian HSE).     
+Island of 200 nodes looks interesting, it contains the authors both from SocSci and NetSci. Saved also 2-4, 5-10, 11-31, 32-53. Interesting to find some authors as Latour, Giddens, or O. Koltsova (Russian HSE).     
 
 I decided to use the same approach: extract the islands for the authors with strong ties.     
 Line weights 
@@ -374,3 +377,4 @@ Treshold 2.2 = 38 nodes
  38 "CHARBONN_P"    48841    0 
 ```
 Islands: 308 (200 nodes), 275 (10 nodes), 281 (11 nodes), 302 (8 nodes), in total 229 nodes. 
+Should I use the simple islands approach instead? 
