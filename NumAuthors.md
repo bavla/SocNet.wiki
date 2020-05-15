@@ -396,3 +396,38 @@ Besides the general trend to higher collaboration, the reason could be also the 
 > for (k in 1:10) points(rownames(df),df[,k],col=b[k],type="l")
 > for (k in 1:10) text(1978+3*k,df[3*k,k],as.character(k-1),cex=0.7)
 ``` 
+
+### Picture with joined counts (3-5) and (6-)
+
+May 15, 2020
+
+``` 
+df <-  COPY FROM 'NumAuth.Rdata' 
+s <- df[,2]; s[40] <- 0
+x <- as.numeric(rownames(df))
+ena <- df[,2]
+dva <- df[,3]
+trp <- df[,4]+df[,5]+df[,6]
+nad <- df[,7]+df[,8]+df[,9]+df[,10]
+plot(rownames(df),s,xlab="year",ylab="percentage",main="Percentages of number of authors",type="n")
+points(x,ena,col="red",type="l",lw=2)
+points(x,dva,col="blue",type="l",lw=2)
+points(x,trp,col="magenta",type="l",lw=2)
+points(x,nad,col="orange",type="l",lw=2)
+text(1981,ena[3]-1,"1",cex=1.2)
+text(1981,dva[3]-3,"2",cex=1.2)
+text(1981,trp[3]-5,"3-5",cex=1.2)
+text(1981,nad[3]+3.5,"6-",cex=1.2)
+``` 
+Simplified picture with data smoothed using the function lowess. 
+```
+plot(rownames(df),s,xlab="year",ylab="percentage",main="Percentages of number of authors / lowess",type="n")
+lines(lowess(x,ena),col="red",lw=2)
+lines(lowess(x,dva),col="blue",lw=2)
+lines(lowess(x,trp),col="magenta",lw=2)
+lines(lowess(x,nad),col="orange",lw=2)
+text(1981,ena[3]+4,"1",cex=1.2)
+text(1981,dva[3]-4.5,"2",cex=1.2)
+text(1981,trp[3]-6.5,"3-5",cex=1.2)
+text(1981,nad[3]+3,"6-",cex=1.2)
+``` 
