@@ -43,7 +43,7 @@ Temporal networks - next time. Combine in and out distribution in single figure.
 [[Analysis CiA, ACi|CiA_ACi]]      
 [[Analysis ACiA|ACiA]]     
 
-# Analysis 
+# CiA, ACi
 
 ## Network CiA
 Citation of works to authors      
