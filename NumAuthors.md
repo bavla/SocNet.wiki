@@ -402,6 +402,8 @@ Besides the general trend to higher collaboration, the reason could be also the 
 May 15, 2020
 
 ``` 
+wdir <- "C:/Users/batagelj/Documents/papers/2019/SNA/X/nets"
+setwd(wdir)
 df <-  COPY FROM 'NumAuth.Rdata' 
 s <- df[,2]; s[40] <- 0
 x <- as.numeric(rownames(df))
