@@ -41,7 +41,37 @@ But:
 TCiA._info['dim']
 [70792, 93011]
 ```
-Unfortunately, I can't use any formulas which require `A = list(TCiA.nodesMode(2))`. 
+What is wrong?     
+Need to count indegree and weighted indegree for TCiA     
+Indegree:    
+```
+>>> Au = list(TCiA.nodesMode(2))
+>>> Ind = [ [a-70792,TCiA._nodes[a][3]['lab'],TCiA.TQnetInDeg(a)] for a in Au ]
+>>> Ind[70792]
+[1, '#GRANOVET_M', [(1894, 1973, 0), (1973, 1974, 1), (1974, 1995, 0), (1995, 1996, 1), (1996, 2005, 0), (2005, 2006, 1), (2006, 2019, 0)]]
+>>> Ind[70913]
+[122, 'NEWMAN_M', [(1894, 2000, 0), (2000, 2001, 2), (2001, 2002, 7), (2002, 2003, 3), (2003, 2004, 8), (2004, 2005, 9), (2005, 2006, 1), (2006, 2007, 3), (2007, 2008, 1), (2008, 2010, 2), (2010, 2011, 1), (2011, 2016, 0), (2016, 2017, 2), (2017, 2019, 0)]]
+>>> 
+```
+Something is strange, the degrees for these authors is much larger.      
+Weighted indegree:      
+```
+>>> wInd = [ [a-70792,TCiA._nodes[a][3]['lab'],TCiA.TQnetInSum(a)] for a in Au ]
+>>> wInd[70792]
+[1, '#GRANOVET_M', [(1894, 1973, 0), (1973, 1974, 1), (1974, 1995, 0), (1995, 1996, 1), (1996, 2005, 0), (2005, 2006, 1), (2006, 2019, 0)]]
+>>> wInd[70913]
+[122, 'NEWMAN_M', [(1894, 2000, 0), (2000, 2001, 3), (2001, 2002, 11), (2002, 2003, 4), (2003, 2004, 13), (2004, 2005, 14), (2005, 2006, 1), (2006, 2007, 4), (2007, 2008, 1), (2008, 2010, 2), (2010, 2011, 1), (2011, 2016, 0), (2016, 2017, 2), (2017, 2019, 0)]]
+>>> 
+```
+The same here :( 
+```
+>>> Tot = [(e[0], TQ.total(e[2])) for e in Ind ]
+>>> Tot[70792]
+(1, 3)
+>>> Tot1 = [(e[0], TQ.total(e[2])) for e in wInd ]
+>>> Tot1[70913]
+(122, 58)
+```
 
 ## Diagrams from TACiA for the top pairs    
 Robins-Pattison    298      
@@ -54,7 +84,7 @@ Pattison-Robins  146
 Dunbar-Roberts  145     
 
 ### Network creation 
-Previously, we used the WAcum network as a second one for multiplication, so did I:     
+Previously, we used the WAcum network as a second netfor multiplication, so did I:     
 ```
 AWi = WAi.transpose()
 net = wdir+"/WAcum.json"
@@ -68,7 +98,7 @@ Checked:
 ai = { v[3]['lab']: k for k,v in TACiA._nodes.items() }
 TACiA._links[(ai['BORGATTI_S'],ai['EVERETT_M'])][4]['tq']
 ```
-Then I know how to create "regular" pictures, with N.TQshow, but not how we did with Python and R in February.    
+Then I know how to create "regular" pictures, with N.TQshow, but not how we did with Python and R in February. We did not do it for two people.    
 
 ## Diagrams from TACiA 
 For the first 6 or 8 from Table 1 (second or third column):     
@@ -109,7 +139,7 @@ TQ.TqSummary(Indeg)
 TQmax = 3000; Tmin = 1970; Tmax = 2019; w = 600; h = 180
 N.TQshow(Indeg,cdir,TQmax,Tmin,Tmax,w,h,'Neman M',fill='blue')
 ```
-Weighted indegree (?) 
+Weighted indegree
 ```
 wIndeg = TACiA.TQnetInSum(ai['NEWMAN_M'])
 TQ.TqSummary(wIndeg)
@@ -137,7 +167,7 @@ KeyError: (2, 2)
 ```
 Indegree
 ```
-wInDeg = [ [TACiA._nodes[a][3]['lab'],TACiA.TQnetInDeg(a)] for a in A ]
+InDeg = [ [TACiA._nodes[a][3]['lab'],TACiA.TQnetInDeg(a)] for a in A ]
 ```
 Weighted Indegree: 
 ```
