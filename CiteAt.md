@@ -5,15 +5,15 @@ For the first 6 or 8 from Table 1 (second or third column):
 1. joint diagram of indeg TCiA and windeg TCiA     
 2. diagram windeg TCiA''    
 
-I select the 3rd column:     
-NEWMAN_M
-GRANOVET_M
-BURT_R
-FREEMAN_L
-BARABASI_A
-WASSERMA_S
-WATTS_D
-FAUST_K
+I selected the 3rd column:     
+NEWMAN_M      
+GRANOVET_M      
+BURT_R     
+FREEMAN_L     
+BARABASI_A     
+WASSERMA_S     
+WATTS_D     
+FAUST_K     
 
 ### TCiA construction
 TCiA = TCite * TWA
