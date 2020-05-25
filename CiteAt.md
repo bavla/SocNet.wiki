@@ -152,18 +152,10 @@ The question is: should they sum up to the values of CiA indegree and weighted i
 If we want to use Python and R for pictures, then     
 Self-citation - should be smth like this?: 
 ```
+TACiA = N.TQmultiply(N.TQmultiply(AWi,Cii),WAc,True)
+A = list(TACiA.nodes())
 LP = [ [a,TACiA._nodes[a][3]['lab'],TACiA.getLink((a,a),'tq')] for a in A ]
 ``` 
-But I have error: 
-```
-Traceback (most recent call last):
-  File "<pyshell#111>", line 1, in <module>
-    Dt2 = [ [a,TACiA._nodes[a][3]['lab'],TACiA.getLink((a,a),'tq')] for a in A ]
-  File "<pyshell#111>", line 1, in <listcomp>
-    Dt2 = [ [a,TACiA._nodes[a][3]['lab'],TACiA.getLink((a,a),'tq')] for a in A ]
-  File "C:/Nets\Nets.py", line 209, in getLink
-    return self._links[e][4].get(key,null)
-KeyError: (2, 2)
 ```
 Indegree
 ```
