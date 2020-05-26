@@ -162,21 +162,113 @@ Pattison-Robins  146
 Dunbar-Roberts  145     
 
 ### Network creation 
-Previously, we used the WAcum network as a second netfor multiplication, so did I:     
+TACiA = WAi * CiI * WAc 
 ```
 AWi = WAi.transpose()
 net = wdir+"/WAcum.json"
 WAc = N.loadNetJSON(net)
 TACiA = N.TQmultiply(N.TQmultiply(AWi,Cii),WAc,True)
-TACiA._info
-{'simple': True, 'mode': 1, 'multirel': False, 'temporal': True, 'Network': 'testXtestXtest', 'title': 'PROD of PROD of instant + instant + cumulative', 'meta': [{'date': 'Tue Feb 18 15:18:19 2020', 'title': 'twoMode2netJSON'}, {'date': 'Tue Feb 18 15:18:20 2020', 'title': 'saved from Graph to netJSON'}], 'legends': {'Tlabs': {'1894': '1894', '1895': '1895', '1896': '1896', '1897': '1897', '1898': '1898', '1899': '1899', '1900': '1900', '1901': '1901', '1902': '1902', '1903': '1903', '1904': '1904', '1905': '1905', '1906': '1906', '1907': '1907', '1908': '1908', '1909': '1909', '1910': '1910', '1911': '1911', '1912': '1912', '1913': '1913', '1914': '1914', '1915': '1915', '1916': '1916', '1917': '1917', '1918': '1918', '1919': '1919', '1920': '1920', '1921': '1921', '1922': '1922', '1923': '1923', '1924': '1924', '1925': '1925', '1926': '1926', '1927': '1927', '1928': '1928', '1929': '1929', '1930': '1930', '1931': '1931', '1932': '1932', '1933': '1933', '1934': '1934', '1935': '1935', '1936': '1936', '1937': '1937', '1938': '1938', '1939': '1939', '1940': '1940', '1941': '1941', '1942': '1942', '1943': '1943', '1944': '1944', '1945': '1945', '1946': '1946', '1947': '1947', '1948': '1948', '1949': '1949', '1950': '1950', '1951': '1951', '1952': '1952', '1953': '1953', '1954': '1954', '1955': '1955', '1956': '1956', '1957': '1957', '1958': '1958', '1959': '1959', '1960': '1960', '1961': '1961', '1962': '1962', '1963': '1963', '1964': '1964', '1965': '1965', '1966': '1966', '1967': '1967', '1968': '1968', '1969': '1969', '1970': '1970', '1971': '1971', '1972': '1972', '1973': '1973', '1974': '1974', '1975': '1975', '1976': '1976', '1977': '1977', '1978': '1978', '1979': '1979', '1980': '1980', '1981': '1981', '1982': '1982', '1983': '1983', '1984': '1984', '1985': '1985', '1986': '1986', '1987': '1987', '1988': '1988', '1989': '1989', '1990': '1990', '1991': '1991', '1992': '1992', '1993': '1993', '1994': '1994', '1995': '1995', '1996': '1996', '1997': '1997', '1998': '1998', '1999': '1999', '2000': '2000', '2001': '2001', '2002': '2002', '2003': '2003', '2004': '2004', '2005': '2005', '2006': '2006', '2007': '2007', '2008': '2008', '2009': '2009', '2010': '2010', '2011': '2011', '2012': '2012', '2013': '2013', '2014': '2014', '2015': '2015', '2016': '2016', '2017': '2017', '2018': '2018'}}, 'required': {'nodes': ['id', 'mode', 'lab', 'act'], 'links': ['n1', 'n2', 'type', 'tq']}, 'dim': [93011, 93011], 'time': (1894, 2018), 'nNodes': 93011}
 ```
 Checked: 
 ```
 ai = { v[3]['lab']: k for k,v in TACiA._nodes.items() }
 TACiA._links[(ai['BORGATTI_S'],ai['EVERETT_M'])][4]['tq']
 ```
-Then I know how to create "regular" pictures, with N.TQshow, but not how we did with Python and R in February. We did not do it for two people.    
+TACiA = WAi * CiI * WAc = WAi * TCiA 
+```
+TACiA = N.TQmultiply(WAi.transpose(),TCiA,oneMode=True)
+TACiA.Info()
+```
+Obtain the values: 
+```
+T = TACiA.TQtopLinks(thresh=140)
+T[0]
+for i in range(len(T)): print(i,T[i][2],'-',T[i][3],":",T[i][4])
+
+0 DUNBAR_R - DUNBAR_R : 589
+1 LATKIN_C - LATKIN_C : 387
+2 ROBINS_G - PATTISON_P : 298
+3 CHRISTAK_N - CHRISTAK_N : 291
+4 VALENTE_T - VALENTE_T : 280
+5 BURT_R - BURT_R : 268
+6 NEWMAN_M - NEWMAN_M : 248
+7 FOWLER_J - CHRISTAK_N : 239
+8 CHRISTAK_N - FOWLER_J : 236
+9 ROBINS_G - ROBINS_G : 232
+10 PATTISON_P - PATTISON_P : 224
+11 FOWLER_J - FOWLER_J : 220
+12 CROFT_D - JAMES_R : 215
+13 CROFT_D - CROFT_D : 204
+14 BARABASI_A - BARABASI_A : 201
+15 FARINE_D - FARINE_D : 191
+16 CROFT_D - KRAUSE_J : 189
+17 SNIJDERS_T - SNIJDERS_T : 188
+18 LIU_J - NEWMAN_M : 158
+19 WELLMAN_B - WELLMAN_B : 153
+20 ZHANG_Y - NEWMAN_M : 148
+21 NEWMAN_M - BARABASI_A : 147
+22 DOREIAN_P - DOREIAN_P : 147
+23 BORGATTI_S - BORGATTI_S : 146
+24 PATTISON_P - ROBINS_G : 146
+25 KRAUSE_J - JAMES_R : 146
+26 ZENOU_Y - ZENOU_Y : 146
+27 DUNBAR_R - ROBERTS_S : 145
+28 RICE_E - RICE_E : 143
+29 JAMES_R - JAMES_R : 142
+30 KRAUSE_J - KRAUSE_J : 141
+```
+Write in json: 
+```
+import json
+Tjs = json.dumps(T)
+json = open("TACiA.json","w")
+json.write(Tjs)
+json.close()
+```
+We need: 
+```
+2 ROBINS_G - PATTISON_P : 298
+7 FOWLER_J - CHRISTAK_N : 239
+8 CHRISTAK_N - FOWLER_J : 236
+12 CROFT_D - JAMES_R : 215
+16 CROFT_D - KRAUSE_J : 189
+21 NEWMAN_M - BARABASI_A : 147
+24 PATTISON_P - ROBINS_G : 146
+27 DUNBAR_R - ROBERTS_S : 145
+```
+in R these are: 
+```
+jsonTj <- paste(wdir,"/","TACiA.json",sep="")
+Tj <- fromJSON(jsonTj,flatten=TRUE)
+# test: Tj[[3]]
+
+# I checked the numbers of the pairs that we need in Tj: 3,8,9,13,17,22,25,28
+Tj1 <- list(Tj[[3]], Tj[[8]], Tj[[9]], Tj[[13]], Tj[[17]], Tj[[22]], Tj[[25]], Tj[[28]]) # I selected them to a separate list 
+Tj1 # to check. now they have ranks 1-8
+
+# test histogram 
+N1 <- Tj1[[1]][[3]]
+TQ11 <- list(N1,Tj1[[1]][[6]])
+siHist(TQ11,1970,2018,cex.lab=1.5)
+
+# histogram with nicely written names 
+L1 <- c("Robins to Pattison","Fowler to Christakis","Christakis to Fowler","Croft to James",
+       "Croft to Krause", "Newman to Barabasi","Pattison to Robins","Dunbar to Roberts")
+
+i <- 1; first <- 1990 # here I have to change i from 1 to 8 
+TQ11 <- list(L1[i],Tj1[[i]][[6]]) 
+siHist(TQ11,first,2018,cex.lab=1.5,lab=L1[i],cex.names=0.5, col="purple4")
+ena <- paste(L1[[i]],".pdf",sep="")
+siHist(TQ11,first,2018,cex.lab=1.5,lab=L1[i],PDF=ena,cex.names=0.5, col="purple4", ylim = c (0,80))
+
+# histograms for all 8 pairs, saved in pdf 
+first <- 1990
+for(i in 1:8){
+  TQ11 <- list(L1[i],Tj1[[i]][[6]]) 
+  ena <- paste(L1[[i]],".pdf",sep="")
+  siHist(TQ11,first,2018,cex.lab=1.5,lab=L1[i],PDF=ena,cex.names=0.5, col="purple4", ylim = c (0,80))
+} 
+```
 
 ## Diagrams from TACiA 
 For the first 6 or 8 from Table 1 (second or third column):     
