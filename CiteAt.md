@@ -274,7 +274,7 @@ for(i in 1:8){
 For the first 6 or 8 from Table 1 (second or third column):     
 1. joint diagram windeg TACiA, indeg TACiA, TACiA[a,a] - selfcitation     
 2. joint diagram windeg TACiA'', TACiA''[a,a] - selfcitation     
- 
+``` 
 NEWMAN_M    
 GRANOVET_M        
 BURT_R        
