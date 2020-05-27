@@ -274,64 +274,95 @@ for(i in 1:8){
 For the first 6 or 8 from Table 1 (second or third column):     
 1. joint diagram windeg TACiA, indeg TACiA, TACiA[a,a] - selfcitation     
 2. joint diagram windeg TACiA'', TACiA''[a,a] - selfcitation     
+ 
+NEWMAN_M    
+GRANOVET_M        
+BURT_R        
+FREEMAN_L          
+BARABASI_A        
+WASSERMA_S       
+WATTS_D      
+FAUST_K        
+```
+Above, we already wrote them to
+```
+L = ["NEWMAN_M","GRANOVET_M","BURT_R","FREEMAN_L","BARABASI_A",
+     "WASSERMA_S","WATTS_D","FAUST_K"]
+```
 
-Through the `ai` index (above) I found the IDs of the authors:     
-NEWMAN_M   122  
-GRANOVET_M  1    
-BURT_R     86   
-FREEMAN_L   89      
-BARABASI_A   207    
-WASSERMA_S   105     
-WATTS_D    425     
-FAUST_K    1719     
-```
-ai['NEWMAN_M']
-```
 
-### TACiA
-TACiA net is the same  
-Again, for the "regular" picture:     
-Self-citation:     
+### TACiA and TACiAn 
+
+`TACiA` net is the same constructed above 
+`TACiAn`: 
 ```
-LP = TACiA._links[(ai['NEWMAN_M'],ai['NEWMAN_M'])][4]['tq']
-TQ.TqSummary(LP)
-TQmax = 50; Tmin = 2000; Tmax = 2019; w = 600; h = 180
-tit = 'Newman'
-N.TQshow(LP,cdir,TQmax,Tmin,Tmax,w,h,tit,fill='red')
+WAiN = WAi.TQnormal()
+WAiN.Info()
+TACiAn = N.TQmultiply(WAiN.transpose(),TCiAn,oneMode=True)
 ```
-Indegree:  
-``` 
-Remove loops:    
-TACiA.delLoops()
-Indeg = TACiA.TQnetInDeg(ai['NEWMAN_M'])
-TQ.TqSummary(Indeg)
-(1894, 2019, 0, 2604)
-TQmax = 3000; Tmin = 1970; Tmax = 2019; w = 600; h = 180
-N.TQshow(Indeg,cdir,TQmax,Tmin,Tmax,w,h,'Neman M',fill='blue')
+Count the measures that we need:    
+`TACiA` - indegree, weighted indegree, loops     
+`TACiAn` - weighted indegree, loops     
 ```
-Weighted indegree
+def TQgetLink(G,u,v):
+    return G._links[(u,v)][4]['tq'] if (u,v) in G._links else []
+
+Ind2 = [ [ a,TACiA._nodes[a][3]['lab'],TQ.cutGT(TACiA.TQnetInDeg(a),0),
+           TQ.cutGT(TACiA.TQnetInSum(a),0),TQgetLink(TACiA,a,a),
+           TQ.cutGT(TACiAn.TQnetInSum(a),0),TQgetLink(TACiAn,a,a)
+         ] for a in Au2 ]
 ```
-wIndeg = TACiA.TQnetInSum(ai['NEWMAN_M'])
-TQ.TqSummary(wIndeg)
-(1894, 2019, 0, 6104)
-TQmax = 6500; Tmin = 1970; Tmax = 2019; w = 600; h = 180
-N.TQshow(wIndeg,cdir,TQmax,Tmin,Tmax,w,h,'Neman M',fill='blue')
+Then we write these measures for the set authors `L` that we need: 
 ```
-The question is: should they sum up to the values of CiA indegree and weighted indegree in Table 1? I think they do not sum up to that measures. 
-  
-If we want to use Python and R for pictures, then     
-Self-citation - should be smth like this?: 
+ai2 = { e[1]:e[0]-1 for e in Ind2 }
+S2 = [ ai2[a] for a in L ]
+R2 = [ Ind2[i] for i in S2 ]
 ```
-TACiA = N.TQmultiply(N.TQmultiply(AWi,Cii),WAc,True)
-A = list(TACiA.nodes())
-LP = [ [a,TACiA._nodes[a][3]['lab'],TACiA.getLink((a,a),'tq')] for a in A ]
-``` 
+Write to json format: 
 ```
-Indegree
+import json
+Tjs = json.dumps(R2)
+json = open("TACiA2.json","w")
+json.write(Tjs)
+json.close()
 ```
-InDeg = [ [TACiA._nodes[a][3]['lab'],TACiA.TQnetInDeg(a)] for a in A ]
+Pictures in R: 
 ```
-Weighted Indegree: 
+## TACiA2 (3rd task) 
+jsonTj2 <- paste(wdir,"/","TACiA2.json",sep="")
+Tj2 <- fromJSON(jsonTj2,flatten=TRUE)
+# Test Tj2[[1]]
+# Tj2[[3]][[2]]
+# [1] "BURT_R"
+
+# For Newman 
+NM <- Tj2[[1]][[2]]
+TQ1 <- list(NM,Tj2[[1]][[3]]) # TACiA indegree
+TQ2 <- list(NM,Tj2[[1]][[4]]) # TACiA weighted indegree
+TQ3 <- list(NM,Tj2[[1]][[5]]) # TACiA loops 
+TQ4 <- list(NM,Tj2[[1]][[6]]) # ACiAn weighted indegree - they are used
+TQ5 <- list(NM,Tj2[[1]][[7]])  # TACiAn loops — they are used 
+
+coHist(TQ4,TQ5,2000,2018,cex.lab=1.5,lab="Newman M")
+L <- c("Newman M","Granovetter M","Burt R","Freeman L","Barabasi A",
+       "Wasserman S","Watts D","Faust K")
+i <- 1; first <- 1973
+TQ1 <- list(L[i],Tj2[[i]][[3]]); TQ2 <- list(L[i],Tj2[[i]][[4]])
+TQ3 <- list(L[i],Tj2[[i]][[5]]); TQ4 <- list(L[i],Tj2[[i]][[6]])
+TQ5 <- list(L[i],Tj2[[i]][[7]])
+# for any i: 
+coHist(TQ4,TQ5,first,2018,cex.lab=1.5,lab=L[i],cex.names=0.5)
+# save pdf 
+tri <- paste(R[[i]][[1]],"d.pdf",sep="")
+coHist(TQ4,TQ5,first,2018,cex.lab=1.5,lab=L[i],PDF=tri,cex.names=0.5)
+# for all 8 authors: 
+first <- 1973
+for(i in 1:8){
+  TQ1 <- list(L[i],Tj2[[i]][[3]]); TQ2 <- list(L[i],Tj2[[i]][[4]])
+  TQ3 <- list(L[i],Tj2[[i]][[5]]); TQ4 <- list(L[i],Tj2[[i]][[6]])
+  TQ5 <- list(L[i],Tj2[[i]][[7]])
+  tri <- paste(R[[i]][[1]],"d.pdf",sep="")
+  coHist(TQ4,TQ5,first,2018,cex.lab=1.5,lab=L[i],PDF=tri,cex.names=0.5, ylim = c (0,140))
+}
 ```
-wInDeg = [ [TACiA._nodes[a][3]['lab'],TACiA.TQnetInSum(a)] for a in A ]
-```
+For now, I don't know how to make pictures for 3 measures for `TACiA` net.    
