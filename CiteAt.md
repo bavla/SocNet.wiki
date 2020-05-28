@@ -398,3 +398,43 @@ for(i in 1:8){
   invisible(readline(prompt="Press [enter] to continue"))
 }
 ```
+Small modification: 
+```
+# TQ 1, 2, 4 
+first <- 1973
+for(i in 1:8){
+  TQ1 <- list(L[i],Tj2[[i]][[3]]); TQ2 <- list(L[i],Tj2[[i]][[4]])
+  TQ4 <- list(L[i],Tj2[[i]][[6]]);
+  tri <- paste(L[[i]],"i.pdf",sep="")
+  triHist(TQ4,TQ1,TQ2,first,2018,cex.lab=1.5,lab=L[i],cex.names=0.5, PDF=tri)
+  invisible(readline(prompt="Press [enter] to continue"))
+}
+
+## Limit on y scale 
+N <- c("Newman","Granovetter","Burt","Freeman","Barabasi",
+       "Wasserman","Watts","Faust")
+first <- 1973
+for(i in 1:8){
+  TQ1 <- list(L[i],Tj2[[i]][[3]]); TQ2 <- list(L[i],Tj2[[i]][[4]])
+  TQ4 <- list(L[i],Tj2[[i]][[6]]);
+  tri <- paste(N[[i]],"iy.pdf",sep="")
+  triHist(TQ4,TQ1,TQ2,first,2018,cex.lab=1.5,lab=L[i],cex.names=0.5, PDF=tri, ylim = c (0,6000))
+  invisible(readline(prompt="Press [enter] to continue"))
+}
+
+# TQ 3,5 
+for(i in 1:8){
+  TQ3 <- list(L[i],Tj2[[i]][[5]]); TQ5 <- list(L[i],Tj2[[i]][[7]])
+  tri <- paste(N[[i]],"l.pdf",sep="")
+  coHist(TQ3,TQ5,first,2018,cex.lab=1.5,lab=L[i],cex.names=0.5, PDF=tri)
+  invisible(readline(prompt="Press [enter] to continue"))
+}
+
+## Limit on y axe
+for(i in 1:8){
+  TQ3 <- list(L[i],Tj2[[i]][[5]]); TQ5 <- list(L[i],Tj2[[i]][[7]])
+  tri <- paste(N[[i]],"ly.pdf",sep="")
+  coHist(TQ3,TQ5,first,2018,cex.lab=1.5,lab=L[i],cex.names=0.5, PDF=tri, ylim = c (0,50))
+  invisible(readline(prompt="Press [enter] to continue"))
+}
+```
