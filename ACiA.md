@@ -378,3 +378,35 @@ Treshold 2.2 = 38 nodes
 ```
 Islands: 308 (200 nodes), 275 (10 nodes), 281 (11 nodes), 302 (8 nodes), in total 229 nodes. 
 Should I use the simple islands approach instead? 
+## Article 
+### ACiA
+```
+I made a cut at level 50 in ACiA - draft picture attached.
+
+I still don't know what to do with ACiA". The islands are not very interesting. I tried cuts at level 1.5 and at level 1.1. The draft pictures attached. Maybe components of cut at 1.1 of size > 3 ?
+```
+### ACiA''
+```
+I was analyzing the network ACiA''. Finally, I decided to look at the link islands [10,200]. We get 37 islands. The main island looks interesting. The remaining 36 islands are too many - I would select some interesting ones. I suggest the following changes
+
+ACiAcut50.pdf ->  Figure 4
+
+ACiA''isla(1).pdf  -> Figure 5
+blue - initial node, yellow - intermediate, pink - terminal
+
+ACiA''isla(2-37).pdf -> Figure 6
+not all; select 6, 8 or 10 islands to be displayed
+
+All three pictures are drafts - to be improved for the final version.
+```
+### Loops 
+```
+For loops I would make a Table for first 30 authors
+                average     # of        #of     fractional
+ n | author   | self-cite | self-cite | works | self-cite
+ ---------------------------------------------------
+ 1   Dunbar R   6.47        589         91      9.83
+ ...
+ordered by average self-cite. 
+```
+I added some extra columns (% of self-citations to external citations, weighted outdegree). 
