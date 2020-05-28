@@ -184,6 +184,7 @@ coHist(TQs[[1]],TQs[[2]],1990,2018)
 [[https://github.com/bavla/SocNet/raw/master/pics/NewLat.png]]
 
 ### Triple histogram
+Ljubljana, 27-28 May 2020
 
 Assume that we have three histograms H1 <= H2 <= H3 (for example self-citations, different citations, all citations) and we would like to display them on a single picture. Adapting the procedure `coHist`  we get a new procedure
 ```
