@@ -227,12 +227,12 @@ L <- c("Newman M","Granovetter M","Burt R","Freeman L","Barabasi A",
        "Wasserman S","Watts D","Faust K")
 for(i in 1:8){
   TQ1 <- list(L[i],Tj2[[i]][[3]]); TQ2 <- list(L[i],Tj2[[i]][[4]])
-  TQ3 <- list(L[i],Tj2[[i]][[5]]);
-  triHist(TQ3,TQ1,TQ2,first,2018,cex.lab=1.5,lab=L[i],cex.names=0.5)
+  TQ4 <- list(L[i],Tj2[[i]][[6]]);
+  triHist(TQ4,TQ1,TQ2,first,2018,cex.lab=1.5,lab=L[i],cex.names=0.5)
   invisible(readline(prompt="Press [enter] to continue"))
 }
 ```
-[[https://github.com/bavla/SocNet/raw/master/pics/Burt_ACiA.png]]
+[[https://github.com/bavla/SocNet/raw/master/pics/Granovetter_ACiA.png]]
 
 
 ## TO DO
