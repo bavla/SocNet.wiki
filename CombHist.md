@@ -232,7 +232,7 @@ for(i in 1:8){
   invisible(readline(prompt="Press [enter] to continue"))
 }
 ```
-[[https://github.com/bavla/SocNet/raw/master/pics/NewLat.png]]
+[[https://github.com/bavla/SocNet/raw/master/pics/Burt_ACiA.png]]
 
 
 ## TO DO
