@@ -326,9 +326,10 @@ json = open("TACiA2.json","w")
 json.write(Tjs)
 json.close()
 ```
-Pictures in R: 
+## TACiA2 (3rd task) in R 
+### TACiAn 
+This works only for `TACiAn` network (weighted indegree and loops), using coHist: 
 ```
-## TACiA2 (3rd task) 
 jsonTj2 <- paste(wdir,"/","TACiA2.json",sep="")
 Tj2 <- fromJSON(jsonTj2,flatten=TRUE)
 # Test Tj2[[1]]
@@ -365,4 +366,35 @@ for(i in 1:8){
   coHist(TQ4,TQ5,first,2018,cex.lab=1.5,lab=L[i],PDF=tri,cex.names=0.5, ylim = c (0,140))
 }
 ```
-For now, I don't know how to make pictures for 3 measures for `TACiA` net.    
+### TACiA 
+Indegree, weighted indegree, loops.      
+Vlado added a new function triHist to the drawing procedures in R. [See](https://github.com/bavla/SocNet/wiki/CombHist)
+```
+source("https://raw.githubusercontent.com/bavla/Nets/master/source/hist.R")
+first <- 1973
+for(i in 1:8){
+  TQ1 <- list(L[i],Tj2[[i]][[3]]); TQ2 <- list(L[i],Tj2[[i]][[4]])
+  TQ3 <- list(L[i],Tj2[[i]][[5]]);
+  triHist(TQ3,TQ1,TQ2,first,2018,cex.lab=1.5,lab=L[i],cex.names=0.5)
+  invisible(readline(prompt="Press [enter] to continue"))
+}
+```
+### Another combination of TACiA and TACiAn measures 
+It seems that the self-citations are very small with respect to indegrees and weighted indegrees. Maybe we can try with the following combinations.     
+Indegree, weighted indegree, and loops in `TACiA` and `TACiAn`: 
+```
+for(i in 1:8){
+  TQ1 <- list(L[i],Tj2[[i]][[3]]); TQ2 <- list(L[i],Tj2[[i]][[4]])
+  TQ4 <- list(L[i],Tj2[[i]][[6]]);
+  triHist(TQ4,TQ1,TQ2,first,2018,cex.lab=1.5,lab=L[i],cex.names=0.5)
+  invisible(readline(prompt="Press [enter] to continue"))
+}
+```
+Loops in `TACiA` and `TACiAn`: 
+```
+for(i in 1:8){
+  TQ3 <- list(L[i],Tj2[[i]][[5]]); TQ5 <- list(L[i],Tj2[[i]][[7]])
+  coHist(TQ3,TQ5,first,2018,cex.lab=1.5,lab=L[i],cex.names=0.5)
+  invisible(readline(prompt="Press [enter] to continue"))
+}
+```
