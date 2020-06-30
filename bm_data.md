@@ -236,5 +236,5 @@ Average Degree = 2.21510055
 # Year 
 `yearR.clu`      
 Binarized partition [`894-2012]      
-Partitions - Max (First, Second)     
+Partitions - Extract Subpartition (Second from First) [1]      
 `yearBM.clu`    
