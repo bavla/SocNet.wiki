@@ -232,3 +232,9 @@ Density [2-Mode] = 0.00006796
 Average Degree = 2.21510055
 ```
 `WAbm.net`
+
+# Year 
+`yearR.clu`      
+Binarized partition [`894-2012]      
+Partitions - Max (First, Second)     
+`yearBM.clu`    
