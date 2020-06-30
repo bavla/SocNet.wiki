@@ -13,7 +13,7 @@ We got:
 
 `LietzSN` dataset covers 1916--2012. That's why we also reduced the networks `WKr` and `WAr` up to 2012, using partition `year.clu`: 
 * `WAbm net`
-* `WKbm net`
+* `WKbm net`      
 [[BatMal Data|bm_data]]
 
 # Analyses
