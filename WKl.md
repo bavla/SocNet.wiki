@@ -1,8 +1,8 @@
-## Keywords analysis 
+## WKl 
 
 ```
 ==============================================================================
-Info on 2-Mode Network 1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Comparison\LietzSN\WK.net [2-Mode] (48787)
+Info on 2-Mode Network 1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Comparison\LietzSN\WKl.net [2-Mode] (48787)
 ==============================================================================
 Number of vertices (n): 48787
 ----------------------------------------------------------
@@ -18,10 +18,10 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00034085
 Average Degree = 8.28831451
 ```
-### Indegree
+Indegree
 ```
 ==============================================================================
-1. Input Degree of N1 (48787)
+9. Input Degree of N1 (48787)
 ==============================================================================
 Dimension: 48787
 The lowest value:                         0.0000
@@ -64,60 +64,9 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                    202181.0000
 ```
-### Outdegree
-```
-==============================================================================
-Output degree centrality of 1. C:\Mail.Ru Cloud\ANR HSE\ANR Projects\SNA Vlado Batagelj\Comparison\LietzSN\WK.net [2-Mode] (48787)
-==============================================================================
- Time spent:  0:00:00
 
-==============================================================================
-2. Output Degree of N1 (48787)
-==============================================================================
-Dimension: 48787
-The lowest value:                         0.0000
-The highest value:                       31.0000
-
-Highest values: 
-
-      Rank    Vertex                       Value   Id
---------------------------------------------------------
-         1     12482                     31.0000   HUSTAD_2008_PROCEEDINGS_323
-         2      6827                     30.0000   ROMERO_2003_S_76
-         3     21794                     30.0000   VASILEIA_2011_PROCEEDINGS_447
-         4     14661                     29.0000   HARUECHA_2009_JCDL_391
-         5     24164                     29.0000   MARCA_2012_C_3
-         6     20095                     29.0000   GHAZNAVI_2011_PROCEEDINGS_681
-         7     18275                     28.0000   PETRAITE_2010_PROCEEDINGS_351
-         8     25146                     27.0000   SWAN_2012_J_10.2196/jmir.1988
-         9     10457                     27.0000   ELENURM_2007_PROCEEDINGS_285
-        10     20704                     27.0000   LI_2011_C_364
-        11      2351                     27.0000   NEAIGUS_1994_S_67
-        12     18539                     27.0000   SHOIKOVA_2010_INTERNATIONAL_5768
-        13     17406                     27.0000   HENRY_2010_INTERNATIONAL_5106
-        14     12772                     26.0000   LIVIERAT_2008_PROCEEDINGS_279
-        15     24078                     26.0000   LU_2012_D_44
-        16     12008                     26.0000   CHUN_2008_IMC'08_57
-        17     11968                     26.0000   CHARLTON_2008_ITICSE_342
-        18     11652                     26.0000   ZHOU_2007_I_460
-        19     23158                     26.0000   FRIEMEL_2012_S_346
-        20     22677                     26.0000   CHENG_2012_I_1558
-        21     18598                     26.0000   ST_2010_C_1926
-        22     17209                     26.0000   GALLEN_2010_INTERNATIONAL_3733
-        23     16409                     26.0000   ABBAS_2010_INTERNATIONAL_3965
-        24     16035                     25.0000   ULIERU_2009_IEEE_17
-        25     15809                     25.0000   SHNEIDER_2009_C_7
-        26     22387                     25.0000   BHASKAR_2012_INTERNATIONAL_3378
-        27      5390                     25.0000   OLSSON_2001_E_85
-        28     10177                     25.0000   BOULOS_2007_H_2
-        29     20265                     25.0000   HEIDLER_2011_M_461
-        30     20225                     25.0000   HAMPTON_2011_N_1031
---------------------------------------------------------
-Sum (all values):                    202181.0000
-```
-
-## KK network 
-
+(The following analysis was done in December 2019) 
+# KK network 
 ### KK regular 
 
 WKr
