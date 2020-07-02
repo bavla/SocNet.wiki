@@ -284,14 +284,14 @@ Islands [2,100]: 80 islands
         10         3    0.0163     18253   99.2388 look
 ```
 Others are pairs of keywords. 
-The picture of the main island looks very similar to the line cut     
+The picture of the main island looks very similar to the line cut:       
 ![KK norm BM Main island picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_normBM_MainIsland.png)
 
 ### KK norm with some words excluded 
 17. social        
 22. network    
 128. analysis       
-Remove them, the new network is 
+Removed them, the new network is:  
 ```
 ==============================================================================
 30. KK_normBM_SNAdel (18390)
@@ -348,7 +348,8 @@ Islands [2,100]: 270 islands, from 37 - 260 are pairs.
         35         3    0.0163     17919   97.4388 look
         36         3    0.0163     17922   97.4551 false
 ```
+Main island (100 nodes): 
 ![KK_norm_BM_SNAdel Main Island](https://github.com/bavla/SocNet/blob/master/comparison/KK_normBM_SNAdel_MainIsland.png)
-Other islands 2-36:      
+Other islands 2-36 (115 nodes):      
 ![KK_norm_BM_SNAdel Islands](https://github.com/bavla/SocNet/blob/master/comparison/KK_normBM_SNAdel_Islands.png) 
 It seems like this approach with SNA keywords deleted is much better. We can see different topics as well: social networking cites (social media, internet technologies), information retrieval, support, network structure (including complex, large scale, random networks), graph (measures, centrality, betweenness), education, health (HIV, drug). 
