@@ -323,3 +323,5 @@ of size 2 -- islands 100-426
 
 Main island = 100 nodes
 ![KK_norm Main Island Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_normMainIsland.png) 
+
+All the substructures obtained by the link cut and islands are very similar to each other. The topics which appear are: social networking sites (+users, internet, web, social media), social capital, social support, communities, social network analysis itself, complex networks, small world. Actor-network theory appears separately. 
