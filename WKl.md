@@ -134,7 +134,7 @@ Highest value of line:            434.00000000
 ``` 
 Remove lines with values lower then (70)     
 Got the network of 87 nodes
-Picture   
+![KK_reg Line Cut Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_regLineCut.png)
 
 Islands [2, 100]     
 Got 135 islands      
