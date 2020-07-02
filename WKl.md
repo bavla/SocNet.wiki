@@ -67,11 +67,11 @@ Sum (all values):                    202181.0000
 
 (The following analysis was done in December 2019) 
 # KK network 
-### KK regular 
+## KK regular 
 
-WKr
-Transpose, choose as 1st netw     
-WKr - choose as 2nd     
+WKl     
+Transpose, choose as 1st netw       
+WKl - choose as 2nd         
 Multiply     
 KK
 ```
@@ -184,7 +184,7 @@ Other islands > 2 = 72 nodes
 ## KK normalized
 
 WK.net   
-Play macro norm2.mcr (25760) - Normalized network     
+Play macro norm2.mcr (25,760) - Normalized network     
 Normalized network -- Transpose 2-mode  
 Transposed normalized as first    
 Normalized as second    
@@ -211,7 +211,8 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.00231799
 Average Degree = 106.75250793
 ```
-Arcs to Edges -- Bidirected only, MIN 
+Arcs to Edges -- Bidirected only, MIN     
+? Is it right to make MIN here?    
 Get Loops + 30    
 ```
 ==============================================================================
