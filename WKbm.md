@@ -288,8 +288,67 @@ The picture of the main island looks very similar to the line cut
 ![KK norm BM Main island picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_normBM_MainIsland.png)
 
 ### KK norm with some words excluded 
-
-
-
-
-
+17. social        
+22. network    
+128. analysis       
+Remove them, the new network is 
+```
+==============================================================================
+30. KK_normBM_SNAdel (18390)
+==============================================================================
+Number of vertices (n): 18390
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1              0        1235209
+----------------------------------------------------------
+Total number of lines                     0        1235209
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+```
+Islands [2,100]: 270 islands, from 37 - 260 are pairs.      
+```
+         1       100    0.5438     17807   96.8298 life
+         2         6    0.0326     17813   96.8624 century
+         3         5    0.0272     17818   96.8896 monkey
+         4         4    0.0218     17822   96.9114 pleasure
+         5         4    0.0218     17826   96.9331 trade
+         6         4    0.0218     17830   96.9549 medieval
+         7         4    0.0218     17834   96.9766 mary
+         8         4    0.0218     17838   96.9984 net
+         9         3    0.0163     17841   97.0147 unique
+        10         3    0.0163     17844   97.0310 collective
+        11         3    0.0163     17847   97.0473 resemblance
+        12         3    0.0163     17850   97.0636 representation
+        13         3    0.0163     17853   97.0799 screen
+        14         3    0.0163     17856   97.0962 gss
+        15         3    0.0163     17859   97.1126 progressive
+        16         3    0.0163     17862   97.1289 manufacture
+        17         3    0.0163     17865   97.1452 disadvantaged
+        18         3    0.0163     17868   97.1615 corporate
+        19         3    0.0163     17871   97.1778 way
+        20         3    0.0163     17874   97.1941 drift
+        21         3    0.0163     17877   97.2104 construct
+        22         3    0.0163     17880   97.2268 lankan
+        23         3    0.0163     17883   97.2431 idea
+        24         3    0.0163     17886   97.2594 muscular
+        25         3    0.0163     17889   97.2757 cp
+        26         3    0.0163     17892   97.2920 urbanisation
+        27         3    0.0163     17895   97.3083 southwest
+        28         3    0.0163     17898   97.3246 tax
+        29         3    0.0163     17901   97.3409 smallpox
+        30         3    0.0163     17904   97.3573 history
+        31         3    0.0163     17907   97.3736 issue
+        32         3    0.0163     17910   97.3899 court
+        33         3    0.0163     17913   97.4062 fairness
+        34         3    0.0163     17916   97.4225 tie
+        35         3    0.0163     17919   97.4388 look
+        36         3    0.0163     17922   97.4551 false
+```
+![KK_norm_BM_SNAdel Main Island](https://github.com/bavla/SocNet/blob/master/comparison/KK_normBM_SNAdel_MainIsland.png)
+Other islands 2-36:      
+![KK_norm_BM_SNAdel Islands](https://github.com/bavla/SocNet/blob/master/comparison/KK_normBM_SNAdel_Islands.png) 
+It seems like this approach with SNA keywords deleted is much better. We can see different topics as well: social networking cites (social media, internet technologies), information retrieval, support, network structure (including complex, large scale, random networks), graph (measures, centrality, betweenness), education, health (HIV, drug). 
