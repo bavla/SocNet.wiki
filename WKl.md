@@ -94,48 +94,102 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.00231799
 Average Degree = 106.75250793
 ```
+Loops are the same as WK indegree    
 Arcs to Edges -- Bidirected only, MIN -- Remove loops   
-`KKreg`
+`KK_regL`
 
 Reduction: 
-Look at line values    
-Remove lines with values lower then (60)     
-Got the network of 117 nodes    
-
-Islands [2, 50]     
-Got 138 islands    
+Look at line values   
 ```
-      1        50    0.2171     22721   98.6711 BLOG
-         2         7    0.0304     22728   98.7015 ACETYL_CHOLINE_ESTERASE
-         3         5    0.0217     22733   98.7232 BRIDGE_DECK
-         4         4    0.0174     22737   98.7406 COMPLETE_RESIDUATED_LATTICE
-         5         4    0.0174     22741   98.7580 GAP_OF2SUBSPACE
-         6         4    0.0174     22745   98.7754 CHAIN_REFERRAL_SAMPLE
-         7         4    0.0174     22749   98.7927 HEADQUARTERS
-         8         4    0.0174     22753   98.8101 ATRIAL_FIBRILLATION
-         9         4    0.0174     22757   98.8275 ACYLASE_LIPASE
-        10         3    0.0130     22760   98.8405 CANDECOMP
-        11         3    0.0130     22763   98.8535 DUP
-        12         3    0.0130     22766   98.8665 ACTOR_NETWORK
-        13         3    0.0130     22769   98.8796 INJECTION_DRUG_USE
-        14         3    0.0130     22772   98.8926 DELAY_TOLERANT_NETWORK
-        15         3    0.0130     22775   98.9056 COMPLETE_INFLUENCE
-        16         3    0.0130     22778   98.9187 AZEOTROPE
-        17         3    0.0130     22781   98.9317 AEROASSISTED_SPACE_RENDEZVOUS
-        18         3    0.0130     22784   98.9447 GIDDEN
-        19         3    0.0130     22787   98.9577 CORPORATE_SOCIAL_RESPONSIBILITY
-        20         3    0.0130     22790   98.9708 DIRECT&INDIRECT_TIE
-        21         3    0.0130     22793   98.9838 BURNE_MOUTH_DISORDER
+==============================================================================
+5. KK_regL (23027)
+==============================================================================
+Lowest value of line:               1.00000000
+Highest value of line:            434.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                1.0000]       494109     81.9372       494109   81.9372
+ (                1.0000 ...               23.7895]       107527     17.8310       601636   99.7682
+ (               23.7895 ...               46.5790]         1005      0.1667       602641   99.9348
+ (               46.5790 ...               69.3684]          210      0.0348       602851   99.9697
+ (               69.3684 ...               92.1579]           85      0.0141       602936   99.9837
+ (               92.1579 ...              114.9474]           34      0.0056       602970   99.9894
+ (              114.9474 ...              137.7368]           20      0.0033       602990   99.9927
+ (              137.7368 ...              160.5263]           10      0.0017       603000   99.9944
+ (              160.5263 ...              183.3158]           10      0.0017       603010   99.9960
+ (              183.3158 ...              206.1053]            5      0.0008       603015   99.9968
+ (              206.1053 ...              228.8947]            4      0.0007       603019   99.9975
+ (              228.8947 ...              251.6842]            5      0.0008       603024   99.9983
+ (              251.6842 ...              274.4737]            0      0.0000       603024   99.9983
+ (              274.4737 ...              297.2632]            0      0.0000       603024   99.9983
+ (              297.2632 ...              320.0526]            3      0.0005       603027   99.9988
+ (              320.0526 ...              342.8421]            3      0.0005       603030   99.9993
+ (              342.8421 ...              365.6316]            1      0.0002       603031   99.9995
+ (              365.6316 ...              388.4211]            1      0.0002       603032   99.9997
+ (              388.4211 ...              411.2105]            0      0.0000       603032   99.9997
+ (              411.2105 ...              434.0000]            2      0.0003       603034  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                   603034    100.0000
+``` 
+Remove lines with values lower then (70)     
+Got the network of 87 nodes
+Picture   
+
+Islands [2, 100]     
+Got 135 islands      
+```
+==============================================================================
+15. Canonized [Decreasing frequencies] C14 (23027)
+==============================================================================
+Dimension: 23027
+The lowest value:    0
+The highest value: 135
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     22627   98.2629     22627   98.2629 
+         1       100    0.4343     22727   98.6972 ACQUAINTANCE
+         2         7    0.0304     22734   98.7276 ACETYL_CHOLINE_ESTERASE
+         3         5    0.0217     22739   98.7493 BRIDGE_DECK
+         4         4    0.0174     22743   98.7667 HEADQUARTERS
+         5         4    0.0174     22747   98.7840 GAP_OF2SUBSPACE
+         6         4    0.0174     22751   98.8014 ACYLASE_LIPASE
+         7         4    0.0174     22755   98.8188 ATRIAL_FIBRILLATION
+         8         4    0.0174     22759   98.8361 COMPLETE_RESIDUATED_LATTICE
+         9         4    0.0174     22763   98.8535 CHAIN_REFERRAL_SAMPLE
+        10         3    0.0130     22766   98.8665 DIRECT&INDIRECT_TIE
+        11         3    0.0130     22769   98.8796 GIDDEN
+        12         3    0.0130     22772   98.8926 DUP
+        13         3    0.0130     22775   98.9056 COMPLETE_INFLUENCE
+        14         3    0.0130     22778   98.9187 CORPORATE_SOCIAL_RESPONSIBILITY
+        15         3    0.0130     22781   98.9317 AEROASSISTED_SPACE_RENDEZVOUS
+        16         3    0.0130     22784   98.9447 AZEOTROPE
+        17         3    0.0130     22787   98.9577 INJECTION_DRUG_USE
+        18         3    0.0130     22790   98.9708 DELAY_TOLERANT_NETWORK
+        19         3    0.0130     22793   98.9838 ACTOR_NETWORK
+        20         3    0.0130     22796   98.9968 CANDECOMP
+        21         3    0.0130     22799   99.0099 BURNE_MOUTH_DISORDER
 ```
 Others are pairs    
 
-21 islands of 122 nodes    
+Main island = 100 nodes   
+Picture  
+
+Other islands > 2 = 72 nodes 
+Picture 
 
 ## KK normalized
 
 WK.net   
-Play macro norm2.mcr (25760)     
-Normalized network Transpose 2-mode     
+Play macro norm2.mcr (25760) - Normalized network     
+Normalized network -- Transpose 2-mode  
+Transposed normalized as first    
+Normalized as second    
+Multiply networks   
+   
 `KKnorm network`    
 ```
 ==============================================================================
@@ -205,26 +259,67 @@ Highest values:
 Sum (all values):                      5524.7835
 ```
 Remove loops  
-`KKnorm`
+`KK_normL`
 
-Reduction:    
-Line cut at 1 - 84 nodes      
-Islands [2, 50] -- 429 islands
+Reduction: 
+Line values 
 ```
-      1        50    0.2171     22013   95.5965 AVERAGE
-         2         7    0.0304     22020   95.6269 ACETYL_CHOLINE_ESTERASE
-         3         5    0.0217     22025   95.6486 ENERGY_INFRASTRUCTURE
-         4         5    0.0217     22030   95.6703 ATPG
-         5         5    0.0217     22035   95.6920 JOINT_ATTENTION
-         6         5    0.0217     22040   95.7137 NEUPAL_NETWOPK
-         7         5    0.0217     22045   95.7354 COLLECTIVENESS
-         8         5    0.0217     22050   95.7572 CONTEXTUALIZED_RESEARCH
-         9         5    0.0217     22055   95.7789 BRIDGE_DECK
-        10         5    0.0217     22060   95.8006 DIPTERA
-        11         5    0.0217     22065   95.8223 EXCHANGE_NETWORK
-```
-of size 4 -- 12-39 clusters
-of size 3 -- 40-109 clusters
-others are pairs    
+==============================================================================
+15. KK_normL (23027)
+==============================================================================
+Lowest value of line:               0.00104058
+Highest value of line:              5.58040447
 
-Islands 1-11: 102 nodes    
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.0010]            0      0.0000            0    0.0000
+ (                0.0010 ...                0.2947]       601598     99.7619       601598   99.7619
+ (                0.2947 ...                0.5883]         1046      0.1735       602644   99.9353
+ (                0.5883 ...                0.8820]          209      0.0347       602853   99.9700
+ (                0.8820 ...                1.1756]           96      0.0159       602949   99.9859
+ (                1.1756 ...                1.4693]           33      0.0055       602982   99.9914
+ (                1.4693 ...                1.7629]           12      0.0020       602994   99.9934
+ (                1.7629 ...                2.0566]            5      0.0008       602999   99.9942
+ (                2.0566 ...                2.3503]           14      0.0023       603013   99.9965
+ (                2.3503 ...                2.6439]            4      0.0007       603017   99.9972
+ (                2.6439 ...                2.9376]            1      0.0002       603018   99.9973
+ (                2.9376 ...                3.2312]            4      0.0007       603022   99.9980
+ (                3.2312 ...                3.5249]            4      0.0007       603026   99.9987
+ (                3.5249 ...                3.8185]            1      0.0002       603027   99.9988
+ (                3.8185 ...                4.1122]            2      0.0003       603029   99.9992
+ (                4.1122 ...                4.4058]            1      0.0002       603030   99.9993
+ (                4.4058 ...                4.6995]            0      0.0000       603030   99.9993
+ (                4.6995 ...                4.9931]            1      0.0002       603031   99.9995
+ (                4.9931 ...                5.2867]            2      0.0003       603033   99.9998
+ (                5.2867 ...                5.5804]            1      0.0002       603034  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                   603034    100.0000
+```   
+Line cut at 1 = 84 nodes   
+Picture 
+
+   
+Islands [2, 100] -- 426 islands
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     21919   95.1883     21919   95.1883 
+         1       100    0.4343     22019   95.6225 ACQUAINTANCE
+         2         7    0.0304     22026   95.6529 ACETYL_CHOLINE_ESTERASE
+         3         5    0.0217     22031   95.6746 DIPTERA
+         4         5    0.0217     22036   95.6964 JOINT_ATTENTION
+         5         5    0.0217     22041   95.7181 EXCHANGE_NETWORK
+         6         5    0.0217     22046   95.7398 CONTEXTUALIZED_RESEARCH
+         7         5    0.0217     22051   95.7615 ENERGY_INFRASTRUCTURE
+         8         5    0.0217     22056   95.7832 ATPG
+         9         5    0.0217     22061   95.8049 BRIDGE_DECK
+        10         5    0.0217     22066   95.8266 COLLECTIVENESS
+        11         5    0.0217     22071   95.8484 NEUPAL_NETWOPK
+
+```
+of size 4 -- islands 12-39
+of size 3 -- islands 40-109
+of size 2 -- islands 100-426
+
+Main island = 100 nodes
+Picture 
