@@ -176,10 +176,10 @@ Frequency distribution of cluster values:
 Others are pairs    
 
 Main island = 100 nodes   
-Picture  
+![KK_reg Main Island Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_regMainIsland.png)     
 
 Other islands > 2 = 72 nodes 
-Picture 
+![KK_reg Islands Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_regIslands.png)    
 
 ## KK normalized
 
