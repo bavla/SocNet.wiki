@@ -296,7 +296,7 @@ Highest value of line:              5.58040447
   Total                                                   603034    100.0000
 ```   
 Line cut at 1 = 84 nodes   
-Picture 
+![KK_norm Line Cut Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_normLineCut.png)     
 
    
 Islands [2, 100] -- 426 islands
@@ -322,4 +322,4 @@ of size 3 -- islands 40-109
 of size 2 -- islands 100-426
 
 Main island = 100 nodes
-Picture 
+![KK_norm Main Island Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_normMainIsland.png) 
