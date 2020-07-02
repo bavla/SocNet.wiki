@@ -181,9 +181,9 @@ Picture is almost the same.
 WKbm - Normalize with macro norm2.mcr (27,067)  
 Transpose Normalized network     
 
-Select Transposed normalized as 1st
-Select Normalized as 2nd 
-Multiply   
+Select Transposed normalized as 1st     
+Select Normalized as 2nd        
+Multiply      
 ```
 ==============================================================================
 25. Multiplying N24 * N23 [1-Mode] (18393)
