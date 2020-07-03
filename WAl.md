@@ -142,5 +142,5 @@ Highest value of line:             20.00000000
 ---------------------------------------------------------------------------------------------------
   Total                                                    87594    100.0000
 ```
-Trashold 10 = 82 nodes. Saved network `AA_1st_:ineCut.net`      
+Trashold 10 = 82 nodes. Saved network `AA_1st_LineCut.net`      
 ![AA 1st Line cut picture](https://github.com/bavla/SocNet/blob/master/comparison/AAl_1st_LineCut.png)      
