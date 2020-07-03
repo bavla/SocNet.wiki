@@ -182,7 +182,7 @@ Other islands > 2 = 72 nodes
 ![KK_reg Islands Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_regIslands.png)    
 
 ## KK normalized
-
+### MIN weights 
 WK.net   
 Play macro norm2.mcr (25,760) - Normalized network     
 Normalized network -- Transpose 2-mode  
@@ -211,8 +211,7 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.00231799
 Average Degree = 106.75250793
 ```
-Arcs to Edges -- Bidirected only, MIN     
-? Is it right to make MIN here?    
+Arcs to Edges -- Bidirected only, MIN      
 Get Loops + 30    
 ```
 ==============================================================================
@@ -325,4 +324,75 @@ of size 2 -- islands 100-426
 Main island = 100 nodes
 ![KK_norm Main Island Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_normMainIsland.png) 
 
+### SUM of weights 
+Multiplied networks   
+Arcs to Edges -- Bidirected only -- SUM    
+Get loops -- Loops are the same     
+Remove loops   
+`KK_normLsum`
+
+Reduction: 
+Line values     
+```
+==============================================================================
+33. KK_normLsum (23027)
+==============================================================================
+Lowest value of line:               0.00208117
+Highest value of line:             11.16080895
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.0021]            0      0.0000            0    0.0000
+ (                0.0021 ...                0.3869]       599706     99.4481       599706   99.4481
+ (                0.3869 ...                0.7717]         2464      0.4086       602170   99.8567
+ (                0.7717 ...                1.1564]          454      0.0753       602624   99.9320
+ (                1.1564 ...                1.5412]          175      0.0290       602799   99.9610
+ (                1.5412 ...                1.9260]           93      0.0154       602892   99.9765
+ (                1.9260 ...                2.3108]           53      0.0088       602945   99.9852
+ (                2.3108 ...                2.6956]           27      0.0045       602972   99.9897
+ (                2.6956 ...                3.0804]           15      0.0025       602987   99.9922
+ (                3.0804 ...                3.4651]            6      0.0010       602993   99.9932
+ (                3.4651 ...                3.8499]            3      0.0005       602996   99.9937
+ (                3.8499 ...                4.2347]            6      0.0010       603002   99.9947
+ (                4.2347 ...                4.6195]           11      0.0018       603013   99.9965
+ (                4.6195 ...                5.0043]            2      0.0003       603015   99.9968
+ (                5.0043 ...                5.3891]            3      0.0005       603018   99.9973
+ (                5.3891 ...                5.7738]            0      0.0000       603018   99.9973
+ (                5.7738 ...                6.1586]            1      0.0002       603019   99.9975
+ (                6.1586 ...                6.5434]            5      0.0008       603024   99.9983
+ (                6.5434 ...                6.9282]            2      0.0003       603026   99.9987
+ (                6.9282 ...                7.3130]            1      0.0002       603027   99.9988
+ (                7.3130 ...                7.6978]            0      0.0000       603027   99.9988
+ (                7.6978 ...                8.0825]            2      0.0003       603029   99.9992
+ (                8.0825 ...                8.4673]            0      0.0000       603029   99.9992
+ (                8.4673 ...                8.8521]            1      0.0002       603030   99.9993
+ (                8.8521 ...                9.2369]            0      0.0000       603030   99.9993
+ (                9.2369 ...                9.6217]            1      0.0002       603031   99.9995
+ (                9.6217 ...               10.0065]            0      0.0000       603031   99.9995
+ (               10.0065 ...               10.3912]            2      0.0003       603033   99.9998
+ (               10.3912 ...               10.7760]            0      0.0000       603033   99.9998
+ (               10.7760 ...               11.1608]            1      0.0002       603034  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                   603034    100.0000
+```
+Line cut at 2 = 84 nodes     
+The pictures is the same to the previous link cut result, saved as `KK_normLsum_LineCut(84nodes).net`
+
+Islands [2,100] = 426 islands:  
+```
+    1       100    0.4343     22019   95.6225 ACQUAINTANCE
+         2         7    0.0304     22026   95.6529 ACETYL_CHOLINE_ESTERASE
+         3         5    0.0217     22031   95.6746 DIPTERA
+         4         5    0.0217     22036   95.6964 JOINT_ATTENTION
+         5         5    0.0217     22041   95.7181 EXCHANGE_NETWORK
+         6         5    0.0217     22046   95.7398 CONTEXTUALIZED_RESEARCH
+         7         5    0.0217     22051   95.7615 ENERGY_INFRASTRUCTURE
+         8         5    0.0217     22056   95.7832 ATPG
+         9         5    0.0217     22061   95.8049 BRIDGE_DECK
+        10         5    0.0217     22066   95.8266 COLLECTIVENESS
+        11         5    0.0217     22071   95.8484 NEUPAL_NETWOPK
+```
+The result is the same as with MIN weights. Saved `KK_normLsum_MainIsland.net`. 
+    
+ 
 All the substructures obtained by the link cut and islands are very similar to each other. The topics which appear are: social networking sites (+users, internet, web, social media), social capital, social support, communities, social network analysis itself, complex networks, small world. Actor-network theory appears separately. 
