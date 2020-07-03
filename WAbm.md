@@ -177,4 +177,123 @@ Highest value of line:             26.00000000
 Trashold 10 = 81 nodes. Saved as `AAbm_1st_LineCut.net`     
 ![AAbm 1st LineCut Picture](https://github.com/bavla/SocNet/blob/master/comparison/AAbm_1st_LineCut.png)
 
-  
+## 2nd collaboration network AAbm_2nd
+
+Select networks: 
+1) `WAbm.net` - Transpose    
+2) `WAbm.net` - Normalize with `norm2.mcr` (27,067)   
+Multiply Networks -> `AA_2nd.net`   
+```
+41. AAbm_2nd (40957)
+==============================================================================
+Number of vertices (n): 40957
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           4570              0
+Number of lines with value#1         235573              0
+----------------------------------------------------------
+Total number of lines                240143              0
+----------------------------------------------------------
+Number of loops                       40957              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00014316
+Average Degree = 11.72659130
+```
+### Collaborativeness index
+Get loops = total contribution (in sense of fractional approach)     
+`AAbm_2nd_loops_TotContr.vec`    
+Loops +30     
+```      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        75                     50.5671   BURT_R
+         2       106                     49.1833   NEWMAN_M
+         3      1623                     40.9375   DOREIAN_P
+         4      1272                     33.5000   BONACICH_P
+         5       337                     32.2000   WELLMAN_B
+         6       879                     30.9500   LEYDESDO_L
+         7       453                     30.1667   MARSDEN_P
+         8      1736                     27.2655   WANG_Y
+         9       620                     26.7778   WHITE_H
+        10      1974                     26.0833   LITWIN_H
+        11       704                     25.7972   LEE_J
+        12      2600                     25.0000   FRIEDKIN_N
+        13       463                     24.9791   VALENTE_T
+        14        25                     24.9619   BORGATTI_S
+        15       530                     24.6304   SNIJDERS_T
+        16     22160                     24.0000   ANONYMO_
+        17      3529                     23.9575   CHEN_Y
+        18      6481                     23.8095   JUNG_J
+        19       848                     22.3226   LEE_S
+        20       450                     21.6648   LATKIN_C
+        21        46                     21.5012   CARLEY_K
+        22      2300                     21.0512   KIM_J
+        23       895                     20.8151   ZHANG_Y
+        24      3002                     20.7667   CHEN_C
+        25       181                     20.5262   BARABASI_A
+        26       909                     20.0952   CHEN_H
+        27      2478                     20.0119   KIM_Y
+        28       673                     19.5167   WANG_J
+        29      4626                     19.5000   EVERETT_M
+        30        78                     19.3667   FREEMAN_L
+--------------------------------------------------------
+Sum (all values):                     27046.0000
+```
+self-sufficiency = total (total contribution) / indegree [v] (author`s N of works)     
+```
+WAbm - /Centrality/Degree/Input        
+Network/2-Mode Network/Partition into 2 Modes
+select the 2-Mode partition
+Operations/Vector+Partition/Extract SubVector [2]
+File/Vector/Change Label [author's total N of works]
+- select the Total contribution vector as First
+- select the author's total N of works vector as Second
+Vectors/Divide (First/Second)
+File/Vector/Change Label [self-sufficiency]
+```
+collaborativeness = 1 - self-sufficiency
+```
+select the AA_2nd net    
+Vector/Create Constant Vector [1] 
+select the self-sufficiency vector as Second
+Vectors/Subtract (First-Second) (1 - self-suff. = collaborativeness]
+File/Vector/Change Label [collaborativeness]
+```
+The list of authors with 30+ works written: 
+```
+ID 	Author	N of works	Total contribution 	Collaborativenness 
+450	LATKIN_C	82	21.66	0.74
+106	NEWMAN_M	79	49.18	0.38
+75	BURT_R		62	50.57	0.18
+1623	DOREIAN_P	60	40.94	0.32
+463	VALENTE_T	58	24.98	0.57
+530	SNIJDERS_T	57	24.63	0.57
+25	BORGATTI_S	55	24.96	0.55
+181	BARABASI_A	52	20.53	0.61
+337	WELLMAN_B	52	32.20	0.38
+46	CARLEY_K	51	21.50	0.58
+879	LEYDESDO_L	47	30.95	0.34
+1272	BONACICH_P	45	33.50	0.26
+6894	KAZIENKO_P	45	16.32	0.64
+1310	CHRISTAK_N	42	14.53	0.65
+2375	PATTISON_P	41	15.24	0.63
+620	WHITE_H		40	26.78	0.33
+453	MARSDEN_P	39	30.17	0.23
+1368	DUNBAR_R	38	19.12	0.50
+4626	EVERETT_M	37	19.50	0.47
+561	BERKMAN_L	36	13.50	0.63
+1974	LITWIN_H	36	26.08	0.28
+2960	ROBINS_G	34	11.12	0.67
+1268	FOWLER_J	33	12.34	0.63
+1374	JOHNSON_J	33	14.04	0.57
+12438	HOSSAIN_L	33	14.58	0.56
+616	KRACKHAR_D	32	16.01	0.50
+2961	SKVORETZ_J	32	16.71	0.48
+5659	FALOUTSO_C	32	10.43	0.67
+92	WASSERMA_S	31	13.55	0.56
+2473	MORRIS_M	31	13.48	0.57
+30	JACKSON_M	30	13.97	0.53
+143	TUCKER_J	30	7.07	0.76
+```
