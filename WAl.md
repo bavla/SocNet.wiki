@@ -144,3 +144,134 @@ Highest value of line:             20.00000000
 ```
 Trashold 10 = 82 nodes. Saved network `AA_1st_LineCut.net`      
 ![AA 1st Line cut picture](https://github.com/bavla/SocNet/blob/master/comparison/AAl_1st_LineCut.png)      
+
+## 2nd collaboration network AAl_2nd
+Select networks:
+
+WAl.net - Transpose
+WAl.net - Normalize with norm2.mcr (25,760)
+Multiply Networks -> AAl_2nd.net
+```
+==============================================================================
+47. AAl_2nd (45580)
+==============================================================================
+Number of vertices (n): 45580
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           5153              0
+Number of lines with value#1         215615              0
+----------------------------------------------------------
+Total number of lines                220768              0
+----------------------------------------------------------
+Number of loops                       45580              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00010626
+Average Degree = 9.68705573
+```
+
+### Collaborativeness index
+Get loops = total contribution (in sense of fractional approach)
+AAl_2nd_loops_TotContr.vec
+Loops +30
+```
+23. AAl_2nd_loops_TotContr (45580)
+==============================================================================
+Dimension: 45580
+The lowest value:                         0.0119
+The highest value:                       29.2333
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     28435                     29.2333   NEWMAN,_M_E_J
+         2      4730                     26.0076   BURT,_RONALD_S
+         3     22542                     25.9167   LEYDESDORFF,_LOET
+         4     23391                     23.0000   LITWIN,_HOWARD
+         5     18717                     22.5833   JUNG,_JASON_J
+         6      5291                     21.1996   CARLEY,_KATHLEEN
+         7     12154                     21.0000   FRIEDKIN,_NOAH
+         8     42164                     19.8667   WELLMAN,_BARRY
+         9     10048                     19.7167   DUNBAR,_ROBIN_I_M
+        10     21646                     19.6024   LATKIN,_CARL
+        11      9740                     19.2500   DOREIAN,_PATRICK
+        12      3768                     16.3190   BORGATTI,_STEPHEN
+        13      2076                     16.2409   BARABASI,_ALBERT
+        14      2904                     15.2882   BERKMAN,_LISA
+        15     40020                     15.1017   VALENTE,_THOMAS
+        16     20698                     14.7833   KRACKHARDT,_DAVID
+        17     36539                     14.3833   SNIJDERS,_TOM_A_B
+        18     25310                     14.1667   MARSDEN,_PETER
+        19     19316                     13.6667   KAZIENKO,_PRZEMYSLAW
+        20     16731                     13.4167   HOSSAIN,_LIAQUAT
+        21     20765                     12.8167   KRAUSE,_NEAL
+        22     17796                     12.7333   JACKSON,_MATTHEW_O
+        23     41912                     12.6667   WATTS,_DUNCAN
+        24      6807                     11.6583   CHRISTAKIS,_NICHOLAS
+        25     11956                     11.2762   FOWLER,_JAMES
+        26     12091                     11.0333   FREEMAN,_L_C
+        27     41859                     10.9500   WASSERMAN,_STANLEY
+        28     38747                     10.8667   THELWALL,_MIKE
+        29     24624                     10.7929   MACY,_MICHAEL
+        30      4800                     10.6667   BUTTS,_CARTER
+--------------------------------------------------------
+Sum (all values):                     25766.3843
+```
+self-sufficiency = total (total contribution) / indegree [v] (author`s N of works)
+```
+WAl - /Centrality/Degree/Input        
+Network/2-Mode Network/Partition into 2 Modes
+select the 2-Mode partition
+Operations/Vector+Partition/Extract SubVector [2]
+File/Vector/Change Label [author's total N of works]
+- select the Total contribution vector as First
+- select the author's total N of works vector as Second
+Vectors/Divide (First/Second)
+File/Vector/Change Label [self-sufficiency]
+```
+collaborativeness = 1 - self-sufficiency
+```
+select the AA_2nd net    
+Vector/Create Constant Vector [1] 
+select the self-sufficiency vector as Second
+Vectors/Subtract (First-Second) (1 - self-suff. = collaborativeness]
+File/Vector/Change Label [collaborativeness]
+```
+The list of authors with 25+ works: 
+```
+ID	Author		N of works	Total contribution 	Collaborativenness 
+21646	LATKIN._CARL		74	19.60	0.74
+5291	CARLEY._KATHLEEN	49	21.20	0.57
+2076	BARABASI._ALBERT	48	16.24	0.66
+28435	NEWMAN._M_E_J		46	29.23	0.36
+2904	BERKMAN._LISA		44	15.29	0.65
+40020	VALENTE._THOMAS		39	15.10	0.61
+10048	DUNBAR._ROBIN_I_M	38	19.72	0.48
+19316	KAZIENKO._PRZEMYSLAW	38	13.67	0.64
+22542	LEYDESDORFF._LOET	38	25.92	0.32
+42164	WELLMAN._BARRY		38	19.87	0.48
+3768	BORGATTI._STEPHEN	36	16.32	0.55
+6807	CHRISTAKIS._NICHOLAS	32	11.66	0.64
+19281	KAWACHI._ICHIRO		32	8.71	0.73
+36539	SNIJDERS._TOM_A_B	32	14.38	0.55
+4730	BURT._RONALD_S		31	26.01	0.16
+9740	DOREIAN._PATRICK	31	19.25	0.38
+16731	HOSSAIN._LIAQUAT	31	13.42	0.57
+30227	PATTISON._PHILIPPA	31	10.38	0.67
+23391	LITWIN._HOWARD		30	23.00	0.23
+18717	JUNG._JASON_J		29	22.58	0.22
+21648	LATORA._VITO		29	8.18	0.72
+33036	ROBINS._GARRY		29	9.75	0.66
+11956	FOWLER._JAMES		28	11.28	0.60
+20698	KRACKHARDT._DAVID	27	14.78	0.45
+40681	VESPIGNANI._ALESSANDRO	27	8.96	0.67
+10994	FALOUTSOS._CHRISTOS	26	6.88	0.74
+12174	FRIEDMAN._SAMUEL_R	26	5.11	0.80
+41912	WATTS._DUNCAN		26	12.67	0.51
+2235	BARRAT._ALAIN		25	6.32	0.75
+28843	NOWAK._MARTIN		25	9.32	0.63
+30496	PENTLAND._ALEX		25	10.24	0.59
+```
