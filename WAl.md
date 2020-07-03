@@ -275,3 +275,168 @@ ID	Author		N of works	Total contribution 	Collaborativenness
 28843	NOWAK._MARTIN		25	9.32	0.63
 30496	PENTLAND._ALEX		25	10.24	0.59
 ```
+
+## 4th collaboration network AAl_4th 
+Select:    
+1) Regularly normalized (`norm2.mcr`) network WAl -- Transpose 2-mode - as 1st    
+2) Newman normalized (`macro2p.mcr`) network WAl -- as 2nd    
+Multiply   
+```
+50. Multiplying N49 * N48 [1-Mode] (45580)
+==============================================================================
+Number of vertices (n): 45580
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           4803              0
+Number of lines with value#1         215965              0
+----------------------------------------------------------
+Total number of lines                220768              0
+----------------------------------------------------------
+Number of loops                       45580              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00010626
+Average Degree = 9.68705573
+```
+Remove loops       
+Arcs -> Edges - Bidirectional only - SUM values       
+`AAl_4th.net`     
+```
+52. AAl_4th (45580)
+==============================================================================
+Number of vertices (n): 45580
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0           5824
+Number of lines with value#1              0          81770
+----------------------------------------------------------
+Total number of lines                     0          87594
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00008432
+Density2 [no loops allowed] = 0.00008433
+Average Degree = 3.84352786
+```
+
+Islands [5,100] = 2062 islands 
+```
+37. Canonized [Decreasing frequencies] C36 (45580)
+==============================================================================
+Dimension: 45580
+The lowest value:     0
+The highest value: 2062
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     27195   59.6643     27195   59.6643 AADITHYA,_KARTHIK
+         1        92    0.2018     27287   59.8662 ACITELLI,_L_K
+         2        84    0.1843     27371   60.0505 ALBERT,_REKA
+         3        83    0.1821     27454   60.2326 ABRAMS,_DANIEL_M
+         4        67    0.1470     27521   60.3796 ANDERSON,_R_M
+         5        65    0.1426     27586   60.5222 ANJORIN,_MOJISOLA
+         6        61    0.1338     27647   60.6560 ACREDOLO,_C
+         7        61    0.1338     27708   60.7898 AO,_DAN
+         8        59    0.1294     27767   60.9193 ACHANANUPARP,_PALAKORN
+         9        58    0.1272     27825   61.0465 BAU,_ROBERTO
+        10        57    0.1251     27882   61.1716 ADHIKARI,_ANAMIKA
+        11        56    0.1229     27938   61.2944 ANURAG,_MEENAKSHI
+        12        50    0.1097     27988   61.4041 ACKER,_CAROLINE
+        13        50    0.1097     28038   61.5138 BOHNERT,_AMY_S_B
+        14        48    0.1053     28086   61.6191 BOOTH,_B
+        15        48    0.1053     28134   61.7244 BENTLEY,_R
+        16        47    0.1031     28181   61.8276 ANDERSSON,_ERIK
+        17        47    0.1031     28228   61.9307 ABBASI,_AHMED
+        18        46    0.1009     28274   62.0316 AGARWAL,_NITIN_(ARKANSAS_UNIV)
+        19        46    0.1009     28320   62.1325 AXHAUSEN,_KAY
+        20        45    0.0987     28365   62.2312 ABBASI,_ALIREZA
+        21        43    0.0943     28408   62.3256 ASHER,_S_R
+        22        43    0.0943     28451   62.4199 ARLITT,_MARTIN
+        23        43    0.0943     28494   62.5143 ADERHOLD,_J
+        24        42    0.0921     28536   62.6064 BESSELL,_PAUL
+        25        40    0.0878     28576   62.6942 BACHRACH,_YORAM
+        26        39    0.0856     28615   62.7797 ANWURI,_VICTORIA
+        27        38    0.0834     28653   62.8631 ANDERSON,_JOAN_(BRITISH_COLUMBIA_UNIV)
+        28        37    0.0812     28690   62.9443 AMPT,_AMANDA
+        29        37    0.0812     28727   63.0254 AHMED,_ADEL_(N/A)_(SNA)
+        30        37    0.0812     28764   63.1066 AIGNER,_WOLFGANG
+        31        35    0.0768     28799   63.1834 AXELROD,_R
+        32        35    0.0768     28834   63.2602 BOKHARAEI,_HOSSEIN
+        33        34    0.0746     28868   63.3348 BALL,_ROBIN
+        34        34    0.0746     28902   63.4094 BENISCH,_MICHAEL
+        35        33    0.0724     28935   63.4818 AGUIAR-PULIDO,_VANESSA
+        36        32    0.0702     28967   63.5520 ARENDT,_DUSTIN
+        37        32    0.0702     28999   63.6222 ADLER,_Z
+        38        32    0.0702     29031   63.6924 ANDRADE,_NAZARENO
+        39        32    0.0702     29063   63.7626 ABBASSI,_ZEINAB
+        40        32    0.0702     29095   63.8328 ADKINS,_BARBARA
+        41        32    0.0702     29127   63.9030 ACEMOGLU,_DARON
+        42        31    0.0680     29158   63.9710 ATKINSON,_KATIE
+        43        31    0.0680     29189   64.0391 BASSELIN,_NATHALIE
+        44        31    0.0680     29220   64.1071 AMIN,_A_(BRISTOL_UNIV)_(ECON_SOC)
+        45        30    0.0658     29250   64.1729 ALAJMI,_BIB
+        46        30    0.0658     29280   64.2387 BOLD,_RICHARD
+        47        29    0.0636     29309   64.3023 AINLAY,_S_L
+        48        29    0.0636     29338   64.3659 ABROL,_SATYEN
+        49        29    0.0636     29367   64.4296 CHEN,_ZHANG_J
+        50        29    0.0636     29396   64.4932 ABAD,_M
+        51        29    0.0636     29425   64.5568 ADDAM,_OMAR
+        52        29    0.0636     29454   64.6204 ALEXANDER,_M_C
+        53        29    0.0636     29483   64.6841 ANANTHARAM,_PRAMOD
+        54        29    0.0636     29512   64.7477 ABRAHAM,_AJITH_(N/A)
+        55        29    0.0636     29541   64.8113 AMIRKHANIAN,_YURI
+        56        29    0.0636     29570   64.8749 AGUILERA,_M_B
+        57        28    0.0614     29598   64.9364 ANWAR,_MOHD
+        58        28    0.0614     29626   64.9978 BENBENISHTY,_R
+        59        28    0.0614     29654   65.0592 ASTRAND,_N_E
+        60        28    0.0614     29682   65.1207 BRUCE,_IRENE
+        61        27    0.0592     29709   65.1799 ABBASS,_HUSSEIN
+        62        27    0.0592     29736   65.2391 AVISON,_W_R
+        63        27    0.0592     29763   65.2984 ALEGRIA,_MARGARITA
+        64        27    0.0592     29790   65.3576 ASHIDA,_SATO
+        65        27    0.0592     29817   65.4168 ANDERS,_S_L
+        66        26    0.0570     29843   65.4739 BOND,_EDWARD
+        67        26    0.0570     29869   65.5309 AGULLO-CALATAYUD,_V
+        68        26    0.0570     29895   65.5880 CHALLET,_D
+        69        26    0.0570     29921   65.6450 CHOR,_D
+        70        26    0.0570     29947   65.7021 BARTHES,_JEAN
+        71        26    0.0570     29973   65.7591 ADOMAVICIUS,_G
+        72        26    0.0570     29999   65.8161 ADIL,_JALEEL
+        73        25    0.0548     30024   65.8710 AGNEESSENS,_FILIP
+        74        25    0.0548     30049   65.9258 ADHIKARI,_SRADDHA
+        75        25    0.0548     30074   65.9807 BERCHICCI,_L
+        76        25    0.0548     30099   66.0355 CARPIANO,_RICHARD
+        77        25    0.0548     30124   66.0904 ADAMS,_JIMI_(OHIO_STATE_UNIV)
+        78        25    0.0548     30149   66.1452 BERARDI,_LUCIANO_(DEPAUL_UNIV)
+        79        25    0.0548     30174   66.2001 ABOU-ZEID,_MAYA
+        80        25    0.0548     30199   66.2549 BARKSDALE,_CRYSTAL
+        81        25    0.0548     30224   66.3098 ANDREWS,_D_W
+        82        25    0.0548     30249   66.3646 ARIS,_ALEKS
+        83        24    0.0527     30273   66.4173 BEUKEBOOM,_CAMIEL
+        84        24    0.0527     30297   66.4699 DAYAL,_UMESHWAR
+        85        24    0.0527     30321   66.5226 ANDERSON,_P_(MICHIGAN_UNIV)_(WEB_SCI)
+        86        24    0.0527     30345   66.5753 AKULA,_KARTHIK
+        87        24    0.0527     30369   66.6279 ABBOTT-CHAPMAN,_J
+        88        24    0.0527     30393   66.6806 ARONSON,_J_A
+        89        24    0.0527     30417   66.7332 BOXHILL,_LOUISE
+        90        23    0.0505     30440   66.7837 ALBERTS,_SUSAN
+        91        23    0.0505     30463   66.8341 BERKMAN,_LISA
+        92        23    0.0505     30486   66.8846 ARTEMYEFF,_C
+        93        23    0.0505     30509   66.9351 BECKER,_AMY_B
+        94        23    0.0505     30532   66.9855 BLANEY,_N_T
+        95        23    0.0505     30555   67.0360 CARMINATI,_F
+        96        23    0.0505     30578   67.0864 ADDANTE,_FILOMENA
+        97        23    0.0505     30601   67.1369 BARON,_S_W
+        98        23    0.0505     30624   67.1874 ANDERPECIVA,_S
+        99        23    0.0505     30647   67.2378 CHANG,_LIJUN_(CHINESE_UNIV_HONG_KONG)
+ ----------------------------------------------------------------
+       Sum     45580   67.2378
+``` 
+We get a huge number of islands -- how to deal with them?    
