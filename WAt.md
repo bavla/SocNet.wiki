@@ -1076,3 +1076,30 @@ js = open("TQs-2.json","w")
 js.write(JS)
 js.close()
 ```
+Plot in R: 
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA")
+getwd()
+library(jsonlite)
+
+JSON <- "https://raw.githubusercontent.com/bavla/Nets/master/data/time/TQs.json"
+
+JSON1 <- "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/TQs-1.json"
+JSON2 <- "C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Final/Temporal analysis/WA/TQs-2.json"
+TQs1 <- fromJSON(JSON1,flatten=TRUE) # number of co-authored papers 
+TQs2 <- fromJSON(JSON2,flatten=TRUE) # fractional contribution
+
+TQs1[]
+TQs2[]
+
+source("https://raw.githubusercontent.com/bavla/Nets/master/source/hist.R")
+
+N <- c("Carl Latkin","Thomas Valente","Robin Dunbar", "Mark Newman", "Nicholas Christakis", "Patrick Doreian", "Kathleen Carley", "Ronald Burt", "Stephen Borgatti", "Tom Snijders")
+
+col=c("purple4","pink2","tomato1")
+for (i in 1:10) 
+{
+  tri <- paste(N[[i]],"6.pdf",sep="")
+  coHist(TQs1[[i]], TQs2[[i]], 1970,2018, w = 6, PDF=tri, cex.names=0.45, ylim = c(0,15), lab=N[i], col = col)
+}
+```
