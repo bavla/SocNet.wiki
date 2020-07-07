@@ -1029,3 +1029,50 @@ and cumulative
 (2018, 2019, 46.1875)]	 (2018, 2019, 72)	(2018, 2019, 0.3585)
 ```
 It turns out that everything is OK. The main lesson learned is that for a year t in which the author wrote only single author works Ki(t) = 0 - we do not get a bar in the instantaneous plot. For example for Doreian, such years are (see Figure 6): 1970, 1974, 1980-82, 1986-88, 2006. These years (can) make a decrease of the height of the corresponding cumulative bar. In the year 2007 Doreian coauthored with 47 coauthors the paper Snijders et al (2007) _Discussion on the paper by Handcock, Raftery and Tantrum_. Journal of the Royal Statistical Society: Series A — Statistics in Society, 170(2), 322–354. doi:10.1111/j.1467-985X.2007.00471.x - for this year his collaborativness is Ki(2007) = 0.9791.
+
+### Number of co-authored papers and fractional contribution
+Vlado's code 
+```
+gdir = 'c:/users/batagelj/work/python/graph/Nets'
+wdir = "C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/work"
+cdir = "C:/Users/batagelj/work/Python/WoS/SocNet/2018/Time/work/chart"
+import sys, os, re, datetime, json
+sys.path = [gdir]+sys.path; os.chdir(wdir)
+from TQ import *
+from Nets import Network as N
+
+net = wdir+"/WAins.json"
+WAi = N.loadNetsJSON(net)
+A = list(WAi.nodesMode(2))
+K = [514,528, 1591, 121, 1521, 1910, 53, 85, 30, 605]
+def takeSecond(elem): return elem[1]
+
+wInDeg = [ [a,WAi._nodes[a][3]['lab'],WAi.TQnetInSum(a)] for a in A ]
+
+Tot1 = [(e[0], TQ.total(e[2]), e[1]) for e in wInDeg ]
+Tot1.sort(key=takeSecond, reverse=True)
+for i in range(20): print(i, Tot1[i][1], Tot1[i][2])
+
+TQs1 = [[wInDeg[i][1], wInDeg[i][2]] for i in K]
+for e in TQs1: print(e[0],TQ.total(e[1]))
+
+JS = json.dumps(TQs1)
+js = open("TQs-1.json","w")
+js.write(JS)
+js.close()
+
+WAni = WAi.TQnormal()
+
+wInFrac = [ [a,WAni._nodes[a][3]['lab'],WAni.TQnetInSum(a)] for a in A ]
+Tot2 = [(e[0], TQ.total(e[2]), e[1]) for e in wInFrac ]
+Tot2.sort(key=takeSecond, reverse=True)
+for i in range(20): print(i, Tot2[i][1], Tot2[i][2])
+
+TQs2 = [[wInFrac[i][1], wInFrac[i][2]] for i in K]
+for e in TQs2: print(e[0],TQ.total(e[1]))
+
+JS = json.dumps(TQs2)
+js = open("TQs-2.json","w")
+js.write(JS)
+js.close()
+```
