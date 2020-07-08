@@ -1,8 +1,7 @@
-```
-Multiplying  KK = t(WK)*WK we get a symmetrical directed network. KK[i,j] = KK[j,i]. Both values are equal to the number of co-appearances of keywords i and j. In transformation arcs -> edges we select MIN.
+### Comment 
+Multiplying  KK = t(WK)*WK we get a symmetrical directed network. KK[i,j] = KK[j,i]. Both values are equal to the number of co-appearances of keywords i and j. In transformation arcs -> edges we select MIN.    
 
-In KK'' = t(n(WK))*n(WK), the meaning of KK''[i,j] is the fractional contribution of i to j. In transformation arcs -> edges we select SUM.
-```
+In KK'' = t(n(WK))*n(WK), the meaning of KK''[i,j] is the fractional contribution of i to j. In transformation arcs -> edges we select SUM.     
 
 ## WKl 
 
