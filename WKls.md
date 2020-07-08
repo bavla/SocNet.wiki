@@ -149,5 +149,29 @@ Highest value of line:          11994.00000000
 ```
 Remove lines with values lower then (400)     
 Got the network of 105 nodes
-![KK_regLS Line Cut Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_regLs_LineCut.png)
+![KK_regLS Line Cut Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_regLs_LineCut.png)        
+`KK_regLs_LineCut (105 nodes).net`   
+
+Islands [2,100] = 59 islands 
+```
+47. Canonized [Decreasing frequencies] C46 (8768)
+==============================================================================
+Dimension: 8768
+The lowest value:   0
+The highest value: 59
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      8549   97.5023      8549   97.5023 *EDUCATION
+         1        99    1.1291      8648   98.6314 2.0
+         2         4    0.0456      8652   98.6770 LIZARD
+         3         3    0.0342      8655   98.7112 ELECTRON
+         4         3    0.0342      8658   98.7454 FORMER
+```
+Others are pairs of keywords     
+The picture of Island 1 (99 nodes) is almost the same (`KK_regLs_Main Island (99 nodes).net`). 
+
+## KK normalized
 
