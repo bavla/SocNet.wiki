@@ -317,3 +317,118 @@ Highest value of line:            213.23003737
 ```
 Line cut at 10 - 107 nodes, `KK_normLs_LineCut (107 nodes).net`
 ![KK norm Ls Line cut picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_normLs_LineCut.png)    
+
+Islands [2,100] = 140
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      8369   95.4494      8369   95.4494 *EDUCATION
+         1       100    1.1405      8469   96.5899 2.0
+         2         7    0.0798      8476   96.6697 ACETYL
+         3         4    0.0456      8480   96.7153 CHAINE
+         4         3    0.0342      8483   96.7495 PLASTICITY
+         5         3    0.0342      8486   96.7838 LIKE
+         6         3    0.0342      8489   96.8180 CORTEX
+         7         3    0.0342      8492   96.8522 ELECTRON
+         8         3    0.0342      8495   96.8864 DEPTH
+         9         3    0.0342      8498   96.9206 DELTA
+        10         3    0.0342      8501   96.9548 FEED
+        11         3    0.0342      8504   96.9891 FORMER
+        12         3    0.0342      8507   97.0233 CHILE
+        13         3    0.0342      8510   97.0575 COMPONENT
+        14         3    0.0342      8513   97.0917 BURKINA
+        15         3    0.0342      8516   97.1259 AUTOMATA
+        16         3    0.0342      8519   97.1601 CONSENT
+        17         3    0.0342      8522   97.1943 EQUILIBRIA
+```
+Others are pairs 
+![KK norm Ls Island Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_normLs_Island.png)  
+`KK_normLs_Island.net`
+
+### KK norm with some words excluded
+social  - 7348  
+network - 5419   
+Removed them, the new network is 
+```
+80. Removing vertices [7348,5419] from N73 (8766)
+==============================================================================
+Number of vertices (n): 8766
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1              0         567855
+----------------------------------------------------------
+Total number of lines                     0         567855
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.01477966
+Density2 [no loops allowed] = 0.01478135
+Average Degree = 129.55852156
+```
+`KK_normLs_SNdel.net`
+
+Reduction: 
+Line values: 
+```
+80. KK_normLs_SNdel (8766)
+==============================================================================
+Lowest value of line:               0.00086806
+Highest value of line:             11.04935169
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.0009]          386      0.0680          386    0.0680
+ (                0.0009 ...                0.5824]       564689     99.4425       565075   99.5104
+ (                0.5824 ...                1.1639]         1871      0.3295       566946   99.8399
+ (                1.1639 ...                1.7454]          497      0.0875       567443   99.9274
+ (                1.7454 ...                2.3269]          189      0.0333       567632   99.9607
+ (                2.3269 ...                2.9084]           87      0.0153       567719   99.9761
+ (                2.9084 ...                3.4899]           57      0.0100       567776   99.9861
+ (                3.4899 ...                4.0714]           35      0.0062       567811   99.9923
+ (                4.0714 ...                4.6529]            9      0.0016       567820   99.9938
+ (                4.6529 ...                5.2344]            9      0.0016       567829   99.9954
+ (                5.2344 ...                5.8159]            6      0.0011       567835   99.9965
+ (                5.8159 ...                6.3974]            5      0.0009       567840   99.9974
+ (                6.3974 ...                6.9789]            7      0.0012       567847   99.9986
+ (                6.9789 ...                7.5604]            2      0.0004       567849   99.9989
+ (                7.5604 ...                8.1419]            1      0.0002       567850   99.9991
+ (                8.1419 ...                8.7234]            2      0.0004       567852   99.9995
+ (                8.7234 ...                9.3049]            0      0.0000       567852   99.9995
+ (                9.3049 ...                9.8864]            1      0.0002       567853   99.9996
+ (                9.8864 ...               10.4679]            0      0.0000       567853   99.9996
+ (               10.4679 ...               11.0494]            2      0.0004       567855  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                   567855    100.0000
+```
+Line cut at 3 = 94 nodes, `KK_normLs_SNdel_LineCut.net`
+![KK_normLs_SNdel_LineCut](https://github.com/bavla/SocNet/blob/master/comparison/KK_normLs_SNdel_LineCut.png)     
+
+Islands [2,100] = 292 islands 
+```
+ Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      8015   91.4328      8015   91.4328 *EDUCATION
+         1       100    1.1408      8115   92.5736 2.0
+         2         7    0.0799      8122   92.6534 ACETYL
+         3         5    0.0570      8127   92.7105 CETACEAN
+         4         5    0.0570      8132   92.7675 AGE
+         5         4    0.0456      8136   92.8131 DISEASE
+         6         4    0.0456      8140   92.8588 ACQUIRE
+         7         4    0.0456      8144   92.9044 AGRICULTURE
+         8         4    0.0456      8148   92.9500 KILLER
+         9         4    0.0456      8152   92.9957 CORTEX
+        10         4    0.0456      8156   93.0413 ANARCHY
+        11         4    0.0456      8160   93.0869 CHAINE
+        12         4    0.0456      8164   93.1326 DEGREE
+```
+Islands 13 - 54: 3 nodes      
+Islands 55 - 291: 2 nodes       
+`KK_normLs_SNdel_Island.net`      
+![KK_normLS_SNdel Island Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_normLs_SNdel_Island.png)   
+Other islands 2-54 (175 nodes)      
+`KK_normLs_SNdel_Islands+.net`  
+![KK_normLS_SNdel Islands+ Picture](https://github.com/bavla/SocNet/blob/master/comparison/KK_normLs_SNdel_islands%2B.png)    
