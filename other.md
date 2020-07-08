@@ -8,6 +8,7 @@ We got:
 * `year.clu`
 * `type.clu`
 * `domain.clu`
+Vlado created the `WK1.net` (keyword phrases split into words), look [here](https://github.com/bavla/SocNet/blob/master/Lietz/readme.md)         
 
 # Our reduced dataset 
 
@@ -19,6 +20,7 @@ We got:
 # Analyses
  * [[Pub years|comp_years]]
  * [[WK Lietz|WKl]]
+ * [[WK Lietz split|WKls]]
  * [[WK BatMal|WKbm]]
  * [[WA Lietz|WAl]]
  * [[WA BatMal|WAbm]]
