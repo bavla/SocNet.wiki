@@ -69,7 +69,6 @@ Highest values:
 Sum (all values):                    202181.0000
 ```
 
-(The following analysis was done in December 2019) 
 # KK network 
 ## KK regular 
 
@@ -192,9 +191,7 @@ Play macro norm2.mcr (25,760) - Normalized network
 Normalized network -- Transpose 2-mode  
 Transposed normalized as first    
 Normalized as second    
-Multiply networks   
-   
-`KKnorm network`    
+Multiply networks    
 ```
 ==============================================================================
 13. Multiplying N12 * N11 [1-Mode] (23027)
@@ -215,7 +212,9 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.00231799
 Average Degree = 106.75250793
 ```
-Arcs to Edges -- Bidirected only, MIN      
+Arcs to Edges -- Bidirected only, MIN   
+   
+`KKnorm network`      
 Get Loops + 30    
 ```
 ==============================================================================
