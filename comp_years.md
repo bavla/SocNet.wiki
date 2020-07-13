@@ -69,3 +69,68 @@ plot(year,freq,cex=0.75,main="BM dataset: works per year", yaxt="n", xlab = "Yea
 axis(side=2,at=yt, labels=yl)
 ```
 ![BM year distribution](https://github.com/bavla/SocNet/blob/master/comparison/Rplot_BM.png)
+
+## Two distributions together
+```
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Comparison/BatMal2012")
+
+Y <- read.csv("./yearBM.clu",header=FALSE,skip=2)$V1
+t <- table(Y)
+t
+length(t)
+years <- as.integer(names(t))
+length(years)
+
+year <- years[1:69]
+length(year)
+freq <- t[1:69]
+length(freq)
+
+setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Comparison/LietzSN")
+Y1 <- read.csv("./year.clu",header=FALSE,skip=2)$V1
+t1 <- table(Y1)
+t1
+length(t1)
+years1 <- as.integer(names(t1))
+length(years1)
+
+year1 <- years1[1:73]
+length(year1)
+freq1 <- t1[1:73]
+length(freq1)
+
+yt <- c(0,500,1000,3000,5000); yl <- c("0","500","1000","3000","5000")
+plot(year,freq,cex=0.75,pch=16, col='red', main="Works per year", yaxt="n", xlab = "Years", ylab = "Freq")
+axis(side=2,at=yt, labels=yl)
+points(year1,freq1,cex=0.75,pch=16, col='blue')
+legend("topleft", 
+       legend = c("SNA", "SNS"), 
+       col = c('red', 'blue'), 
+       pch = c(16,16), 
+       bty = "n", 
+       pt.cex = 2, 
+       cex = 0.9, 
+       text.col = "black", 
+       horiz = F , 
+       #inset = c(0.1, 0.1)
+)
+```
+
+log="xy"
+```
+yt <- c(0,500,1000,3000,5000); yl <- c("0","500","1000","3000","5000")
+plot(year,freq,log="xy", cex=0.75,pch=16, col='red', main="Works per year - Log", yaxt="n", xlab = "Years", ylab = "Freq")
+axis(side=2,at=yt, labels=yl)
+points(year1,freq1,log="xy", cex=0.75,pch=16, col='blue')
+legend("topleft", 
+       legend = c("SNA", "SNS"), 
+       col = c('red', 'blue'), 
+       pch = c(16,16), 
+       bty = "n", 
+       pt.cex = 2, 
+       cex = 0.9, 
+       text.col = "black", 
+       horiz = F , 
+       #inset = c(0.1, 0.1)
+)
+```
