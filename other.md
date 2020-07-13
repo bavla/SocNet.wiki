@@ -19,6 +19,7 @@ Vlado also created the `WK1.net` (keyword phrases split into words), look [here]
 
 # Analyses
  * [[Pub years|comp_years]]
+ * [[Degrees|comp_degrees]]
  * [[WK Lietz|WKl]]
  * [[WK Lietz split|WKls]]
  * [[WK BatMal|WKbm]]
