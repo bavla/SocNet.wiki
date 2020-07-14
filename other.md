@@ -26,6 +26,7 @@ Vlado also created the `WK1.net` (keyword phrases split into words), look [here]
  * [[WK BatMal|WKbm]]
  * [[WA Lietz|WAl]]
  * [[WA BatMal|WAbm]]
+ * [[Islands Ct'/KK'|islands]]
 
 
 
