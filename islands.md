@@ -45,7 +45,7 @@ legend("topright",
        horiz = F , 
        #inset = c(0.1, 0.1)
 )
-
+```
 ## KK' network 
 In Pajek, I generated islands for KK' network [2,100] and got 426 islands for SNS(1), 292 for SNS(2), and 270 for SNA (our) datasets. I extracted them (Network + Partition - Extract Subnetwork [1-*] and saved.      
 Visualization:     
