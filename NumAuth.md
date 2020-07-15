@@ -359,7 +359,7 @@ f <- round(100*F/rowSums(F),2)
 df <- as.data.frame(f)
 b <- c("black","red","blue","magenta","orange","green","black","black","black","black")
 s <- df[,2]; s[34] <- 0
-plot(rownames(df),s,xlab="year",ylab="numAuth",main="SNS: Number of authors",type="n")
+plot(rownames(df),s,xlab="year",ylab="numAuth",main="SNS: Number of authors",type="n", ylim = c(0,70))
 for (k in 1:10) points(rownames(df),df[,k],col=b[k],type="l")
 for (k in 1:10) text(1995,df[20,k],as.character(k-1),cex=0.7)
 ```
