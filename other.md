@@ -20,6 +20,7 @@ Vlado also created the `WK1.net` (keyword phrases split into words), look [here]
 # Analyses
  * [[Pub years|comp_years]]
  * [[Degrees|comp_degrees]]
+ * [[ProbabilityDistr|prob_distr]]
  * [[Number of authors|NumAuth]]
  * [[WK Lietz|WKl]]
  * [[WK Lietz split|WKls]]
