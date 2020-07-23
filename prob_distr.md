@@ -1,7 +1,7 @@
 # Years 
 ```
 setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Comparison/BatMal2012")
-
+                               
 YN <- read.csv("./yearBM.clu",header=FALSE,skip=1)$V1
 tn <- table(YN)
 xn <- as.numeric(names(tn))
@@ -9,17 +9,17 @@ yn <- as.vector(tn)
 zn <- yn/sum(yn)
 
 setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Comparison/LietzSN")
-YR <- read.csv("./year.clu",header=FALSE,skip=2)$V1
+YR <- read.csv("./yearL.clu",header=FALSE,skip=2)$V1
 tr <- table(YR)
 xr <- as.numeric(names(tr))
 yr <- as.vector(tr)
 zr <- yr/sum(yr)
-plot(xn,yn,xlim=c(1900,2018),pch=16,col='red')
+
 # plot frequencies
-plot(xn,yn,xlim=c(1900,2018),pch=16,col='red')
+plot(xn,yn,xlim=c(1960,2012),pch=16,col='red')
 points(xr,yr,pch=16,col='blue')
 # plot probabilities
-plot(xn,zn,xlim=c(1900,2018),log='y',pch=16,col='red', main = "Works per years - Probability distributions")
+plot(xn,zn,xlim=c(1960,2012),log='y',pch=16,col='red', main = "Works per years - Probability distributions", xlab='year',ylab='prob')
 points(xr,zr,pch=16,col='blue')
 
 legend("topleft", 
@@ -34,6 +34,8 @@ legend("topleft",
        #inset = c(0.1, 0.1)
 )
 ```
+`YearsProbN`
+
 # Degrees 
 ## WA Indegree
 ```
@@ -53,12 +55,12 @@ xr <- as.numeric(names(tr))
 yr <- as.vector(tr)
 zr <- yr/sum(yr)
 
-plot(xn,yn,pch=16,col='red')
 # plot frequencies
-plot(xn,yn,pch=16,col='red')
+plot(xn,yn,pch=16,log='xy', col='red')
 points(xr,yr,pch=16,col='blue')
+
 # plot probabilities
-plot(xn,zn,log='y',pch=16,col='red', main = "WA Indegree - Probability distributions")
+plot(xn,zn,log='xy',pch=16,col='red', main = "WA Indegree - Probability distributions", xlab='freq',ylab='prob')
 points(xr,zr,pch=16,col='blue')
 
 legend("topright", 
@@ -73,9 +75,11 @@ legend("topright",
        #inset = c(0.1, 0.1)
 )
 ```
+`WAindProbN`
+
 ## WA Outdegree 
 
-Note different order of datasets 
+Note different order of datasets (because SNS dataset have larger values)  
 ```
 setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Comparison/Analyses/WAl")
 
@@ -92,12 +96,11 @@ xr <- as.numeric(names(tr))
 yr <- as.vector(tr)
 zr <- yr/sum(yr)
 
-plot(xn,yn,pch=16,col='blue')
 # plot frequencies
-plot(xn,yn,pch=16,col='blue')
+plot(xn,yn,pch=16,log='xy', col='blue')
 points(xr,yr,pch=16,col='red')
 # plot probabilities
-plot(xn,zn,log='y',pch=16,col='blue', main = "WA Outdegree - Probability distributions")
+plot(xn,zn,log='xy',pch=16,col='blue', main = "WA Outdegree - Probability distributions", xlab='freq',ylab='prob')
 points(xr,zr,pch=16,col='red')
 
 legend("topright", 
@@ -112,6 +115,8 @@ legend("topright",
        #inset = c(0.1, 0.1)
 )
 ```
+`WAoutdegProbN`
+
 ## WK indegree 
 ```
 setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Comparison/Analyses/WKbm")
@@ -121,6 +126,7 @@ tn <- table(YN)
 xn <- as.numeric(names(tn))
 yn <- as.vector(tn)
 zn <- yn/sum(yn)
+
 
 setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Comparison/Analyses/Wkl")
 
@@ -132,21 +138,20 @@ zr <- yr/sum(yr)
 
 setwd("C:/Mail.Ru Cloud/ANR HSE/ANR Projects/SNA Vlado Batagelj/Comparison/Analyses/WKls")
 
-YR1 <- read.csv("./WKls_Indegree.vec",header=FALSE,skip=1)$V1
-tr1 <- table(YR1)
-xr1 <- as.numeric(names(tr1))
-yr1 <- as.vector(tr1)
-zr1 <- yr1/sum(yr1)
+YS <- read.csv("./WKls_Indegree.vec",header=FALSE,skip=1)$V1
+ts <- table(YS)
+xs <- as.numeric(names(ts))
+ys <- as.vector(ts)
+zs <- ys/sum(ys)
 
-plot(xn,yn,pch=16,col='red')
 # plot frequencies
-plot(xn,yn,pch=16,col='red')
+plot(xn,yn,pch=16,log='xy', col='red')
 points(xr,yr,pch=16,col='blue')
-points(xr1,yr1,pch=16,col='black')
+points(xs,ys,pch=16,col='black')
 # plot probabilities
-plot(xn,zn,log='y',pch=16,col='red', main = "WK Indegree - Probability distributions")
+plot(xn,zn,log='xy',pch=16,col='red', main = "WK Indegree - Probability distributions", xlab='freq',ylab='prob')
 points(xr,zr,pch=16,col='blue')
-points(xr1,zr1,pch=16,col='black')
+points(xs,zs,pch=16,col='black')
 
 legend("topright", 
        legend = c("SNA", "SNS(1)", "SNS(2)"), 
@@ -160,3 +165,4 @@ legend("topright",
        #inset = c(0.1, 0.1)
 )
 ```
+`WKindProbN`
