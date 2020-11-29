@@ -129,3 +129,13 @@ for i in range(ny):
 ```
 
 The list of the 50 top keywords for each year is available in the file https://github.com/bavla/SocNet/blob/master/analysis/year/SN17_TF-IDF50.txt .
+
+```
+>>> import pickle
+>>> pFile = open('Q-keywords17', 'wb')
+>>> pickle.dump(Q,pFile)
+```
+
+```
+
+```
