@@ -1,5 +1,14 @@
 # TF-IDF by years
 
+An attempt to apply the tf-idf approach to keywords by years.
+
+I decided to try it on SN17 keywords network KWr. **Terms** are keywords, **documents** are all papers published in a year:
+
+tf(K,Y) = # of instances of the keyword K in the year Y / # of all instances of keywords in the year Y
+
+if(K) = log( # of years / # of years with some instance of K )
+
+## Number of papers by year using R
 
 ```
 > sdir <- "C:/Users/batagelj/work/Python/WoS/SocNet/2018/"
@@ -34,8 +43,87 @@
 > plot(y,f,main="Years / SN17",pch=16)
 ```
 
+I decided to consider the time interval yMin = 1980 and yMax = 2018.
+
+## Tf-Idf using Python
+
 ```
+gdir = "c:/users/batagelj/work/python/graph/Nets"
+wdir = "C:/Users/batagelj/work/Python/WoS/SocNet/2018/test"
+sdir = "C:/Users/batagelj/work/Python/WoS/SocNet/2018/"
+import sys, os, re, datetime, json
+sys.path = [gdir]+sys.path; os.chdir(wdir)
+from TQ import *
+from Nets import Network as N
+from math import log
+import collections
+
+def readPajekClu(file):
+    try:
+        clu = open(file,'r')
+    except:
+        raise N.NetworkError(
+            "Problems with Pajek file {0}".format(file))
+    k = -1
+    while True:
+        line = clu.readline()
+        if not line: break
+        if line[0] == '%': continue
+        if line[0] == '*':
+            L = re.split('\s+',line.strip())
+            control = L[0].lower()
+            if control=='*vertices':
+                num = eval(L[1])
+                P = [0]*num
+                k = 0; continue
+        elif k >= 0:
+            P[k] = eval(line.strip())
+            k += 1
+            if k > num: break
+            continue
+        else:
+            raise N.NetworkError(
+                "Problems on Pajek file {0}".format(file))
+    clu.close()
+    return P
 ```
 
 ```
+WKfile = sdir+"WoS/WKr.net"
+WK = N.loadPajek(WKfile)
+
+yFile = sdir+"Time/WAt/yearR.clu"
+WK.loadPajekClu("year",yFile)
+
+yMin = 1980; yMax = 2018; ny = yMax-yMin+1 
+C = [ collections.Counter() for i in range(ny)]
+for e in WK._links:
+   u = WK._links[e][0]-1; year = y[u]
+   if year >= yMin:
+      v = WK._links[e][1]; vlab = WK._nodes[v][3]['lab']
+      C[year-yMin].update([vlab])
+
+T = collections.Counter()
+for i in range(ny): T = T+C[i]
+
+N = collections.Counter()
+for i in range(ny): N.update(list(C[i]))
+
+S = [ sum(C[i].values()) for i in range(ny) ]
+
+W = [ {} for i in range(ny) ]
+for i in range(ny): 
+   W[i] = { key: C[i][key]/S[i]*log(ny/N[key]) for key in list(C[i]) }
+
+Q = [ [] for i in range(ny) ]
+for i in range(ny):
+   Q[i] = sorted(W[i].items(), key=lambda x: x[1], reverse=True)
+
+for i in range(ny):
+   print(yMin+i,"/",S[i],"-"*40,"\n")
+   for j in range(50): print("{:>3} {:<20} {:.3f}".format(
+      j+1,Q[i][j][0],round(1000*Q[i][j][1],3)) )
+   print(" ")
 ```
+
+The list of the 50 top keywords for each year is available in the file [[ ]]
