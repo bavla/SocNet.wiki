@@ -134,8 +134,11 @@ The list of the 50 top keywords for each year is available in the file https://g
 >>> import pickle
 >>> pFile = open('Q-keywords17', 'wb')
 >>> pickle.dump(Q,pFile)
+>>> pFile.close()
 ```
 
 ```
-
+>>> pFile = open('Q-keywords17', 'rb')
+>>> Q1 = pickle.load(pFile)
+>>> pFile.close()
 ```
