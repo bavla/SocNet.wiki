@@ -128,4 +128,4 @@ for i in range(ny):
    print(" ")
 ```
 
-The list of the 50 top keywords for each year is available in the file [[ ]]
+The list of the 50 top keywords for each year is available in the file https://github.com/bavla/SocNet/blob/master/analysis/year/SN17_TF-IDF50.txt .
