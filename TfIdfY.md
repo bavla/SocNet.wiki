@@ -43,7 +43,7 @@ if(K) = log( # of years / # of years with some instance of K )
 > plot(y,f,main="Years / SN17",pch=16)
 ```
 
-![Burt](https://github.com/bavla/SocNet/blob/master/Rplot01_Burt.png)
+![Years](https://github.com/bavla/SocNet/blob/master/pics/years17.png)
 
 I decided to consider the time interval yMin = 1980 and yMax = 2018.
 
