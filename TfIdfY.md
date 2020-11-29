@@ -142,3 +142,58 @@ The list of the 50 top keywords for each year is available in the file https://g
 >>> Q1 = pickle.load(pFile)
 >>> pFile.close()
 ```
+
+## Visualization
+
+Keywords that at least once appear among top 20:
+```
+>>> T20 = set()
+>>> for i in range(ny): T20 = T20.union(set({ e[0] for e in Q[i][0:20] }))
+>>> len(T20)
+393
+>>> TQ = {}
+>>> for i in range(ny):
+   for j, e in enumerate(Q[i]):
+      key = e[0]
+      if key in T20: 
+         if key in TQ: TQ[key].append((yMin+i,j+1,e[1]))
+         else: TQ[key] = [(yMin+i,j+1,e[1])]
+>>> TQ['holland']
+[(1980, 18, 0.005487704463496271), (1981, 7, 0.009759383506104165), (1991, 121, 0.0008946101547262151), (1994, 211, 0.0005285081529459487),
+ (1996, 367, 0.00036827862287185526), (1998, 398, 0.00032767102195237186), (2015, 11146, 1.1194871324588959e-05)]
+>>> import json
+>>> with open('TQ.json','w') as jsonF: json.dump(TQ,jsonF) 
+```
+
+List of keywords for manual editing of their type:
+```
+>>> L = [ (e, len(TQ[e])) for e in TQ ]
+>>> L.sort(key=lambda x: x[1], reverse=True)
+>>> L[0:100]
+>>> for e in L: print("{:<20} , 0 , {:>3}".format(e[0],e[1]))
+```
+0 - general
+1 - medical
+2 - personal
+3 - geographical
+
+Save as `top.txt`.
+
+To read it in python
+
+```
+>>> import csv
+>>> with open('top.txt', newline='') as csvfile:
+   reader = csv.reader(csvfile, delimiter=',')
+   com = next(reader); head = next(reader); D = {}
+   for row in reader:
+      D[row[0].strip()] = tuple((eval(e) for e in row[1:len(row)]))
+>>> D['depression']
+(1, 31)
+```
+
+
+```
+
+
+```
