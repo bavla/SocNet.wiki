@@ -36,6 +36,7 @@
   * [[Jaccard|Jaccardt]]
   * [[To do|ToDot]]
   * [[All networks|Netst]]
+  * [[TF-IDF by years|TfIdfY]]
 
 ## Report 
   * [[Report|Report]]
