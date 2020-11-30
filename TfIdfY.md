@@ -195,6 +195,22 @@ To read it in python
 
 
 ```
+library(rjson)
+TQ <- fromJSON(file="TQ.json")
+length(TQ)
+[1] 393
+cl <- colors(); N <- names(TQ)
+x <- c(); y <- c()
+plot(x,y,xlim=c(1978,2020),ylim=c(0,50),type='l')
+for(j in 1:30){
+  L <- TQ[[j]]; k <- length(L); x <- c(); y <- c()
+  for(i in 1:k){
+    z <- max(0,51-round(L[[i]][2]))
+    if(z > 0) {x <- c(x,round(L[[i]][1])); y <- c(y,z)}
+  }
+  lines(x,y,type='o',pch=16,cex=0.7,col=cl[j+1])
+  text(x[length(x)],y[length(y)],N[j],cex=0.7)
+}
 
 
 ```
