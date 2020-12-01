@@ -352,4 +352,4 @@ K34 <- c(
 ```
 ![General 0](https://github.com/bavla/SocNet/blob/master/pics/gen0.png)
 
-![General](https://github.com/bavla/SocNet/blob/master/pics/gen0.png)
+![General](https://github.com/bavla/SocNet/blob/master/pics/gen.png)
