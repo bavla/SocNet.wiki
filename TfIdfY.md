@@ -145,6 +145,8 @@ The list of the 50 top keywords for each year is available in the file https://g
 
 ## Visualization
 
+### Preparing data in Python
+
 Keywords that at least once appear among top 20:
 ```
 >>> T20 = set()
@@ -193,6 +195,7 @@ To read it in python
 (1, 31)
 ```
 
+### Visualization using R
 
 ```
 library(rjson)
