@@ -287,7 +287,7 @@ for(j in 1:30){
 + }
 ```
 
-
+![WWW](https://github.com/bavla/SocNet/blob/master/pics/www.png)
 
 ```
 K31 <- c(
