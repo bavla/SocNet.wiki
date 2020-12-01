@@ -178,6 +178,7 @@ List of keywords for manual editing of their type:
 0 - general; 1 - medical; 2 - personal; 3 - geographical
 
 Save as `top.txt`.
+https://raw.githubusercontent.com/bavla/SocNet/master/analysis/year/top.txt
 
 To read it in python
 
