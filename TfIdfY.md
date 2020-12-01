@@ -168,10 +168,12 @@ Keywords that at least once appear among top 20:
 
 List of keywords for manual editing of their type:
 ```
->>> L = [ (e, len(TQ[e])) for e in TQ ]
+>>> TQ50 = { e : sum([ 1 for t in TQ[e] if t[1] < 51 ]) for e in TQ }
+>>> L = [ (e, len(TQ[e]), TQ50[e]) for e in TQ ]
 >>> L.sort(key=lambda x: x[1], reverse=True)
->>> L[0:100]
->>> for e in L: print("{:<20} , 0 , {:>3}".format(e[0],e[1]))
+>>> L[0:50]
+>>> for i,e in enumerate(L): 
+   print("{:>3}, {:<20} , 0, {:>3}, {:>3}".format(i,e[0],e[1],e[2]))
 ```
 0 - general
 1 - medical
