@@ -175,10 +175,7 @@ List of keywords for manual editing of their type:
 >>> for i,e in enumerate(L): 
    print("{:>3}, {:<20} , 0, {:>3}, {:>3}".format(i,e[0],e[1],e[2]))
 ```
-0 - general\\
-1 - medical\\
-2 - personal\\
-3 - geographical
+0 - general; 1 - medical; 2 - personal; 3 - geographical
 
 Save as `top.txt`.
 
