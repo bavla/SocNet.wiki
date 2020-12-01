@@ -359,3 +359,27 @@ K34 <- c(
 ![General 0](https://github.com/bavla/SocNet/blob/master/pics/gen0.png)
 
 ![General](https://github.com/bavla/SocNet/blob/master/pics/gen.png)
+
+#### Splitting the general cluster
+
+```
+> K34a <- c(
++ "work", "state",  "unit", "school",  "search",
++ "quality", "adjustment", "people", "gender",  "peer", "berkowitz")
+> K <- K34a
+> x <- c(); y <- c(); j <- 0
+> plot(x,y,xlim=c(1993,2012),ylim=c(0,50),type='l')
+...
+```
+![General A](https://github.com/bavla/SocNet/blob/master/pics/genA.png)
+
+```
+> K34b <- c(
++ "information", "base", "detection", "management", "user",
++ "behavior", "learn", "technology", "self", "performance" ) 
+> K <- K34b
+> x <- c(); y <- c(); j <- 0
+> plot(x,y,xlim=c(1993,2020),ylim=c(0,50),type='l')
+...
+```
+![General B](https://github.com/bavla/SocNet/blob/master/pics/genB.png)
