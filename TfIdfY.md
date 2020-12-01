@@ -173,7 +173,7 @@ List of keywords for manual editing of their type:
 >>> L.sort(key=lambda x: x[1], reverse=True)
 >>> L[0:50]
 >>> for i,e in enumerate(L): 
-   print("{:>3}, {:<20} , 0, {:>3}, {:>3}".format(i,e[0],e[1],e[2]))
+   print("{:>3}, {:<20} , 0, {:>3}, {:>3}".format(i+1,e[0],e[1],e[2]))
 ```
 0 - general; 1 - medical; 2 - personal; 3 - geographical
 
