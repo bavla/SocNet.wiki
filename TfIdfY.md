@@ -317,5 +317,39 @@ K34 <- c(
 ```
 
 ```
+> K33 <- c(
++ "small", "world", "dynamics", "complex", "node", "0", "big", 
++ "risk", "disorder", "experience", "trust", "digital",  
++ "public", "capital", "industry",  "agent")
+> K <- K33
+> x <- c(); y <- c(); j <- 0
+> plot(x,y,xlim=c(1990,2020),ylim=c(0,50),type='l')
+...
+```
+![Network science](https://github.com/bavla/SocNet/blob/master/pics/NS.png)
 
 ```
+> K32 <- c(
++ "disease", "drug", "hiv", "infection", "sexual",
++ "depression", "aid", "disability", "prevention", "transmission") 
+> K <- K32
+> x <- c(); y <- c(); j <- 0
+> plot(x,y,xlim=c(1990,2009),ylim=c(0,50),type='l')
+...
+```
+![Medicine](https://github.com/bavla/SocNet/blob/master/pics/med.png)
+
+```
+> K34 <- c(
++ "information", "work", "state", "technology", "unit", "base",
++ "school", "learn", "search", "detection", 
++ "performance", "behavior", "management", "quality", "adjustment",
++ "people", "self", "gender", "user", "peer", "berkowitz")
+> K <- K34
+> x <- c(); y <- c(); j <- 0
+> plot(x,y,xlim=c(1993,2020),ylim=c(0,50),type='l')
+...
+```
+![General 0](https://github.com/bavla/SocNet/blob/master/pics/gen0.png)
+
+![General](https://github.com/bavla/SocNet/blob/master/pics/gen0.png)
