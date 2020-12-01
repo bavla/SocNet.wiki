@@ -210,6 +210,108 @@ for(j in 1:30){
   lines(x,y,type='o',pch=16,cex=0.7,col=cl[j+1])
   text(x[length(x)],y[length(y)],N[j],cex=0.7)
 }
+```
 
+
+```
+> cols <- c("black", "yellow4", "tomato3", "cornflowerblue", "coral2", "blue", 
++ "olivedrab3", "chocolate3", "darkblue", "blueviolet", "deeppink2", "cyan2", 
++ "green2", "gold4", "tan3", "orangered3", "aquamarine3", "red3", "cadetblue3", 
++ "orangered4", "chartreuse2", "yellowgreen", "tomato", "chocolate1", "darkgoldenrod3",
++ "darkolivegreen4", "darkmagenta", "darkolivegreen4", "darkorange2", "darkorchid3",
++ "dodgerblue3", "forestgreen", "firebrick1", "gold3", "darkcyan", "darkslateblue", 
++ "darkslategray4", "red4", "green4", "indianred1", "indianred3", "lightsalmon1",
++ "lightseagreen", "mediumorchid2", "mediumpurple3", "mediumseagreen", "mediumvioletred",
++ "lightslateblue", "lightslategrey", "maroon", "orange2", "orange4", "olivedrab", 
++ "navy", "mediumorchid", "cadetblue", "navajowhite3", "orange", "orangered", 
++ "chocolate4", "orchid4", "palegreen4", "plum4", "purple1", "purple4", "red1", 
++ "darkolivegreen3", "palevioletred3", "palevioletred4", "rosybrown", "royalblue2", 
++ "royalblue4", "salmon", "salmon3", "saddlebrown", "seagreen", "peru", "sienna1", 
++ "chartreuse3", "sienna3", "tan4", "slateblue", "slateblue4", "chartreuse4", "tomato4",
++ "turquoise3", "turquoise4", "violetred1", "violetred3", "springgreen3", "yellow3",
++ "steelblue2", "steelblue", "tan2" )
+> length(cols)
+[1] 94
+```
+
+```
+> H <- read.table("top.txt",skip=1,sep=",",header=TRUE)
+> head(H)
+  i                    key type freq cnt
+1 1  behavior                 0   35  17
+2 2  disease                  1   34   6
+3 3  older                    0   34   1
+4 4  self                     0   33  10
+5 5  mortality                1   33   2
+6 6  information              0   32  17
+> table(H$cnt)
+
+  1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19  20  24 
+260  51  16   4   7   2   6   4   5   6   7   7   3   2   1   2   4   3   1   1   1 
+> ok3 <- H$cnt>3
+> I3 <- H$i[ok3]; K3 <- trimws(as.character(H$key[ok3]))
+> K3
+ [1] "behavior"       "disease"        "self"           "information"    "performance"   
+ [6] "gender"         "people"         "work"           "management"     "state"         
+[11] "technology"     "drug"           "quality"        "depression"     "risk"          
+[16] "knowledge"      "unit"           "user"           "disorder"       "small"         
+[21] "aid"            "adjustment"     "dynamics"       "world"          "hiv"           
+[26] "peer"           "school"         "experience"     "disability"     "base"          
+[31] "learn"          "public"         "prevention"     "web"            "capital"       
+[36] "infection"      "sexual"         "search"         "transmission"   "industry"      
+[41] "trust"          "networking"     "media"          "complex"        "digital"       
+[46] "collaborative"  "internet"       "collaboration"  "virtual"        "online"        
+[51] "content"        "agent"          "mining"         "site"           "detection"     
+[56] "mobile"         "recommendation" "software"       "node"           "privacy"       
+[61] "0"              "big"            "sentiment"      "facebook"       "twitter"       
+[66] "berkowitz"  
+```
+
+```
+> K31 <- c(
++ "knowledge", "web", "networking", "media", "internet", "virtual", 
++ "collaboration", "collaborative", "online", "content", "site",
++ "mining", "mobile", "recommendation", "software", "privacy", "sentiment",
++ "facebook", "twitter" )
+> K <- K31
+> x <- c(); y <- c(); j <- 0
+> plot(x,y,xlim=c(1999,2020),ylim=c(0,50),type='l')
+> for(k in K){
++   j <- j+1; L <- TQ[[k]]; m <- length(L); x <- c(); y <- c()
++   for(i in 1:m){
++     z <- max(0,51-round(L[[i]][2]))
++     if(z > 0) {x <- c(x,round(L[[i]][1])); y <- c(y,z)}
++   }
++   lines(x,y,type='o',pch=16,cex=0.7,col=cl[j],lw=2)
++   text(x[length(x)],y[length(y)],k,cex=0.7)
++ }
+```
+
+
+
+```
+K31 <- c(
+"knowledge", "web", "networking", "media", "internet", "virtual", 
+"collaboration", "collaborative", "online", "content", "site",
+"mining", "mobile", "recommendation", "software", "privacy", "sentiment",
+"facebook", "twitter" )
+
+K32 <- c(
+"disease", "drug", "hiv", "infection", "sexual",
+"depression", "aid", "disability", "prevention", "transmission") 
+
+K33 <- c(
+"small", "world", "dynamics", "complex", "node", "0", "big", 
+"risk", "disorder", "experience", "trust", "digital",  
+"public", "capital", "industry",  "agent")
+
+K34 <- c(
+"information", "work", "state", "technology", "unit", "base",
+"school", "learn", "search", "detection", 
+"performance", "behavior", "management", "quality", "adjustment",
+"people", "self", "gender", "user", "peer", "berkowitz")
+```
+
+```
 
 ```
