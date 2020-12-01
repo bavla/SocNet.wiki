@@ -270,29 +270,7 @@ for(j in 1:30){
 [61] "0"              "big"            "sentiment"      "facebook"       "twitter"       
 [66] "berkowitz"  
 ```
-
-```
-> K31 <- c(
-+ "knowledge", "web", "networking", "media", "internet", "virtual", 
-+ "collaboration", "collaborative", "online", "content", "site",
-+ "mining", "mobile", "recommendation", "software", "privacy", "sentiment",
-+ "facebook", "twitter" )
-> K <- K31
-> x <- c(); y <- c(); j <- 0
-> plot(x,y,xlim=c(1999,2020),ylim=c(0,50),type='l')
-> for(k in K){
-+   j <- j+1; L <- TQ[[k]]; m <- length(L); x <- c(); y <- c()
-+   for(i in 1:m){
-+     z <- max(0,51-round(L[[i]][2]))
-+     if(z > 0) {x <- c(x,round(L[[i]][1])); y <- c(y,z)}
-+   }
-+   lines(x,y,type='o',pch=16,cex=0.7,col=cl[j],lw=2)
-+   text(x[length(x)],y[length(y)],k,cex=0.7)
-+ }
-```
-
-![WWW](https://github.com/bavla/SocNet/blob/master/pics/www.png)
-
+#### Manual clustering
 ```
 K31 <- c(
 "knowledge", "web", "networking", "media", "internet", "virtual", 
@@ -315,6 +293,30 @@ K34 <- c(
 "performance", "behavior", "management", "quality", "adjustment",
 "people", "self", "gender", "user", "peer", "berkowitz")
 ```
+#### WWW cluster
+```
+> K31 <- c(
++ "knowledge", "web", "networking", "media", "internet", "virtual", 
++ "collaboration", "collaborative", "online", "content", "site",
++ "mining", "mobile", "recommendation", "software", "privacy", "sentiment",
++ "facebook", "twitter" )
+> K <- K31
+> x <- c(); y <- c(); j <- 0
+> plot(x,y,xlim=c(1999,2020),ylim=c(0,50),type='l')
+> for(k in K){
++   j <- j+1; L <- TQ[[k]]; m <- length(L); x <- c(); y <- c()
++   for(i in 1:m){
++     z <- max(0,51-round(L[[i]][2]))
++     if(z > 0) {x <- c(x,round(L[[i]][1])); y <- c(y,z)}
++   }
++   lines(x,y,type='o',pch=16,cex=0.7,col=cl[j],lw=2)
++   text(x[length(x)],y[length(y)],k,cex=0.7)
++ }
+```
+
+![WWW](https://github.com/bavla/SocNet/blob/master/pics/www.png)
+
+#### Network science cluster
 
 ```
 > K33 <- c(
@@ -328,6 +330,8 @@ K34 <- c(
 ```
 ![Network science](https://github.com/bavla/SocNet/blob/master/pics/NS.png)
 
+#### Medical cluster
+
 ```
 > K32 <- c(
 + "disease", "drug", "hiv", "infection", "sexual",
@@ -338,6 +342,8 @@ K34 <- c(
 ...
 ```
 ![Medicine](https://github.com/bavla/SocNet/blob/master/pics/med.png)
+
+#### General cluster
 
 ```
 > K34 <- c(
