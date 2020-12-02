@@ -383,3 +383,10 @@ K34 <- c(
 ...
 ```
 ![General B](https://github.com/bavla/SocNet/blob/master/pics/genB.png)
+
+## References
+
+  - Julia Silge and David Robinson: Text Mining with R: A Tidy Approach. O'Reilly, 2017. https://www.tidytextmining.com/
+  - Tomas Roelleke: Information Retrieval Models: Foundations and Relationships. Morgan & Claypool, 2013
+  - Akiko Aizawa: An information-theoretic perspective of tf–idf measures. Information Processing and Management 39 (2003) 45–65
+  - Paul Sheridan, Mikael Onsjö: Fisher's exact test explains a popular metric in information retrieval. 2020. https://arxiv.org/abs/2002.11844
