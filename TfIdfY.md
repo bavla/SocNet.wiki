@@ -390,3 +390,4 @@ K34 <- c(
   - Tomas Roelleke: Information Retrieval Models: Foundations and Relationships. Morgan & Claypool, 2013
   - Akiko Aizawa: An information-theoretic perspective of tf–idf measures. Information Processing and Management 39 (2003) 45–65
   - Paul Sheridan, Mikael Onsjö: Fisher's exact test explains a popular metric in information retrieval. 2020. https://arxiv.org/abs/2002.11844
+  - Ignacio Arroyo-Fernandez, Carlos-Francisco Mendez-Cruz, Gerardo Sierra, Juan-Manuel Torres-Moreno, Grigori Sidorov: Unsupervised sentence representations as word information series: Revisiting TF-DF. Computer Speech & Language 56(2019) 107-129
