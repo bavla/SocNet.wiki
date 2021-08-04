@@ -206,6 +206,20 @@ CiteN_clean	1297133	2753633
 CiteB*	        222086	1521434	   *  Bounded + Anon cleaned 
 CiteB_trans**	222189	1521658	   ** After preprint transformation 
 ```
+## Global main path through the seeds
+Use Bounded network after all simplification and the Preprint transformation        
+Choose the works that you want the main path to go through, make Partition with them       
+```
+Partition - Constant Partition [0]
+Info - Vertex label -> Vertex Number (find the numbers of the selected works)
+Go to Constant Partition - View \ Edit mode - Change 0 to 1      
+```
+Then: 
+```
+Partition - Make Cluster     
+Network - Acyclic network - Create Subnetwork - Main path - Global search - Through vertices in cluster         
+```
+We didn't do it in our analysis, but did in the [Crowds](https://github.com/spmoiseev/crowd-/wiki/cite) project. 
 
 ## Probabilistic flow 
 Counted: Network - Acyclic - Created Weighted Network + Vector - Probabilistic Flow
@@ -497,7 +511,6 @@ SNIJDERS_T(2013):252 (177855)
 SNIJDERS_T(1993)18:237 (194570)
 SNIJDERS_T(1997)456:493 (198340)
 ```
-
 ## Node islands (Vertex weights) 
 Vector 
 Counted: Operations - Network + Vector - Islands - Vertex weights [10, 200] 
