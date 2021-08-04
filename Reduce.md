@@ -423,8 +423,8 @@ Frequency distribution of cluster values:
 Then we choose:          
 Input degree partition as 1st        
 Binarized partition as 2nd          
-Partition - Max of 2 partitions (First, Second) 
-Extract network (we have all hits and only those journals which relate to them)             
+Partition - Max of 2 partitions (First, Second)           
+Extract network (we have all hits - 70792 - and only those journals which relate to them - 9219)              
 ```
 ==============================================================================
 Info on 2-Mode Network 7. Extracting N5 according to C19 [1-*] (80011)
