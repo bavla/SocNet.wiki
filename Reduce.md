@@ -335,12 +335,12 @@ Average Degree = 22.62896677
 ```
 
 ## WJ 
-Opem WJn 
-Rows=1297133, Cols=70425   
-Make constant partition (70425) with 1    
-Open DCn.clu - 1st partition
-Constant partition - 2nd partition
-Fuse partitions
+Opem WJn     
+Rows=1297133, Cols=70425       
+Make constant partition (70425) with 1       
+Open DCn.clu - 1st partition      
+Constant partition - 2nd partition     
+Fuse partitions     
 ```
 ==============================================================================
 11. Fusion of C2 and C10 (1367558)
@@ -380,7 +380,8 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00001503
 Average Degree = 1.06124617
 ```
-2-mode partition Network - 2-mode networks - Partition into 2 modes
+2-mode partition:              
+Network - 2-mode networks - Partition into 2 modes       
 ```
 ==============================================================================
 13. 2-Mode partition of N5 (141217)
