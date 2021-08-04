@@ -335,12 +335,13 @@ Average Degree = 22.62896677
 ```
 
 ## WJ 
-Opem WJn     
+Open WJn     
 Rows=1297133, Cols=70425       
 Make constant partition (70425) with 1       
 Open DCn.clu - 1st partition      
 Constant partition - 2nd partition     
 Fuse partitions     
+(Here we take ALL journals - 70425, and only HITS works - 70792)    
 ```
 ==============================================================================
 11. Fusion of C2 and C10 (1367558)
@@ -359,7 +360,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum   1367558  100.0000
 ``` 
-Extract subnetwork according to partition
+Extract subnetwork according to partition (this is a 2-mode network containing hits and all journals)     
 ```
 ==============================================================================
 Info on 2-Mode Network 5. Extracting N4 according to C11 [1-*] (141217)
@@ -380,8 +381,9 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00001503
 Average Degree = 1.06124617
 ```
+(Now we need to extract the journals related to hits)       
 2-mode partition:              
-Network - 2-mode networks - Partition into 2 modes       
+Network - 2-mode networks - Partition into 2 modes           
 ```
 ==============================================================================
 13. 2-Mode partition of N5 (141217)
@@ -399,7 +401,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum    141217  100.0000
 ```
-Binarise partition (1)
+Binarise partition (1) (We mark by "1" the mode of works which will go to our final network)     
 ```
 ==============================================================================
 14. Binarized C13 [1] (141217)
@@ -417,10 +419,12 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum    141217  100.0000
 ```
-Input degree partition        
-Binarized partition          
+(Then we need to take only those journals which are related to the hits, and for this we look at their indegree - we will not include the journals with 0 indegree, which appear in cluster "0"; there is no this table below)      
+Then we choose:          
+Input degree partition as 1st        
+Binarized partition as 2nd          
 Partition - Max of 2 partitions (First, Second) 
-Extract network        
+Extract network (we have all hits and only those journals which relate to them)             
 ```
 ==============================================================================
 Info on 2-Mode Network 7. Extracting N5 according to C19 [1-*] (80011)
@@ -442,20 +446,4 @@ Density [2-Mode] = 0.00011482
 Average Degree = 1.87306745
 ```
 Saved as WJsr 
-      
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
