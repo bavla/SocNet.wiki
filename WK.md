@@ -444,9 +444,9 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00050894
 Average Degree = 22.62896677
 ```
-WKr - Norm norm1.mcr - Transpose (norm1?) 
-WKr - Newman norm 
-Multiply 
+WKr - Norm norm1.mcr - Transpose (norm1?)       
+WKr - Newman norm         
+Multiply        
 
 ```
 ==============================================================================
@@ -467,9 +467,9 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.00536155
 Average Degree = 347.52500849
 ```
-Loops
-Arcs to Edges - Bidirected - SUM 
-Symmetrization
+Loops       
+Arcs to Edges - Bidirected - SUM      
+Symmetrization       
 ```
 ==============================================================================
 7. Bidirected Arcs to Edges (SUM) of N6 (32409)
