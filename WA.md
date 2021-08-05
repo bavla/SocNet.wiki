@@ -350,7 +350,7 @@ is ok
 ```
 Cluster - Create empty cluster    
 Open - Add vertexes   
-Cluster - Make partition [dimention - number of authors 93012]   
+Cluster - Make partition [dimention - number of authors 395972]   
 ```
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
@@ -359,7 +359,7 @@ Cluster - Make partition [dimention - number of authors 93012]
  ----------------------------------------------------------------
        Sum    395972  100.0000
 ```
-Create Constant partition (70792)
+Create Constant partition (1297133)
 From Cluster - as 1st    
 Constant - as 2nd    
 Fuse partitions    
