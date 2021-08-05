@@ -15,7 +15,7 @@
   * [[Keywords for journals|KeywordsJournals]]
   * [[Journals for authors|JournalsAuthors]]
   * [[Citations among authors|CiteA]]  
-  * [[Jaccard|Jaccard]]
+  * [[Bibliographic coupling for journals - Jaccard|Jaccard]]
   * [[To do|ToDo]]
   * [[Mix|mix]]
   * [[All networks|Nets]]
