@@ -610,16 +610,16 @@ Operations/Vector+Permutation/Reorder Vector - то же самое с вект�
 File/Vector/Change Label [Ordered total N]
 ...
 select the collaborativeness vector 
-Operations/Vector+Permutation/Reorder Vector
-File/Vector/Change Label [Ordered collaborativness]
+Operations/Vector+Permutation/Reorder Vector     
+File/Vector/Change Label [Ordered collaborativness]   
 ...
-the result is a table of 
-- ordered total contribution 
-- ordered total N of works 
-- ordered collaborativeness
-Save them as vectors 
-Save the reordered network    
-Insert into Excel
+the result is a table of     
+- ordered total contribution    
+- ordered total N of works    
+- ordered collaborativeness    
+Save them as vectors       
+Save the reordered network         
+Insert into Excel      
 ```
 ## 4th Ct`
 Choose WAr Simpl 
