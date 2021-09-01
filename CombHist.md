@@ -238,7 +238,8 @@ for(i in 1:8){
 
 ## TO DO
 
-Call to R from Python
+* Call to R from Python
 
 https://www.r-bloggers.com/integrating-python-and-r-part-ii-executing-r-from-python-and-vice-versa/
 
+* use the time labels from TQ
