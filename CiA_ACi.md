@@ -31,7 +31,7 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00013837
 Average Degree = 11.12413082
 ```
-**Indegree:**
+### **Indegree:**
 ```
 ==============================================================================
 29. Input Degree of N6 (163803)
@@ -193,7 +193,7 @@ Frequency distribution of cluster values:
         35        89    0.2126     37496   89.5726 STANTON_B
         36       120    0.2867     37616   89.8593 SCHROEDE_J
 ```
-**Weighted indegree **
+### **Weighted indegree**
 ```
 ==============================================================================
 10. Weighted Input Degree of N8 CiA (163803)
