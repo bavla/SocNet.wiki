@@ -193,6 +193,38 @@ Frequency distribution of cluster values:
         35        89    0.2126     37496   89.5726 STANTON_B
         36       120    0.2867     37616   89.8593 SCHROEDE_J
 ```
+
+The codes used to produce the pictures:
+```
+### Frequency 
+d <- read.csv("./CiA_indegree_A.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+head(t)
+tail(t)
+x <- as.numeric(names(t))
+plot(x,t,log="xy",xlab='n',ylab='f',main="CiA indegree",pch=16,cex=0.75)
+
+### Cumulative 
+len <- length(t)
+len
+z <- t[len:1]; y <- cumsum(z); z <- y[len:1]
+plot(x,z,log="xy",pch=16,cex=0.75,xlab='n',ylab='f', main="CiA indegree cumulative / logs")
+
+```
+Code for Figure1b (CiA indegree) in the article: 
+```
+> tt <- t[-1]
+> x <- as.numeric(names(tt))
+> y <- unname(tt)
+> xtick<-c(1,10,100,1000,7166)
+> ytick<-c(1,10,100,1000,11395)
+> par(xaxs="i",xaxt="n",yaxs="i",yaxt="n")
+> plot(x,y,log="xy",xlab='n',ylab='f',main="CiA indegree",pch=16,cex=0.75,xlim=c(0.75,10000),ylim=c(1,15000))
+> par(xaxs="r",xaxt="s",yaxs="r",yaxt="s")
+> axis(side=1, at=xtick, labels = TRUE, las=1)
+> axis(side=2, at=ytick, labels = TRUE, las=2)
+```
+
 ### **Weighted indegree**
 ```
 ==============================================================================
