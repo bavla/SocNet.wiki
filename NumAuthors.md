@@ -480,6 +480,9 @@ For the updated version of the article
 > # 1-5,6+ authors
 > DF <- df[,2:7]
 > DF[,6] <- DF[,6]+df[,8]+df[,9]+df[,10]+df[,1]
+> DF[40,]
+         1    2     3    4     5     6
+2018 0.122 0.23 0.239 0.18 0.103 0.124
 > b <- c("red","blue","magenta","orange","green","black","black","black","black")
 > s <- DF[,1]; s[40] <- 0
 > plot(rownames(DF),s,xlab="year",ylab="numAuth",main="Number of authors",type="n")
@@ -487,3 +490,4 @@ For the updated version of the article
 > for (k in 1:5) text(1978+5*k,DF[5*k,k],as.character(k),cex=1.2)
 > k <- 6; text(1978+5*k,DF[5*k,k],"6+",cex=1.2)
 ```
+[[https://github.com/bavla/SocNet/blob/master/pics/figure1C.png|alt=Number of authors / lowess]]
