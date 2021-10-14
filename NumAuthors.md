@@ -401,6 +401,8 @@ Besides the general trend to higher collaboration, the reason could be also the 
 
 May 15, 2020
 
+This picture is based on **iMetrics** data.
+
 ``` 
 wdir <- "C:/Users/batagelj/Documents/papers/2019/SNA/X/nets"
 setwd(wdir)
