@@ -490,4 +490,4 @@ For the updated version of the article
 > for (k in 1:5) text(1978+5*k,DF[5*k,k],as.character(k),cex=1.2)
 > k <- 6; text(1978+5*k,DF[5*k,k],"6+",cex=1.2)
 ```
-[[https://github.com/bavla/SocNet/blob/master/pics/figure1C.png|alt=Number of authors / lowess]]
+[[https://github.com/bavla/SocNet/blob/master/pics/numAuth4.png|alt=Number of authors]]
