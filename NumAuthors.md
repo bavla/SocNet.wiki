@@ -436,3 +436,54 @@ text(1981,trp[3]-6.5,"3-5",cex=1.2)
 text(1981,nad[3]+3,"6-",cex=1.2)
 ``` 
 [[https://github.com/bavla/SocNet/blob/master/pics/figure1C.png|alt=Number of authors / lowess]]
+
+## NumAuth 1, 2, 3, 4, 5+
+For the updated version of the article
+```
+> wdir <- "D:/vlado/work/Python/WoS/SocNet/2018/Time/WAt"
+> setwd(wdir)
+> v1 <- read.csv("yearR.clu",header=FALSE,skip=1,colClasses="integer")$V1
+> v2 <- read.csv("numAuth.clu",header=FALSE,skip=1,colClasses="integer")$V1
+> length(v1)
+[1] 70792
+> length(v2)
+[1] 70792
+> ymin <- 1979; ymax <- 2018; nmax <- 9
+> nr <- ymax-ymin+1; nc <- nmax+1; F <- matrix(0,nrow=nr,ncol=nc)
+> rownames(F) <- ymin:ymax; colnames(F) <- 0:nmax
+> n <- length(v1)
+> for(i in 1:n){
++   k <- min(v2[i],nmax)+1; y <- min(max(ymin,v1[i]),ymax)-ymin+1
++   F[y,k] <- F[y,k] + 1
++ }
+> F
+     0    1    2    3    4   5   6   7  8   9
+1979 0  178   62   15    5   1   1   0  1   0
+1980 0   29   13    8    1   0   0   0  0   0
+1981 0   33   22    7    0   0   0   0  0   0
+...
+2017 6 1258 2305 2247 1424 907 427 207 91 170
+2018 0  320  602  627  471 270 147  77 43  61 
+> 
+> f <- round(F/rowSums(F),3)
+> 
+> df <- as.data.frame(f) 
+> dump(c('df'),'NumAuth.Rdata')
+>
+> # 0-9 authors
+> b <- c("black","red","blue","magenta","orange","green","black","black","black","black")
+> s <- df[,2]; s[40] <- 0
+> plot(rownames(df),s,xlab="year",ylab="numAuth",main="Number of authors",type="n")
+> for (k in 1:10) points(rownames(df),df[,k],col=b[k],type="l")
+> for (k in 1:10) text(1978+3*k,df[3*k,k],as.character(k-1),cex=0.7)
+> 
+> # 1-5,6+ authors
+> DF <- df[,2:7]
+> DF[,6] <- DF[,6]+df[,8]+df[,9]+df[,10]+df[,1]
+> b <- c("red","blue","magenta","orange","green","black","black","black","black")
+> s <- DF[,1]; s[40] <- 0
+> plot(rownames(DF),s,xlab="year",ylab="numAuth",main="Number of authors",type="n")
+> for (k in 1:6) points(rownames(DF),DF[,k],col=b[k],type="l",lw=2)
+> for (k in 1:5) text(1978+5*k,DF[5*k,k],as.character(k),cex=1.2)
+> k <- 6; text(1978+5*k,DF[5*k,k],"6+",cex=1.2)
+```
