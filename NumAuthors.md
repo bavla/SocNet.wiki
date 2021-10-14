@@ -437,7 +437,7 @@ text(1981,nad[3]+3,"6-",cex=1.2)
 ``` 
 [[https://github.com/bavla/SocNet/blob/master/pics/figure1C.png|alt=Number of authors / lowess]]
 
-## NumAuth 1, 2, 3, 4, 5+
+## NumAuth 1, 2, 3, 4, 5, 6+
 For the updated version of the article
 ```
 > wdir <- "D:/vlado/work/Python/WoS/SocNet/2018/Time/WAt"
